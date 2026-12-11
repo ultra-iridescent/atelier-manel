@@ -1,0 +1,42 @@
+[
+ {
+  "debut": 0,
+  "fin": 1,
+  "texte": "Why Practice Drawing Boxes?"
+ },
+ {
+  "debut": 1,
+  "fin": 4,
+  "texte": "Practice boxes from different angles"
+ },
+ {
+  "debut": 4,
+  "fin": 7,
+  "texte": "They help simplify complex forms"
+ },
+ {
+  "debut": 7,
+  "fin": 10,
+  "texte": "And make them easier to understand in 3D"
+ },
+ {
+  "debut": 10,
+  "fin": 13,
+  "texte": "See? They're basically"
+ },
+ {
+  "debut": 13,
+  "fin": 16,
+  "texte": "ou can use them to build the body too"
+ },
+ {
+  "debut": 16,
+  "fin": 19,
+  "texte": "hey help you see which way each surface faces"
+ },
+ {
+  "debut": 19,
+  "fin": 22,
+  "texte": "And make direction easier to understand"
+ }
+]

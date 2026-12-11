@@ -1,0 +1,37 @@
+[
+ {
+  "debut": 0,
+  "fin": 2,
+  "texte": "WHY THIS CURVET"
+ },
+ {
+  "debut": 2,
+  "fin": 4,
+  "texte": "Let's look at the skull"
+ },
+ {
+  "debut": 4,
+  "fin": 6,
+  "texte": "The face isn't flat!"
+ },
+ {
+  "debut": 6,
+  "fin": 8,
+  "texte": "Notice the sunken eye socket"
+ },
+ {
+  "debut": 8,
+  "fin": 10,
+  "texte": "And the cheekbone sticks out"
+ },
+ {
+  "debut": 10,
+  "fin": 12,
+  "texte": "Start with the forehead"
+ },
+ {
+  "debut": 12,
+  "fin": 14,
+  "texte": "Curve inward near the eye socket"
+ }
+]

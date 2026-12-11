@@ -1,0 +1,52 @@
+[
+ {
+  "debut": 0,
+  "fin": 1,
+  "texte": "What's This Shape?"
+ },
+ {
+  "debut": 1,
+  "fin": 3,
+  "texte": "This looks too flat"
+ },
+ {
+  "debut": 3,
+  "fin": 7,
+  "texte": "Start with an oval"
+ },
+ {
+  "debut": 7,
+  "fin": 8,
+  "texte": "It's not just a triangle"
+ },
+ {
+  "debut": 8,
+  "fin": 10,
+  "texte": "Think of it as a 3D pyramid"
+ },
+ {
+  "debut": 10,
+  "fin": 12,
+  "texte": "Divide it into 3 parts"
+ },
+ {
+  "debut": 12,
+  "fin": 14,
+  "texte": "Then customize the shape"
+ },
+ {
+  "debut": 14,
+  "fin": 15,
+  "texte": "Different species have different ear thickness"
+ },
+ {
+  "debut": 15,
+  "fin": 18,
+  "texte": "Different emotions change the shape too"
+ },
+ {
+  "debut": 18,
+  "fin": 24,
+  "texte": "I tried drawing happy ears"
+ }
+]

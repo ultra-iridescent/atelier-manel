@@ -1,0 +1,32 @@
+[
+ {
+  "debut": 0,
+  "fin": 3,
+  "texte": "Not sure where to place the eyes?"
+ },
+ {
+  "debut": 6,
+  "fin": 8,
+  "texte": "The head isn't a perfect sphere"
+ },
+ {
+  "debut": 8,
+  "fin": 12,
+  "texte": "The center line marks the eyebrows EYE BROW"
+ },
+ {
+  "debut": 12,
+  "fin": 16,
+  "texte": "The eyes sit halfway down the head"
+ },
+ {
+  "debut": 16,
+  "fin": 20,
+  "texte": "The distance between the eyes is about one eye"
+ },
+ {
+  "debut": 20,
+  "fin": 22,
+  "texte": "This is the Loomis ratio HAIR LINE"
+ }
+]

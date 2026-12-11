@@ -1,0 +1,67 @@
+[
+ {
+  "debut": 0,
+  "fin": 1,
+  "texte": "What's This Shape?"
+ },
+ {
+  "debut": 1,
+  "fin": 3,
+  "texte": "I split the ear into 3 parts"
+ },
+ {
+  "debut": 3,
+  "fin": 5,
+  "texte": "Think of a G, Y and a triangle"
+ },
+ {
+  "debut": 5,
+  "fin": 7,
+  "texte": "Draw the G and triangle first"
+ },
+ {
+  "debut": 7,
+  "fin": 10,
+  "texte": "Then add the Y"
+ },
+ {
+  "debut": 10,
+  "fin": 11,
+  "texte": "G, Y and triangle"
+ },
+ {
+  "debut": 11,
+  "fin": 13,
+  "texte": "From the front, the Y sticks out a bit"
+ },
+ {
+  "debut": 13,
+  "fin": 14,
+  "texte": "\"Like this !"
+ },
+ {
+  "debut": 15,
+  "fin": 18,
+  "texte": "From the back"
+ },
+ {
+  "debut": 18,
+  "fin": 20,
+  "texte": "Turn the G into a big triangle"
+ },
+ {
+  "debut": 20,
+  "fin": 22,
+  "texte": "Add the Y the same way"
+ },
+ {
+  "debut": 22,
+  "fin": 24,
+  "texte": "Or simplify it like this"
+ },
+ {
+  "debut": 24,
+  "fin": 27,
+  "texte": "Try turning it into an elf ear"
+ }
+]

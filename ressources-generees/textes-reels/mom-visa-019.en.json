@@ -1,0 +1,52 @@
+[
+ {
+  "debut": 0,
+  "fin": 1,
+  "texte": "WHY DOES IT LOOK WEIRD?"
+ },
+ {
+  "debut": 1,
+  "fin": 5,
+  "texte": "Only the jaw moves"
+ },
+ {
+  "debut": 5,
+  "fin": 7,
+  "texte": "It rotates inward"
+ },
+ {
+  "debut": 7,
+  "fin": 10,
+  "texte": "The face gets longer"
+ },
+ {
+  "debut": 10,
+  "fin": 13,
+  "texte": "Near side = Smaller"
+ },
+ {
+  "debut": 13,
+  "fin": 15,
+  "texte": "Far side = Bigger"
+ },
+ {
+  "debut": 15,
+  "fin": 17,
+  "texte": "Let's fix it!"
+ },
+ {
+  "debut": 17,
+  "fin": 19,
+  "texte": "Fix the mouth corner"
+ },
+ {
+  "debut": 19,
+  "fin": 22,
+  "texte": "Lengthen the jaw"
+ },
+ {
+  "debut": 23,
+  "fin": 24,
+  "texte": "Looks better now?"
+ }
+]

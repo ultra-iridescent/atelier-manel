@@ -1,0 +1,42 @@
+[
+ {
+  "debut": 0,
+  "fin": 1,
+  "texte": "Why does it look so flat?"
+ },
+ {
+  "debut": 1,
+  "fin": 3,
+  "texte": "These 3 spots look off"
+ },
+ {
+  "debut": 3,
+  "fin": 6,
+  "texte": "Dont forget the trapezius 'And/deltoid"
+ },
+ {
+  "debut": 12,
+  "fin": 15,
+  "texte": "Arms have muscle flow"
+ },
+ {
+  "debut": 15,
+  "fin": 18,
+  "texte": "The tip of the elbow is flat"
+ },
+ {
+  "debut": 18,
+  "fin": 20,
+  "texte": "The perspective is reversed"
+ },
+ {
+  "debut": 20,
+  "fin": 23,
+  "texte": "Think of the forearm like a chicken drumstick"
+ },
+ {
+  "debut": 26,
+  "fin": 27,
+  "texte": "Does it look better now?"
+ }
+]

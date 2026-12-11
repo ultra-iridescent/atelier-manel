@@ -1,0 +1,37 @@
+[
+ {
+  "debut": 0,
+  "fin": 2,
+  "texte": "Are You Using Perspective Correctly?"
+ },
+ {
+  "debut": 2,
+  "fin": 5,
+  "texte": "I-point perspective has one vanishing point"
+ },
+ {
+  "debut": 5,
+  "fin": 8,
+  "texte": "This is also I-point"
+ },
+ {
+  "debut": 8,
+  "fin": 14,
+  "texte": "3-point perspective has three vanishing points"
+ },
+ {
+  "debut": 14,
+  "fin": 17,
+  "texte": "Same vanishing points = same space!"
+ },
+ {
+  "debut": 17,
+  "fin": 19,
+  "texte": "But this cube has no vanishing point"
+ },
+ {
+  "debut": 19,
+  "fin": 21,
+  "texte": "Parallel edges should converge toward the same point"
+ }
+]

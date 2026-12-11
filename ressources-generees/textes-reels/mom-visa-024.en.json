@@ -1,0 +1,47 @@
+[
+ {
+  "debut": 0,
+  "fin": 2,
+  "texte": "This Tiny Change Can Change the Face!"
+ },
+ {
+  "debut": 2,
+  "fin": 5,
+  "texte": "First, start with a roughly 1:1 facial ratio NASAL TIP"
+ },
+ {
+  "debut": 5,
+  "fin": 8,
+  "texte": "Now look at this line between the nose bridge and inner eye NASAL TIP"
+ },
+ {
+  "debut": 8,
+  "fin": 11,
+  "texte": "Move it downward..."
+ },
+ {
+  "debut": 11,
+  "fin": 14,
+  "texte": "and adjust the nose shape to match"
+ },
+ {
+  "debut": 14,
+  "fin": 16,
+  "texte": "It can make the face look cuter!"
+ },
+ {
+  "debut": 16,
+  "fin": 20,
+  "texte": "Move it upward..."
+ },
+ {
+  "debut": 20,
+  "fin": 22,
+  "texte": "and it can look more mature"
+ },
+ {
+  "debut": 22,
+  "fin": 25,
+  "texte": "Same face, different"
+ }
+]

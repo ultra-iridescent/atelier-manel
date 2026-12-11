@@ -1,0 +1,32 @@
+[
+ {
+  "debut": 0,
+  "fin": 1,
+  "texte": "NEW PAL!"
+ },
+ {
+  "debut": 1,
+  "fin": 7,
+  "texte": "Silhouette + Sketch"
+ },
+ {
+  "debut": 7,
+  "fin": 10,
+  "texte": "Line Art"
+ },
+ {
+  "debut": 10,
+  "fin": 11,
+  "texte": "Eine Arpi"
+ },
+ {
+  "debut": 11,
+  "fin": 12,
+  "texte": "Line Art"
+ },
+ {
+  "debut": 16,
+  "fin": 20,
+  "texte": "Final Touches"
+ }
+]

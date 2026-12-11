@@ -1,0 +1,42 @@
+[
+ {
+  "debut": 0,
+  "fin": 2,
+  "texte": "Three common"
+ },
+ {
+  "debut": 2,
+  "fin": 6,
+  "texte": "Beginners often draw necks too straight"
+ },
+ {
+  "debut": 6,
+  "fin": 10,
+  "texte": "But necks actually tilt slightly!"
+ },
+ {
+  "debut": 10,
+  "fin": 14,
+  "texte": "Thisarea often looks too flat"
+ },
+ {
+  "debut": 14,
+  "fin": 18,
+  "texte": "Don't forget the trapezius muscle!"
+ },
+ {
+  "debut": 18,
+  "fin": 22,
+  "texte": "Both shoulders often look equally long"
+ },
+ {
+  "debut": 22,
+  "fin": 26,
+  "texte": "With perspective, the farther shoulder/ooks shorter!"
+ },
+ {
+  "debut": 26,
+  "fin": 31,
+  "texte": "Let's compare!"
+ }
+]

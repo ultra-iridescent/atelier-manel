@@ -1,0 +1,42 @@
+[
+ {
+  "debut": 0,
+  "fin": 1,
+  "texte": "Side view"
+ },
+ {
+  "debut": 1,
+  "fin": 3,
+  "texte": "Start with an oval"
+ },
+ {
+  "debut": 3,
+  "fin": 4,
+  "texte": "Then draw the guide lines"
+ },
+ {
+  "debut": 4,
+  "fin": 7,
+  "texte": "Place the face and ear Ear = center line"
+ },
+ {
+  "debut": 7,
+  "fin": 13,
+  "texte": "Add the facial features"
+ },
+ {
+  "debut": 13,
+  "fin": 16,
+  "texte": "Add the hair and cat ears!"
+ },
+ {
+  "debut": 23,
+  "fin": 26,
+  "texte": "Pretty simple, right?"
+ },
+ {
+  "debut": 26,
+  "fin": 27,
+  "texte": "Let me l<ftw if you have any questions"
+ }
+]

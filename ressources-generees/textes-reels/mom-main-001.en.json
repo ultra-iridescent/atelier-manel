@@ -1,0 +1,17 @@
+[
+ {
+  "debut": 1,
+  "fin": 5,
+  "texte": "Draw two rectangles and a triangle to represent the palm and fingers."
+ },
+ {
+  "debut": 8,
+  "fin": 11,
+  "texte": "Joint : Joint = 1 1 Use arcs for length!"
+ },
+ {
+  "debut": 11,
+  "fin": 16,
+  "texte": "This ratio will effectively help you draw hands. From here, just keep practicing from references!"
+ }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "debut": 0,
+  "fin": 1,
+  "texte": "Why are eyes so hard to draw?"
+ },
+ {
+  "debut": 1,
+  "fin": 4,
+  "texte": "Remember this ratio."
+ },
+ {
+  "debut": 4,
+  "fin": 7,
+  "texte": "From this angle, it looks more like this."
+ },
+ {
+  "debut": 7,
+  "fin": 10,
+  "texte": "Just remember:"
+ },
+ {
+  "debut": 10,
+  "fin": 12,
+  "texte": "Draw a flat plane first."
+ },
+ {
+  "debut": 12,
+  "fin": 16,
+  "texte": "Faces aren't flat. Gently bend the plane."
+ },
+ {
+  "debut": 16,
+  "fin": 20,
+  "texte": "'tve it a try!"
+ },
+ {
+  "debut": 20,
+  "fin": 24,
+  "texte": "High & low angles Follow the face curve."
+ },
+ {
+  "debut": 24,
+  "fin": 26,
+  "texte": "Full eye tutorial soon!"
+ }
+]

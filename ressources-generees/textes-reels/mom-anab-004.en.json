@@ -1,0 +1,32 @@
+[
+ {
+  "debut": 0,
+  "fin": 1,
+  "texte": "Hip Tips"
+ },
+ {
+  "debut": 1,
+  "fin": 3,
+  "texte": "The pelvis is too"
+ },
+ {
+  "debut": 3,
+  "fin": 5,
+  "texte": "So think of it as a trapezoid"
+ },
+ {
+  "debut": 5,
+  "fin": 7,
+  "texte": "Watch these 4 bone"
+ },
+ {
+  "debut": 7,
+  "fin": 10,
+  "texte": "This makes the shape look better"
+ },
+ {
+  "debut": 13,
+  "fin": 18,
+  "texte": "Think of the hips as a trapezoid made of triangles"
+ }
+]

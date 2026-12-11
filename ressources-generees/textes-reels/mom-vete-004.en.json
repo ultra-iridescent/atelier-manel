@@ -1,0 +1,42 @@
+[
+ {
+  "debut": 0,
+  "fin": 1,
+  "texte": "Why Should You Practice This?"
+ },
+ {
+  "debut": 1,
+  "fin": 3,
+  "texte": "First, study a photo reference."
+ },
+ {
+  "debut": 3,
+  "fin": 5,
+  "texte": "Separate the front and back sides."
+ },
+ {
+  "debut": 5,
+  "fin": 7,
+  "texte": "Each turn forms a small triangle."
+ },
+ {
+  "debut": 7,
+  "fin": 10,
+  "texte": "Straighter edges appear between the turns."
+ },
+ {
+  "debut": 10,
+  "fin": 13,
+  "texte": "Don't forget the ribbon has thickness."
+ },
+ {
+  "debut": 13,
+  "fin": 15,
+  "texte": "Subtle turns can be simplified."
+ },
+ {
+  "debut": 15,
+  "fin": 16,
+  "texte": "So where can we use this?"
+ }
+]

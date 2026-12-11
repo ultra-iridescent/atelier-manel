@@ -1,0 +1,47 @@
+[
+ {
+  "debut": 0,
+  "fin": 1,
+  "texte": "3 Ways to Choose Shadow Colors!"
+ },
+ {
+  "debut": 1,
+  "fin": 3,
+  "texte": "First, pick the base color"
+ },
+ {
+  "debut": 3,
+  "fin": 8,
+  "texte": "Shift the hue warmer and increase the saturation IOS 53B 68"
+ },
+ {
+  "debut": 8,
+  "fin": 13,
+  "texte": "Shift the hue warmer and lower the value 8S 33B 51"
+ },
+ {
+  "debut": 13,
+  "fin": 16,
+  "texte": "Paint the shadows in grayscale, then use Multiply"
+ },
+ {
+  "debut": 16,
+  "fin": 20,
+  "texte": "ere are the three results"
+ },
+ {
+  "debut": 20,
+  "fin": 21,
+  "texte": "igher Saturation"
+ },
+ {
+  "debut": 21,
+  "fin": 22,
+  "texte": "Lower Value"
+ },
+ {
+  "debut": 22,
+  "fin": 23,
+  "texte": "rayscale + Multiply"
+ }
+]

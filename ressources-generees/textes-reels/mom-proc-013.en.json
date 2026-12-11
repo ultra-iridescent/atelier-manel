@@ -1,0 +1,27 @@
+[
+ {
+  "debut": 0,
+  "fin": 1,
+  "texte": "MOMOBEAST!t"
+ },
+ {
+  "debut": 1,
+  "fin": 5,
+  "texte": "Basic Construction"
+ },
+ {
+  "debut": 6,
+  "fin": 10,
+  "texte": "First Sketéh"
+ },
+ {
+  "debut": 10,
+  "fin": 15,
+  "texte": "Sketch Refinement"
+ },
+ {
+  "debut": 15,
+  "fin": 21,
+  "texte": "Line Art"
+ }
+]

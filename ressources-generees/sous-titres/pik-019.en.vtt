@@ -1,0 +1,335 @@
+WEBVTT
+
+00:00:02.760 --> 00:00:06.269
+supposed to know which colors to use how do you even get good enough to do
+
+00:00:06.279 --> 00:00:11.870
+something like this or this or this what kind of practice are you supposed to do
+
+00:00:11.880 --> 00:00:16.510
+to actually get better at color I really want to find out the answer to these
+
+00:00:16.520 --> 00:00:21.790
+questions so I did a lot of research and a lot of practice I also made a lot of
+
+00:00:21.800 --> 00:00:27.950
+mistakes but I'll explain them to you so that hopefully you won't have to make them so let's start with this simple
+
+00:00:27.960 --> 00:00:33.709
+question what is a color anyway okay so we're not going to start talking about the electromagnetic spectrum let's
+
+00:00:33.719 --> 00:00:37.830
+talk about how we as artists think about color and fun is this what you call fun
+
+00:00:37.840 --> 00:00:42.190
+I don't think it's fun at all there are so many colors how are we supposed to
+
+00:00:42.200 --> 00:00:45.750
+keep track of them all how are we supposed to know which ones to use so
+
+00:00:45.760 --> 00:00:52.430
+before we can start talking about colors let's figure out a way to organize them so we can actually start taking a closer
+
+00:00:52.440 --> 00:00:58.310
+look at them you may have heard about RGB or cmk or other color mixing models
+
+00:00:58.320 --> 00:01:01.990
+which are neat and cool but today I'm going to go over a different way of
+
+00:01:02.000 --> 00:01:08.109
+approaching color that I think is really useful for digital artists this part might get just a little technical but
+
+00:01:08.119 --> 00:01:13.510
+trust me it's important to understand the stuff so we can properly think about color in our work there are a couple of
+
+00:01:13.520 --> 00:01:19.469
+important properties that are very useful to us as digital artists the Hue of a color is the actual identity of the
+
+00:01:19.479 --> 00:01:24.310
+color where it is on the color wheel if it's red blue or some other color if I
+
+00:01:24.320 --> 00:01:31.510
+asked you what color this was probably green how about this one also green the value of a color is its lightness or
+
+00:01:31.520 --> 00:01:37.990
+Darkness now we want to talk about the colorfulness of a color two concepts related to that are saturation and
+
+00:01:38.000 --> 00:01:45.870
+chroma saturation is a generic term for how intense a color is and confusingly enough is sometimes defined slightly
+
+00:01:45.880 --> 00:01:54.030
+differently in different color spaces but in short the saturation of a color is its Purity a color can be really dark
+
+00:01:54.040 --> 00:02:00.830
+but still very saturated if it doesn't have other colors mixed in a related but different concept of Satur ation is
+
+00:02:00.840 --> 00:02:07.149
+chroma chroma is how strong a color is how much pow it has the further away it
+
+00:02:07.159 --> 00:02:11.910
+is from a gray of the same value the higher it's chroma a high chroma color
+
+00:02:11.920 --> 00:02:19.350
+will always be saturated but a saturated color may not have high chroma if we look at the Color Picker here the colors
+
+00:02:19.360 --> 00:02:26.630
+with maximum saturation are along the right end of the square whereas the color with maximum chroma is always at
+
+00:02:26.640 --> 00:02:33.750
+the top right of the square and here's the interesting thing about chroma each UE has a maximum chroma at different
+
+00:02:33.760 --> 00:02:41.670
+values for example yellow has a high chroma at high values red has a high chroma at medium values and blue has a
+
+00:02:41.680 --> 00:02:46.910
+high chroma at low values you will never be able to have a high chroma yellow at
+
+00:02:46.920 --> 00:02:54.070
+darker values and likewise you can't have a high chroma blue at lighter values you can test this yourself try
+
+00:02:54.080 --> 00:02:59.270
+painting over gray values with a color layer this is important to keep in mind because controlling your values while
+
+00:02:59.280 --> 00:03:05.990
+you paint is is incredibly important here's an example where I kind of messed up on that thanks to fua for pointing
+
+00:03:06.959 --> 00:03:11.430
+out if you want to learn more about this I recommend the book color and Light by
+
+00:03:11.440 --> 00:03:15.390
+James gurnie I left a link in the description if you want to find out more
+
+00:03:15.400 --> 00:03:19.309
+okay now I want to talk a little bit about color relativity all right so some
+
+00:03:19.319 --> 00:03:24.750
+people have heard of color relativity and I think the usual thing to do in this case is to color pick from an image
+
+00:03:24.760 --> 00:03:29.789
+and go like oh did you think this was blue it's actually orange you dummy or
+
+00:03:29.799 --> 00:03:34.949
+something like that that's cool and all but how's that actually useful the important thing to remember about colors
+
+00:03:34.959 --> 00:03:40.190
+is that we perceive color differently depending on the colors they are surrounded by this color might look blue
+
+00:03:40.200 --> 00:03:46.470
+in one place but orange in other places the absolute properties of colors themselves are not that important they
+
+00:03:46.480 --> 00:03:53.190
+are far more interesting in context that's why thinking of colors in terms of color temperature is generally more
+
+00:03:53.200 --> 00:03:59.270
+useful since uh all colors are relative anyway if you cut the color wheel in half you can roughly separate them into
+
+00:03:59.280 --> 00:04:05.869
+warm and cool colors though there's some discussion about exactly where the wheel should be cut warm colors are the ones
+
+00:04:05.879 --> 00:04:10.309
+closer to Red they tend to make you think of heat or warmth hence the name
+
+00:04:10.319 --> 00:04:16.830
+whereas cool colors are the opposite the ones closer to Blue this is important vocabulary to have because often times
+
+00:04:16.840 --> 00:04:22.749
+while artists are painting they need to make a color that appears warmer or appears cooler and simply using either
+
+00:04:22.759 --> 00:04:28.270
+red or blue in your painting respectively isn't always the way you can do that a neat way to think about
+
+00:04:28.280 --> 00:04:36.029
+colors is like your walking through a color space remember this blue that is actually orange color over here sure
+
+00:04:36.039 --> 00:04:41.629
+it's orange but compared to the colors around it it has walked towards blue in the color space let me show you what I
+
+00:04:41.639 --> 00:04:47.430
+mean by walking from yellow to Blue since they are opposite each other on the color wheel or complimentary colors
+
+00:04:47.440 --> 00:04:54.029
+we can walk through the center of the color wheel and you'll notice that the center of this color wheel is gray there
+
+00:04:54.039 --> 00:04:59.909
+simply by desaturating the yellow we have successfully walked towards blue another way to think about it is if take
+
+00:04:59.919 --> 00:05:04.870
+a yellow color and paint over some blue with a low opacity brush you will also
+
+00:05:04.880 --> 00:05:11.270
+gradually walk towards blue notice that it moves through the Grays before getting to Blue however if you just
+
+00:05:11.280 --> 00:05:16.110
+wanted to walk to Red from yellow the shortest path is around the edge so we
+
+00:05:16.120 --> 00:05:21.230
+never see those desaturated colors there's a ton more you could go into but if you want to learn more you can check
+
+00:05:21.240 --> 00:05:25.029
+out some stuff from Devin Corwin who has a ton of free and paid resources on
+
+00:05:25.039 --> 00:05:28.749
+color so I've talked a whole bunch about the theory but now it's time to actually
+
+00:05:28.759 --> 00:05:34.749
+apply it you can't learn without practicing after all so how do you actually get good at color I did my very
+
+00:05:34.759 --> 00:05:39.830
+first color study about a year ago and it looks like this for this exercise I
+
+00:05:39.840 --> 00:05:45.469
+used a hard brush and simply tried to copy the colors of the reference as closely as I could without using the eye
+
+00:05:45.479 --> 00:05:50.350
+droper tool I guess it's not so bad but it doesn't quite look as readable as the
+
+00:05:50.360 --> 00:05:55.950
+reference photos and if we make the images grayscale you can see that I wasn't quite able to group my values
+
+00:05:55.960 --> 00:06:02.510
+properly uh the reflected light is a little bit too bright I strug struggled a lot on this I had a very hard time
+
+00:06:02.520 --> 00:06:06.589
+figuring out how to get the color I was looking for from the Color Picker Hue
+
+00:06:06.599 --> 00:06:13.230
+saturation value there were way too many variables to mess with no wonder I messed up however fua came to the rescue
+
+00:06:13.240 --> 00:06:20.550
+with this amazing tip apparently a lot of what looks like Hue variations are simply saturation and value shifts in
+
+00:06:20.560 --> 00:06:26.629
+fact using fewer Hues can give your image a consistent tone I tried taking her advice and tried getting the color I
+
+00:06:26.639 --> 00:06:32.550
+wanted by only using the saturation and brightness light liers with one less variable out of the way I was able to
+
+00:06:32.560 --> 00:06:37.950
+quickly find the color I wanted much more easily so I was able to complete these studies in overcast light and
+
+00:06:37.960 --> 00:06:46.350
+direct sunlight without too much trouble however it was at this point that I encountered this an image set at sunset
+
+00:06:46.360 --> 00:06:50.790
+or Sunrise I'm not sure which it looked like the image was mostly orange so I
+
+00:06:50.800 --> 00:06:57.070
+tried to stick to a mostly orange Hue trying to figure out what color the clouds were was very challenging on this
+
+00:06:57.080 --> 00:07:03.909
+I was particularly displeased when I realized what color are the clouds Brown what could possibly go wrong with brown
+
+00:07:03.919 --> 00:07:08.150
+clouds I also struggled a lot when trying to paint the light on the water I
+
+00:07:08.160 --> 00:07:11.830
+tried to avoid using too many Hue shifts but I think I was forced to use some
+
+00:07:11.840 --> 00:07:17.830
+yellow here to get some higher chroma colors I swear color is some kind of crazy ancient black magic I was also
+
+00:07:17.840 --> 00:07:23.390
+unable to capture the light shining through the Palm leaves by simply Shifting the saturation so clearly I was
+
+00:07:23.400 --> 00:07:30.670
+supposed to shift H sometimes but when this was all very confusing so once again I turned return to my art senis
+
+00:07:30.680 --> 00:07:34.670
+for help and fortunately I did not have to wait too long for Ian to come to the
+
+00:07:34.680 --> 00:07:41.430
+rescue he explained the reasons that hu shifts actually occur in reality whether it be the local color changing or maybe
+
+00:07:41.440 --> 00:07:47.230
+different colored light sources he said that it was important to understand how light and materials interact so you can
+
+00:07:47.240 --> 00:07:53.469
+observe and break down your reference and exaggerate those color relationships as necessary he also encouraged me to
+
+00:07:53.479 --> 00:08:01.909
+paint from life because in photographs those decisions on value relationships have already been made Julia also offered some advice and
+
+00:08:01.919 --> 00:08:08.270
+explained how I could keep in mind the major ideas I wanted to emphasize and key my colors to those ideas for example
+
+00:08:08.280 --> 00:08:13.990
+capturing the feeling of the warm light on the sea would be different than trying to capture the cool tones in the
+
+00:08:14.000 --> 00:08:18.430
+sand or I could even use Vibe words like nostalgic or sad to affect how I wanted
+
+00:08:18.440 --> 00:08:22.430
+to use my colors she showed me examples of how even paintings or photos of the
+
+00:08:22.440 --> 00:08:28.950
+same subject could feel different depending on the colors we chose to use she did a quick paint over on my drawing
+
+00:08:28.960 --> 00:08:35.670
+and made the background a little cooler to bring out the warmth of the hammock in the foreground there was also one
+
+00:08:35.680 --> 00:08:44.389
+more reason I might have been struggling with this painting and it's because the reference was AI I can't believe I
+
+00:08:44.399 --> 00:08:51.350
+didn't notice where is this cool shadow even coming from look at this tree just growing out of nowhere maybe that's why
+
+00:08:51.360 --> 00:08:55.030
+I was struggling so much with the color this isn't even real I just grabbed an
+
+00:08:55.040 --> 00:09:00.750
+image off Google that looked pretty and didn't look too hard but turns out it was from Adobe stock and some people
+
+00:09:00.760 --> 00:09:06.509
+might remember a certain dragon that came from Adobe stock that got a certain tablet company in trouble now that I
+
+00:09:06.519 --> 00:09:10.590
+spent some time practicing it's time to try to use it in my own work you might
+
+00:09:10.600 --> 00:09:16.150
+have noticed that I put my favorite Pokémon Claud sire in each one of my color studies and this painting was
+
+00:09:16.160 --> 00:09:20.190
+going to be no different if I was going to do art study I was going to make sure
+
+00:09:20.200 --> 00:09:24.110
+that I found some way to enjoy it I still used a reference here but I
+
+00:09:24.120 --> 00:09:30.069
+decided I was going to try to make more deliberate color choices for instance I thought making all the colors warmer
+
+00:09:30.079 --> 00:09:35.269
+would make the burger look more delicious I was also particularly careful to keep the lettuce looking very
+
+00:09:35.279 --> 00:09:40.829
+saturated so that it looked like the light was passing through the leaves when light passes through organic
+
+00:09:40.839 --> 00:09:46.550
+material it tends to look very saturated I struggled a bit with the background and eventually realized that whoever did
+
+00:09:46.560 --> 00:09:53.190
+this amazing food photography probably chose that background color for a reason so going with the same one worked pretty
+
+00:09:53.200 --> 00:09:58.430
+well and here it is the final results I think I did all right but there's
+
+00:09:58.440 --> 00:10:02.590
+definitely still a long way to go for me on my color Journey I've barely started
+
+00:10:02.600 --> 00:10:07.790
+learning anyway I find color really complicated and difficult and there's still tons for me to learn if you want
+
+00:10:07.800 --> 00:10:11.350
+to buy the brush I use for these studies you can buy it on my gumroad there's a
+
+00:10:11.360 --> 00:10:14.949
+link in the description if you found any of this useful do a color study of the
+
+00:10:14.959 --> 00:10:20.470
+Subscribe button see you next time whereas we're not going to start talking about the electromatic spectrum we're
+
+00:10:20.480 --> 00:10:24.790
+not going to start talking about the electromagnet we're not going to start talking about the electro okay so we're
+
+00:10:24.800 --> 00:10:26.030
+not going to start talking about the
+

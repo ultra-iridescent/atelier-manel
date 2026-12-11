@@ -1,0 +1,23 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.000
+Tu utilises bien la perspective ?
+
+00:00:02.000 --> 00:00:05.000
+La perspective à 1 point a un seul point de fuite
+
+00:00:05.000 --> 00:00:08.000
+Ça aussi, c'est à 1 point
+
+00:00:08.000 --> 00:00:14.000
+La perspective à 3 points a trois points de fuite
+
+00:00:14.000 --> 00:00:17.000
+Mêmes points de fuite = même espace !
+
+00:00:17.000 --> 00:00:19.000
+Mais ce cube n'a pas de point de fuite
+
+00:00:19.000 --> 00:00:21.000
+Les bords parallèles doivent converger vers le même point
+

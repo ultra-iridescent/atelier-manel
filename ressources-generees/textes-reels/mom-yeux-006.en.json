@@ -1,0 +1,42 @@
+[
+ {
+  "debut": 0,
+  "fin": 2,
+  "texte": "I could never figure out where to place the pupil."
+ },
+ {
+  "debut": 2,
+  "fin": 5,
+  "texte": "Then I realized the iris is actually recessed."
+ },
+ {
+  "debut": 5,
+  "fin": 10,
+  "texte": "Like a small crater."
+ },
+ {
+  "debut": 10,
+  "fin": 13,
+  "texte": "A transparent cornea covers it."
+ },
+ {
+  "debut": 13,
+  "fin": 16,
+  "texte": "The iris isn't on the cornea."
+ },
+ {
+  "debut": 16,
+  "fin": 18,
+  "texte": "It's underneath."
+ },
+ {
+  "debut": 18,
+  "fin": 20,
+  "texte": "Just like this 3D model."
+ },
+ {
+  "debut": 20,
+  "fin": 22,
+  "texte": "Now it's much easier to place the iris correctly."
+ }
+]

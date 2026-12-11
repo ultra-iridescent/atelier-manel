@@ -1,0 +1,12 @@
+# Tutos longs : lus en ligne avec le lecteur YouTube, trop lourds pour GitHub
+sources/videos/**/dls-*.mp4
+sources/videos/**/pik-*.mp4
+sources/videos/**/tl-*.mp4
+sources/videos/**/fond-*.mp4
+sources/videos/**/trait-*.mp4
+sources/videos/**/anat-*.mp4
+sources/videos/**/coul-*.mp4
+sources/videos/**/lum-*.mp4
+sources/_import/
+*.part
+__pycache__/

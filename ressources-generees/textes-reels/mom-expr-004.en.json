@@ -1,0 +1,42 @@
+[
+ {
+  "debut": 0,
+  "fin": 2,
+  "texte": "Why does this look wrong?"
+ },
+ {
+  "debut": 2,
+  "fin": 6,
+  "texte": "In real life, a wink mostly uses the upper-eyelid"
+ },
+ {
+  "debut": 6,
+  "fin": 9,
+  "texte": "Try lowering only sthe upper eyelld"
+ },
+ {
+  "debut": 9,
+  "fin": 11,
+  "texte": "Looks much better"
+ },
+ {
+  "debut": 11,
+  "fin": 13,
+  "texte": "Now slightly close the other eye too"
+ },
+ {
+  "debut": 13,
+  "fin": 16,
+  "texte": "ancLa little more"
+ },
+ {
+  "debut": 17,
+  "fin": 19,
+  "texte": "Momobeast even has a voice now !"
+ },
+ {
+  "debut": 19,
+  "fin": 20,
+  "texte": "MORE<TIPS LIKE THIS!"
+ }
+]

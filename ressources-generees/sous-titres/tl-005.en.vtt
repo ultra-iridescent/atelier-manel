@@ -1,0 +1,398 @@
+WEBVTT
+
+00:00:02.000 --> 00:00:07.790
+paintings? Now, I don't know color theory very well, but I'm not going to let that stop me. So, I'm going to do my
+
+00:00:07.800 --> 00:00:11.389
+best to explain how I tried, what I did, and I hope this will be helpful to you,
+
+00:00:12.399 --> 00:00:17.190
+So, I'm really not much of a painter. On the very rare occasion that I try, they
+
+00:00:17.200 --> 00:00:24.190
+look something like this, but a long way away from how ethereal and glowy these illustrations look by real pros. How can
+
+00:00:24.200 --> 00:00:25.990
+I make my paintings look more like them?
+
+00:00:26.000 --> 00:00:30.789
+To start, let's take a look at the most important property in art, values.
+
+00:00:30.799 --> 00:00:32.890
+Let's just make everything grayscale.
+
+00:00:32.900 --> 00:00:38.490
+And wow, I think it's clear that these paintings are much less dark and contrasty than mine. In fact, the
+
+00:00:38.500 --> 00:00:42.589
+lightest colors are very nearly white.
+
+00:00:42.599 --> 00:00:46.990
+I'll be using the Tourbox, the sponsor of this video, to help with this painting. In particular, I'll be using
+
+00:00:47.000 --> 00:00:53.289
+the updated dynamic color picker. More on that later. So, I'll adjust my flat colors to make them very nearly white as
+
+00:00:53.299 --> 00:00:55.089
+well, like this.
+
+00:00:55.099 --> 00:00:58.390
+Now I can go in with a hard light layer to add some shadows.
+
+00:00:58.400 --> 00:01:01.190
+But hang on, if we want to make it look all soft and dreamy, shouldn't we make
+
+00:01:01.200 --> 00:01:05.990
+the shading softer as well? We can, but let's take another look at our examples.
+
+00:01:06.000 --> 00:01:12.290
+In particular, at the edges between light and shadow, most of them are actually relatively hard and crispy. So,
+
+00:01:12.300 --> 00:01:15.390
+I'm going to do the same thing. And this is what it looks like with basic
+
+00:01:15.400 --> 00:01:20.990
+shading. However, having just one shadow color looks a little flat. So, let's add more depth by adding some ambient
+
+00:01:21.000 --> 00:01:27.990
+occlusion. On character illustrations, they'll often be found below the chin or around the facial features. For my
+
+00:01:28.000 --> 00:01:33.990
+illustration, I want the occlusion shadow to be a bit redder, darker, and a bit more saturated,
+
+00:01:34.000 --> 00:01:35.490
+something like that.
+
+00:01:35.500 --> 00:01:38.790
+But remember, we still want that light airy feel. So, I have to make sure it
+
+00:01:38.800 --> 00:01:45.390
+isn't too dark by periodically making my image grayscale. One way of doing that is to create a new color layer and fill
+
+00:01:45.400 --> 00:01:50.189
+it in black or white, like this. Then I add some very light shading, such as
+
+00:01:50.199 --> 00:01:55.189
+hair textures and some very subtle shadows around the face. I don't want these textures to be too
+
+00:01:55.199 --> 00:01:59.982
+attention-grabbing, though. In order to keep them just barely visible, I make sure to keep the
+
+00:01:59.992 --> 00:02:06.406
+of my light and shadow relatively low, and to keep the value between 45 and 55.
+
+00:02:07.292 --> 00:02:12.082
+And with all the extra shading, here's how it looks so far. Well, unfortunately, it still looks pretty
+
+00:02:12.092 --> 00:02:18.782
+gray and washed out. Just look at how low the saturation is everywhere.
+
+00:02:18.792 --> 00:02:23.282
+But not to worry. We're just establishing a solid base before we start adding all the colors. But what
+
+00:02:23.292 --> 00:02:28.782
+kind of color should I add? Probably some really bright and saturated colors because we want it to look really
+
+00:02:28.792 --> 00:02:32.682
+colorful, right?
+
+00:02:35.092 --> 00:02:41.882
+do this, though, because all these beautiful colors in our inspiration pieces aren't just random. There is a logic to them that we
+
+00:02:41.892 --> 00:02:43.082
+can learn.
+
+00:02:43.092 --> 00:02:49.382
+Take a look at this photograph, in particular at the border between light and dark.
+
+00:02:49.392 --> 00:02:52.782
+See how it's a little bit more saturated? This is known as subsurface
+
+00:02:54.292 --> 00:02:59.682
+We can simulate this by picking an orangey reddish color and airbrushing along the edge of our shadow. So I go to
+
+00:02:59.692 --> 00:03:02.182
+my shading layer and make the hue orange
+
+00:03:03.492 --> 00:03:09.682
+Mm, that doesn't look quite right. Maybe something more like this. Oh, that's too
+
+00:03:10.892 --> 00:03:15.582
+How do I get the right color? The thing is color theory can be a bit weird.
+
+00:03:15.592 --> 00:03:23.782
+Different hues at maximum saturation have different inherent perceived lightness. This is pretty obvious when we say compare a maximum saturation
+
+00:03:23.792 --> 00:03:27.982
+yellow with a maximum saturation blue.
+
+00:03:27.992 --> 00:03:34.082
+The yellow obviously looks a lot brighter. And we can even change it to grayscale to check. And this makes
+
+00:03:34.092 --> 00:03:37.982
+things kind of complicated for me because I don't know color theory well.
+
+00:03:37.992 --> 00:03:43.682
+I just want an orange hue that's the same perceived lightness as my shadow color. Do I really have to use trial and
+
+00:03:43.692 --> 00:03:49.282
+error until I get it to look close enough? Well, no, because I can just do
+
+00:03:49.292 --> 00:03:52.682
+this and done. Wait.
+
+00:03:52.692 --> 00:03:54.482
+What is that window?
+
+00:03:54.492 --> 00:03:58.482
+This is the Dynamic Color Picker from TourBox, the sponsor of this video.
+
+00:03:58.492 --> 00:04:01.982
+The console itself is great for shortcuts and hotkeys.
+
+00:04:01.992 --> 00:04:08.084
+And the Dynamic Color Picker has been one of my favorite tools because it makes selecting colors super effortless.
+
+00:04:08.094 --> 00:04:13.284
+And the Luma color picker makes it super easy to select different colors that look the same lightness to the human
+
+00:04:13.294 --> 00:04:17.284
+eye. I can just drag the slider around to pick a lightness.
+
+00:04:17.294 --> 00:04:23.884
+And all of the colors in this little blob have the same perceived lightness, which is great for painting.
+
+00:04:25.494 --> 00:04:30.784
+color picker, but [music] it's pretty hard. And while the Luma color picker is great, I actually prefer using this
+
+00:04:30.794 --> 00:04:38.184
+triangle most of the time. Others prefer this square. Still others prefer using sliders. And with the brand new dynamic
+
+00:04:38.194 --> 00:04:42.984
+color picker version two, I can have any shape of color picker, or if I want, add
+
+00:04:42.994 --> 00:04:49.484
+some sliders or even all the sliders, as well as other neat features like color history,
+
+00:04:49.494 --> 00:04:54.984
+foreground and background color, or easily creating color swatches from existing images.
+
+00:04:54.994 --> 00:04:59.284
+Anyway, if you want to check out the Tour Box and the dynamic color picker version two, check the link in the
+
+00:05:01.194 --> 00:05:04.784
+But with how good the Luma color picker is, why exactly do I prefer using this
+
+00:05:04.794 --> 00:05:10.984
+triangle most of the time? Quick explanation. Colors have three properties, hue, saturation, and value.
+
+00:05:10.994 --> 00:05:17.084
+The triangle makes adjusting very simple and easy to understand. I can move around on this circle to adjust the hue,
+
+00:05:17.094 --> 00:05:23.784
+move up and down on the triangle to adjust the lightness, and side to side to adjust the saturation. It makes it
+
+00:05:23.794 --> 00:05:28.784
+really easy to select specific colors quickly. Anyway, now I've added a bunch of colors, but there's a problem here.
+
+00:05:28.794 --> 00:05:34.784
+Like it's not bad, but somehow it doesn't have that feeling of translucent dreaminess I'm looking for. Let's
+
+00:05:34.794 --> 00:05:37.084
+compare it with our inspiration pieces.
+
+00:05:37.094 --> 00:05:40.684
+And right away I notice mine is still quite a lot darker. You'd expect that in
+
+00:05:40.694 --> 00:05:45.784
+order to make things look colorful, hue and saturation should be the most important. When in fact, the most
+
+00:05:45.794 --> 00:05:52.884
+critical thing is deliberate and refined value control. So I try lightening up my shading layer and see how the atmosphere
+
+00:05:52.894 --> 00:05:58.284
+changes almost instantly. Now it's really starting to come together. But in order to get that painted effect, it's
+
+00:05:58.294 --> 00:06:03.584
+time to start painting. I stop messing with layers with blending modes and then create a new normal layer on top and
+
+00:06:03.594 --> 00:06:09.385
+just start painting. I start by focusing on cleaning up the lines and the general messiness. I also refine the hair shapes
+
+00:06:09.395 --> 00:06:13.885
+a bunch and add some extra strands. Hmm, but I want all of these pretty colors to
+
+00:06:13.895 --> 00:06:17.685
+stand out even more. So now it's time for a pop quiz.
+
+00:06:17.695 --> 00:06:21.585
+How do you make something in a piece of art look really colorful? A, add a lot
+
+00:06:21.595 --> 00:06:22.685
+of saturated [music] colors to the
+
+00:06:23.995 --> 00:06:28.485
+Or B, add a lot of muddy gray colors to the drawing.
+
+00:06:28.495 --> 00:06:30.985
+The answer is B.
+
+00:06:30.995 --> 00:06:36.385
+This might seem counterintuitive at first, but the most important thing in art is contrast. Someone shouting in a
+
+00:06:36.395 --> 00:06:40.885
+nightclub isn't going to seem all that loud, but you put them in a library and
+
+00:06:40.895 --> 00:06:46.585
+well, you get the idea. This illustration looks super colorful, but if we check, most colors are very
+
+00:06:46.595 --> 00:06:56.185
+desaturated, almost gray, except for some very deliberate pops of color, like here for example, or here, or here. And
+
+00:06:56.195 --> 00:07:00.185
+all the gray around them serve to make them stand out even more. On my drawing,
+
+00:07:00.195 --> 00:07:03.585
+I make sure to keep a lot of grays as well, especially on the hair. So when I
+
+00:07:03.595 --> 00:07:09.485
+add a dark saturated color here, it stands out that much more. This is known as a core shadow.
+
+00:07:09.495 --> 00:07:15.285
+I like to make the core shadow more saturated, which looks really pretty in stylized work. Then I add some bluish
+
+00:07:15.295 --> 00:07:19.685
+highlights to the hair, which look really nice next to the reddish core shadow.
+
+00:07:19.695 --> 00:07:24.085
+And now it's time to add some detail to the eyes. I start by using the lab
+
+00:07:24.095 --> 00:07:29.985
+sliders from the dynamic color picker to add some subtle hue variations to the irises. [music] I've never used lab
+
+00:07:29.995 --> 00:07:34.385
+before, but this is another way of easily selecting colors with the same perceptual brightness. I didn't really
+
+00:07:34.395 --> 00:07:38.485
+find it the most intuitive, but fiddling around with A and B seems to change the
+
+00:07:38.495 --> 00:07:44.185
+hue. Next, I add some sparkles and highlights to the eyes. I really want these highlights to stand out, so it's
+
+00:07:44.195 --> 00:07:47.385
+time for another pop quiz. How do I make something [music] a piece of art look
+
+00:07:47.395 --> 00:07:51.985
+really bright? A, add a lot of bright colors to the drawing, or B, add a lot
+
+00:07:51.995 --> 00:07:54.685
+of dark colors to the drawing.
+
+00:07:54.695 --> 00:07:56.185
+And the [music] answer is
+
+00:07:57.395 --> 00:08:03.485
+Like before, the key is contrast. So I surround these highlights with dark lines and shapes. The final thing to do
+
+00:08:03.495 --> 00:08:05.485
+is to add some detail to the eyelashes.
+
+00:08:05.495 --> 00:08:09.085
+I I by making the eyelashes darker to draw attention to them.
+
+00:08:09.095 --> 00:08:14.387
+but too dark because I don't want to break the value structure. Then I add some triangles to represent clusters of
+
+00:08:15.597 --> 00:08:18.787
+And I think at this point it's starting to look pretty decent.
+
+00:08:18.797 --> 00:08:24.687
+However, I think this illustration is still missing something. If we look again at our inspirations, what exactly
+
+00:08:24.697 --> 00:08:26.587
+is this color on the sleeve meant to be?
+
+00:08:26.597 --> 00:08:33.386
+This is reflected light. In many illustrations, there's usually a very strong direct light source, but it's
+
+00:08:33.396 --> 00:08:39.287
+usually not the only light source. In reality, there's often a lot of ambient light bouncing around, and in outdoor
+
+00:08:39.297 --> 00:08:43.687
+settings this ambient light is often blue due to the sky. So I like to apply
+
+00:08:43.697 --> 00:08:50.387
+it on bottom facing planes like this. It helps define the form even more. Earlier on, I used an airbrush to apply some
+
+00:08:50.397 --> 00:08:55.687
+reflected light to the hair, but I also want to add some reflected light onto this hair ribbon. Painting reflected
+
+00:08:55.697 --> 00:08:59.687
+light is one of my favorite times to use the classic HSV slider. I just grab the
+
+00:08:59.697 --> 00:09:04.787
+shadow color and just move the saturation down a little bit, and that makes the perfect color for reflected
+
+00:09:04.797 --> 00:09:08.187
+light. You can kind of see how this works when we do this while looking at
+
+00:09:08.197 --> 00:09:13.587
+the Luma color picker. If I grab the saturation slider and move it down just a bit, you can see how it moves towards
+
+00:09:13.597 --> 00:09:19.787
+the opposite of the color wheel while getting just a bit lighter at the same time. Convenient. Now, and while sliders
+
+00:09:19.797 --> 00:09:25.487
+are a little less easy to understand, they're great if you want precise control. Anyway, now it's time to clean
+
+00:09:25.497 --> 00:09:30.587
+up the burger. And there's a problem with the burger, which is that, well, it doesn't exactly look very yummy.
+
+00:09:30.597 --> 00:09:35.087
+Typically, an appetizing burger is a lot more brightly colored like this.
+
+00:09:35.097 --> 00:09:39.987
+So I add some saturation and contrast to mine. The bun also looks a little flat,
+
+00:09:39.997 --> 00:09:43.587
+so I make the shadow wider to make it look fluffier. Like before, I make sure
+
+00:09:43.597 --> 00:09:45.487
+to make the core shadow more saturated.
+
+00:09:45.497 --> 00:09:48.987
+I also found a cool set of new sliders that I actually really like. I was
+
+00:09:48.997 --> 00:09:55.887
+looking for more ways of picking colors with the same perceptual brightness when I encountered the LCH sliders.
+
+00:09:55.897 --> 00:10:01.287
+Unlike Lab, LCH looks a lot more familiar to me. In fact, it looks very similar to the HSL sliders, which I
+
+00:10:01.297 --> 00:10:07.187
+actually use a lot. The main difference is that the L here stands for perceptual lightness, which as previously mentioned
+
+00:10:07.197 --> 00:10:09.087
+is super useful.
+
+00:10:09.097 --> 00:10:12.688
+When I'm close to done, I use a tool so powerful that I can only use the
+
+00:10:12.698 --> 00:10:18.588
+lightest touch, color dodge. For a glowy effect, color dodge is your best friend.
+
+00:10:18.598 --> 00:10:23.988
+However, I make sure to use only a little. I worked hard to control my values in this illustration and I don't
+
+00:10:23.998 --> 00:10:29.388
+want to mess them up. And after some final touches, here's what the final result looks like. I don't think I did
+
+00:10:29.398 --> 00:10:35.888
+too bad, but unfortunately I'm still a long way from my inspirations. I think I could have drawn the mouth and the hands
+
+00:10:35.898 --> 00:10:41.488
+better for sure. But that's something I can work on later. Overall, I don't think I did too badly for my first time.
+
+00:10:41.498 --> 00:10:46.998
+Anyway, thank you so much for watching and I'll catch you next time. Bye-bye.
+

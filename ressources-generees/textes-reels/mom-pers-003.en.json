@@ -1,0 +1,32 @@
+[
+ {
+  "debut": 0,
+  "fin": 2,
+  "texte": "WHAT'S WRONG WITH THIS ANGLE?"
+ },
+ {
+  "debut": 2,
+  "fin": 6,
+  "texte": "We often make this mistake when drawing from above"
+ },
+ {
+  "debut": 6,
+  "fin": 13,
+  "texte": "From this angle, the head hides part of the body/"
+ },
+ {
+  "debut": 13,
+  "fin": 16,
+  "texte": "This overlap helps show which part is in front"
+ },
+ {
+  "debut": 16,
+  "fin": 17,
+  "texte": "Try moving the body up behind the head"
+ },
+ {
+  "debut": 21,
+  "fin": 23,
+  "texte": "MORE,TIPSLIKE THIS!"
+ }
+]

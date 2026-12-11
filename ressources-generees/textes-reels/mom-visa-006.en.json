@@ -1,0 +1,52 @@
+[
+ {
+  "debut": 0,
+  "fin": 2,
+  "texte": "Why does this look wrong?"
+ },
+ {
+  "debut": 2,
+  "fin": 3,
+  "texte": "Low angle"
+ },
+ {
+  "debut": 3,
+  "fin": 4,
+  "texte": "High angle"
+ },
+ {
+  "debut": 4,
+  "fin": 6,
+  "texte": "The basic face ratio is 1:1:1"
+ },
+ {
+  "debut": 6,
+  "fin": 9,
+  "texte": "Near = bigger far = smaller"
+ },
+ {
+  "debut": 9,
+  "fin": 13,
+  "texte": "Perspective changes the ratio"
+ },
+ {
+  "debut": 13,
+  "fin": 16,
+  "texte": "Features appear lower ears appear higher"
+ },
+ {
+  "debut": 16,
+  "fin": 19,
+  "texte": "Looking up is the opposite"
+ },
+ {
+  "debut": 19,
+  "fin": 21,
+  "texte": "Adjust the proportions"
+ },
+ {
+  "debut": 21,
+  "fin": 24,
+  "texte": "Does this look better now?"
+ }
+]

@@ -1,0 +1,335 @@
+WEBVTT
+
+00:00:02.760 --> 00:00:06.269
+censé savoir quelles couleurs utiliser comment obtenir même assez bon à faire
+
+00:00:06.279 --> 00:00:11.870
+quelque chose comme ça ou ça ou ce genre de pratique que vous êtes censé faire
+
+00:00:11.880 --> 00:00:16.510
+pour vraiment aller mieux à la couleur je veux vraiment trouver la réponse à ces
+
+00:00:16.520 --> 00:00:21.790
+questions donc j'ai fait beaucoup de recherche et beaucoup de pratique j'ai aussi fait beaucoup de
+
+00:00:21.800 --> 00:00:27.950
+Mais je vais vous les expliquer pour que vous n'ayez pas à les faire, alors commençons par cette simple
+
+00:00:27.960 --> 00:00:33.709
+On ne va pas commencer à parler du spectre électromagnétique.
+
+00:00:33.719 --> 00:00:37.830
+parler de la façon dont nous, en tant qu'artistes, pensons à la couleur et au plaisir est ce que vous appelez amusant
+
+00:00:37.840 --> 00:00:42.190
+Je ne pense pas que ce soit amusant du tout il y a tellement de couleurs comment sommes-nous censés
+
+00:00:42.200 --> 00:00:45.750
+Surveillez-les tous comment sommes-nous censés savoir lesquels utiliser ainsi
+
+00:00:45.760 --> 00:00:52.430
+avant que nous puissions commencer à parler de couleurs nous allons trouver un moyen de les organiser pour que nous puissions réellement commencer à rapprocher
+
+00:00:52.440 --> 00:00:58.310
+Regardez-les vous avez peut-être entendu parler de RGB ou cmk ou d'autres modèles de mélange de couleurs
+
+00:00:58.320 --> 00:01:01.990
+qui sont propres et cool mais aujourd'hui je vais passer par une autre façon de
+
+00:01:02.000 --> 00:01:08.109
+approcher la couleur que je pense est vraiment utile pour les artistes numériques cette partie pourrait obtenir un peu technique, mais
+
+00:01:08.119 --> 00:01:13.510
+Croyez-moi, il est important de comprendre les choses afin que nous puissions penser correctement à la couleur dans notre travail il ya un couple de
+
+00:01:13.520 --> 00:01:19.469
+propriétés importantes qui nous sont très utiles en tant qu'artistes numériques la Hue d'une couleur est l'identité réelle de la
+
+00:01:19.479 --> 00:01:24.310
+couleur où il est sur la roue de couleur si c'est rouge bleu ou une autre couleur si je
+
+00:01:24.320 --> 00:01:31.510
+vous a demandé quelle couleur cela était probablement vert comment à propos de celui-ci aussi vert la valeur d'une couleur est sa légèreté ou
+
+00:01:31.520 --> 00:01:37.990
+Darkness maintenant nous voulons parler de la couleur colorée d'une couleur deux concepts liés à qui sont la saturation et
+
+00:01:38.000 --> 00:01:45.870
+la saturation de la chroma est un terme générique pour déterminer à quel point une couleur est intense et assez confuse est parfois définie légèrement
+
+00:01:45.880 --> 00:01:54.030
+différent dans différents espaces de couleur mais en bref la saturation d'une couleur est sa pureté une couleur peut être vraiment sombre
+
+00:01:54.040 --> 00:02:00.830
+mais encore très saturé si elle n'a pas d'autres couleurs mélangées dans un concept connexe mais différent de Satur ation est
+
+00:02:00.840 --> 00:02:07.149
+chroma est combien forte une couleur est combien pow il a plus loin
+
+00:02:07.159 --> 00:02:11.910
+est d'un gris de la même valeur plus c'est chroma une haute couleur chroma
+
+00:02:11.920 --> 00:02:19.350
+sera toujours saturée, mais une couleur saturée peut ne pas avoir de chroma élevé si nous regardons le Picker de couleur ici les couleurs
+
+00:02:19.360 --> 00:02:26.630
+avec saturation maximale sont le long de l'extrémité droite du carré alors que la couleur avec le chroma maximum est toujours à
+
+00:02:26.640 --> 00:02:33.750
+en haut à droite de la place et voici la chose intéressante à propos de chroma chaque UE a un chroma maximum à différents
+
+00:02:33.760 --> 00:02:41.670
+valeurs par exemple jaune a un haut chroma à des valeurs élevées rouge a un haut chroma à des valeurs moyennes et bleu a un
+
+00:02:41.680 --> 00:02:46.910
+haute chroma à de faibles valeurs, vous ne serez jamais en mesure d'avoir un haut chroma jaune à
+
+00:02:46.920 --> 00:02:54.070
+valeurs plus sombres et de même vous ne pouvez pas avoir un bleu de chroma élevé à des valeurs plus légères vous pouvez tester cela vous-même essayer
+
+00:02:54.080 --> 00:02:59.270
+peindre sur des valeurs grises avec une couche de couleur c'est important de garder à l'esprit parce que contrôler vos valeurs pendant
+
+00:02:59.280 --> 00:03:05.990
+vous peinture est incroyablement important voici un exemple où j'ai un peu foiré sur cela grâce à fua pour pointer
+
+00:03:06.959 --> 00:03:11.430
+Si vous voulez en savoir plus à ce sujet, je recommande le livre couleur et lumière par
+
+00:03:11.440 --> 00:03:15.390
+James Gurnie J'ai laissé un lien dans la description si vous voulez en savoir plus
+
+00:03:15.400 --> 00:03:19.309
+Ok maintenant je veux parler un peu de la relativité des couleurs d'accord donc certains
+
+00:03:19.319 --> 00:03:24.750
+les gens ont entendu parler de la relativité de la couleur et je pense que la chose habituelle à faire dans ce cas est de choisir la couleur d'une image
+
+00:03:24.760 --> 00:03:29.789
+Et allez comme si vous pensiez que c'était bleu, c'est en fait orange que vous êtes idiot ou
+
+00:03:29.799 --> 00:03:34.949
+quelque chose comme ça c'est cool et tout mais comment est-ce vraiment utile la chose importante à retenir sur les couleurs
+
+00:03:34.959 --> 00:03:40.190
+est que nous percevons la couleur différemment selon les couleurs qu'ils sont entourés de cette couleur pourrait sembler bleu
+
+00:03:40.200 --> 00:03:46.470
+dans un endroit mais orange dans d'autres endroits les propriétés absolues des couleurs elles-mêmes ne sont pas si importantes
+
+00:03:46.480 --> 00:03:53.190
+sont beaucoup plus intéressants dans le contexte c'est pourquoi penser aux couleurs en termes de température de couleur est généralement plus
+
+00:03:53.200 --> 00:03:59.270
+utile puisque toutes les couleurs sont relatives de toute façon si vous coupez la roue de couleur en deux, vous pouvez à peu près les séparer en
+
+00:03:59.280 --> 00:04:05.869
+couleurs chaudes et fraîches bien qu'il ya une discussion sur exactement où la roue devrait être coupées couleurs chaudes sont ceux
+
+00:04:05.879 --> 00:04:10.309
+plus près de Rouge ils ont tendance à vous faire penser à la chaleur ou la chaleur d'où le nom
+
+00:04:10.319 --> 00:04:16.830
+alors que les couleurs fraîches sont l'inverse celles plus proches du bleu c'est un vocabulaire important à avoir parce que souvent
+
+00:04:16.840 --> 00:04:22.749
+alors que les artistes sont la peinture ils ont besoin de faire une couleur qui semble plus chaud ou semble plus cool et simplement utiliser
+
+00:04:22.759 --> 00:04:28.270
+rouge ou bleu dans votre peinture n'est pas toujours la façon dont vous pouvez faire cela une façon soignée de penser à
+
+00:04:28.280 --> 00:04:36.029
+couleurs est comme votre marche à travers un espace de couleur se rappeler ce bleu qui est en fait couleur orange ici sûr
+
+00:04:36.039 --> 00:04:41.629
+c'est orange mais par rapport aux couleurs autour il a marché vers le bleu dans l'espace de couleur laissez-moi vous montrer ce que je
+
+00:04:41.639 --> 00:04:47.430
+moyen en marchant du jaune au bleu puisqu'ils sont opposés les uns aux autres sur la roue de couleur ou les couleurs gratuites
+
+00:04:47.440 --> 00:04:54.029
+nous pouvons marcher à travers le centre de la roue de couleur et vous remarquerez que le centre de cette roue de couleur est gris là
+
+00:04:54.039 --> 00:04:59.909
+simplement en désaturant le jaune nous avons réussi à marcher vers le bleu une autre façon d'y penser est si prendre
+
+00:04:59.919 --> 00:05:04.870
+une couleur jaune et peindre sur un bleu avec un pinceau faible opacité, vous pourrez également
+
+00:05:04.880 --> 00:05:11.270
+peu à peu marcher vers le bleu remarquer qu'il se déplace à travers les Grays avant d'arriver à Blue cependant si vous juste
+
+00:05:11.280 --> 00:05:16.110
+Je voulais marcher jusqu'au rouge depuis le jaune le plus court sentier est autour du bord donc nous
+
+00:05:16.120 --> 00:05:21.230
+jamais voir ces couleurs désaturées il y a une tonne plus vous pourriez entrer dans mais si vous voulez en savoir plus vous pouvez vérifier
+
+00:05:21.240 --> 00:05:25.029
+de Devin Corwin qui a une tonne de ressources gratuites et payées sur
+
+00:05:25.039 --> 00:05:28.749
+couleur donc j'ai parlé d'un tas entier de la théorie, mais maintenant il est temps de
+
+00:05:28.759 --> 00:05:34.749
+l'appliquer vous ne pouvez pas apprendre sans pratiquer après tout alors comment vous obtenez vraiment bon à la couleur j'ai fait mon très
+
+00:05:34.759 --> 00:05:39.830
+première étude de couleur il y a environ un an et il ressemble à ceci pour cet exercice I
+
+00:05:39.840 --> 00:05:45.469
+utilisé un pinceau dur et simplement essayé de copier les couleurs de la référence aussi près que je le pouvais sans utiliser l'œil
+
+00:05:45.479 --> 00:05:50.350
+droper outil je suppose que ce n'est pas si mauvais mais il n'a pas l'air aussi lisible que le
+
+00:05:50.360 --> 00:05:55.950
+photos de référence et si nous faisons les images graysscale vous pouvez voir que je n'ai pas été tout à fait capable de regrouper mes valeurs
+
+00:05:55.960 --> 00:06:02.510
+correctement euh la lumière réfléchie est un peu trop brillante J'ai beaucoup lutté sur cela J'ai eu un temps très difficile
+
+00:06:02.520 --> 00:06:06.589
+trouver comment obtenir la couleur que je cherchais à partir de la couleur Picker Hue
+
+00:06:06.599 --> 00:06:13.230
+valeur de saturation il y avait beaucoup trop de variables pour gâcher avec pas étonnant que j'ai merdé mais fua est venu à la rescousse
+
+00:06:13.240 --> 00:06:20.550
+avec cette pointe étonnante apparemment beaucoup de ce qui ressemble aux variations de Hue sont simplement la saturation et les changements de valeur dans
+
+00:06:20.560 --> 00:06:26.629
+fait utiliser moins de Hues peut donner à votre image un ton cohérent j'ai essayé de suivre ses conseils et essayé d'obtenir la couleur I
+
+00:06:26.639 --> 00:06:32.550
+voulu en utilisant seulement la saturation et la luminosité light liers avec une variable de moins de la façon dont j'ai pu
+
+00:06:32.560 --> 00:06:37.950
+rapidement trouver la couleur que je voulais beaucoup plus facilement alors j'ai été en mesure de terminer ces études en lumière nuageuse et
+
+00:06:37.960 --> 00:06:46.350
+soleil direct sans trop d'ennuis cependant c'est à ce moment que j'ai rencontré cette image au coucher du soleil
+
+00:06:46.360 --> 00:06:50.790
+ou Sunrise je ne suis pas sûr qui il ressemblait à l'image était principalement orange donc je
+
+00:06:50.800 --> 00:06:57.070
+a essayé de s'en tenir à une majorité orange Hue essayer de comprendre quelle couleur les nuages étaient très difficile sur ce
+
+00:06:57.080 --> 00:07:03.909
+J'étais particulièrement mécontent quand j'ai réalisé quelle couleur sont les nuages Brown ce qui pourrait mal tourner avec brun
+
+00:07:03.919 --> 00:07:08.150
+nuages J'ai aussi beaucoup lutté en essayant de peindre la lumière sur l'eau
+
+00:07:08.160 --> 00:07:11.830
+essayé d'éviter d'en utiliser trop Je pense que j'ai été obligé d'utiliser certains
+
+00:07:11.840 --> 00:07:17.830
+jaune ici pour obtenir des couleurs chroma supérieures je jure couleur est une sorte de fou ancienne magie noire
+
+00:07:17.840 --> 00:07:23.390
+incapable de capturer la lumière qui brille à travers les feuilles de Palm en changeant simplement la saturation si clairement j'étais
+
+00:07:23.400 --> 00:07:30.670
+supposé changer H parfois mais quand tout cela était très confus alors une fois de plus, je suis retourné à mon art senis
+
+00:07:30.680 --> 00:07:34.670
+pour l'aide et heureusement je n'ai pas eu à attendre trop longtemps pour que Ian vienne
+
+00:07:34.680 --> 00:07:41.430
+sauvetage, il a expliqué les raisons que les changements hu se produisent en réalité, que ce soit le changement de couleur locale ou peut-être
+
+00:07:41.440 --> 00:07:47.230
+différentes sources de lumière colorées il a dit qu'il était important de comprendre comment la lumière et les matériaux interagissent pour que vous puissiez
+
+00:07:47.240 --> 00:07:53.469
+observer et décomposer votre référence et exagérer ces relations de couleur si nécessaire il m'a également encouragé à
+
+00:07:53.479 --> 00:08:01.909
+peinture de la vie parce que dans les photos ces décisions sur les relations de valeur ont déjà été faites Julia a également offert quelques conseils et
+
+00:08:01.919 --> 00:08:08.270
+a expliqué comment je pouvais garder à l'esprit les idées majeures que je voulais mettre en avant et ma couleur clé à ces idées par exemple
+
+00:08:08.280 --> 00:08:13.990
+saisir la sensation de la lumière chaude sur la mer serait différent que d'essayer de capturer les tons frais dans le
+
+00:08:14.000 --> 00:08:18.430
+sable ou je pourrais même utiliser des mots Vibe comme nostalgique ou triste pour affecter comment je voulais
+
+00:08:18.440 --> 00:08:22.430
+pour utiliser mes couleurs elle m'a montré des exemples de comment même des peintures ou des photos de la
+
+00:08:22.440 --> 00:08:28.950
+même sujet pourrait se sentir différent selon les couleurs que nous avons choisi d'utiliser elle a fait une peinture rapide sur mon dessin
+
+00:08:28.960 --> 00:08:35.670
+et fait le fond un peu plus frais pour faire ressortir la chaleur de l'hamac au premier plan il y avait aussi un
+
+00:08:35.680 --> 00:08:44.389
+J'ai peut-être eu du mal avec ce tableau et c'est parce que la référence était AI.
+
+00:08:44.399 --> 00:08:51.350
+n'a pas remarqué où est cette ombre fraîche même venant de regarder cet arbre qui grandit de nulle part peut-être c'est pourquoi
+
+00:08:51.360 --> 00:08:55.030
+Je me battais tellement avec la couleur ce n'est même pas réel j'ai juste attrapé un
+
+00:08:55.040 --> 00:09:00.750
+image de Google qui a l'air joli et n'a pas l'air trop dur, mais s'avère que c'était de Adobe stock et certaines personnes
+
+00:09:00.760 --> 00:09:06.509
+pourrait se souvenir d'un certain dragon qui est venu d'Adobe stock qui a obtenu une certaine compagnie de tablette en difficulté maintenant que je
+
+00:09:06.519 --> 00:09:10.590
+J'ai passé du temps à m'entraîner, c'est le temps d'essayer de l'utiliser dans mon propre travail.
+
+00:09:10.600 --> 00:09:16.150
+ont remarqué que j'ai mis mon Pokémon Claud sire préféré dans chacune de mes études de couleurs et cette peinture était
+
+00:09:16.160 --> 00:09:20.190
+Je ne serai pas différent si j'allais faire des études d'art.
+
+00:09:20.200 --> 00:09:24.110
+que j'ai trouvé un moyen de l'apprécier j'ai toujours utilisé une référence ici mais je
+
+00:09:24.120 --> 00:09:30.069
+décidé que j'allais essayer de faire des choix de couleur plus délibérés par exemple je pensais faire toutes les couleurs plus chaudes
+
+00:09:30.079 --> 00:09:35.269
+serait faire le burger regarder plus délicieux J'étais également particulièrement prudent de garder la laitue regarder très
+
+00:09:35.279 --> 00:09:40.829
+saturée de sorte qu'il semblait que la lumière traversait les feuilles lorsque la lumière traversait l'organisme
+
+00:09:40.839 --> 00:09:46.550
+matériel il a tendance à paraître très saturé j'ai lutté un peu avec l'arrière-plan et finalement réalisé que qui que
+
+00:09:46.560 --> 00:09:53.190
+cette photographie alimentaire étonnante a probablement choisi cette couleur de fond pour une raison donc aller avec le même travail joli
+
+00:09:53.200 --> 00:09:58.430
+Et voilà les résultats finals, je pense que j'ai bien fait, mais il y a
+
+00:09:58.440 --> 00:10:02.590
+définitivement encore un long chemin à parcourir pour moi sur mon voyage de couleur J'ai à peine commencé
+
+00:10:02.600 --> 00:10:07.790
+apprendre de toute façon je trouve la couleur vraiment compliqué et difficile et il ya encore des tonnes pour moi d'apprendre si vous voulez
+
+00:10:07.800 --> 00:10:11.350
+pour acheter la brosse que j'utilise pour ces études, vous pouvez l'acheter sur mon chemin de chewing-gum
+
+00:10:11.360 --> 00:10:14.949
+lien dans la description si vous avez trouvé l'un de ces utiles faire une étude de couleur de la
+
+00:10:14.959 --> 00:10:20.470
+S'abonner bouton vous voir la prochaine fois alors que nous ne allons pas commencer à parler du spectre électromatique nous sommes
+
+00:10:20.480 --> 00:10:24.790
+on ne va pas commencer à parler de l'électroaimant on ne va pas commencer à parler de l'électro ok alors on est
+
+00:10:24.800 --> 00:10:26.030
+ne va pas commencer à parler de
+

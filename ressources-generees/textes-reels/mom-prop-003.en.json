@@ -1,0 +1,22 @@
+[
+ {
+  "debut": 1,
+  "fin": 4,
+  "texte": "Female hips are wider. Male hips are narrower."
+ },
+ {
+  "debut": 4,
+  "fin": 7,
+  "texte": "Female hips sit lower. Male hips sit higher."
+ },
+ {
+  "debut": 7,
+  "fin": 13,
+  "texte": "Female shoulders are about half a head wider."
+ },
+ {
+  "debut": 13,
+  "fin": 16,
+  "texte": "Think in simple shapes."
+ }
+]

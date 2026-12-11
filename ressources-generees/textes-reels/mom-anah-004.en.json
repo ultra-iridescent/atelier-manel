@@ -1,0 +1,32 @@
+[
+ {
+  "debut": 1,
+  "fin": 6,
+  "texte": "Start with 2 rectangles"
+ },
+ {
+  "debut": 6,
+  "fin": 11,
+  "texte": "Keep this ratio"
+ },
+ {
+  "debut": 12,
+  "fin": 14,
+  "texte": "Upper arm ends around the ribs"
+ },
+ {
+  "debut": 16,
+  "fin": 21,
+  "texte": "To rotate it, make the rectangles 3D"
+ },
+ {
+  "debut": 21,
+  "fin": 27,
+  "texte": "Follow the same steps and ratio"
+ },
+ {
+  "debut": 29,
+  "fin": 31,
+  "texte": "Pretty simple, right?"
+ }
+]

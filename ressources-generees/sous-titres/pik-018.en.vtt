@@ -1,0 +1,425 @@
+WEBVTT
+
+00:00:01.439 --> 00:00:06.070
+drawings, but you don't really know where to start? Or maybe you want to brush up on your shading techniques? I'm
+
+00:00:06.080 --> 00:00:12.070
+going to share three secret techniques that I use to add color to my drawings, and also share some theory and knowledge
+
+00:00:12.080 --> 00:00:17.670
+that I use to help my illustrations stand out. Let's get started. We'll start with this, the simplest kind of
+
+00:00:17.680 --> 00:00:23.109
+shading. It's commonly called cell shading, short for celluloid, named after the transparent sheets that were
+
+00:00:23.119 --> 00:00:28.390
+once used in 2D animation, since that's where this shading style was first popularized. I think it's pretty clear
+
+00:00:28.400 --> 00:00:32.549
+to see that the parts that are in shadow are darker than those in light. But
+
+00:00:32.559 --> 00:00:39.350
+before we can get to the actual shading techniques and shading methods, we have to answer an important question. Where
+
+00:00:39.360 --> 00:00:44.630
+exactly are you supposed to put these shadows? If we look at this illustration, the shadow shape looks so
+
+00:00:44.640 --> 00:00:46.790
+complicated in order to figure this out.
+
+00:00:46.800 --> 00:00:51.910
+So the first thing we have to think about is light. And lighting can of course get very complicated, but we'll
+
+00:00:51.920 --> 00:00:57.830
+think about the simplest scenario, a single primary light source. This makes it easier to figure out where the
+
+00:00:57.840 --> 00:01:03.670
+shadows should go. We'll start by thinking about some basic geometric shapes like a sphere, cone, and cube.
+
+00:01:03.680 --> 00:01:10.149
+And the shadows look like this. Of course, this changes with the position of the light. And if we draw a wireframe
+
+00:01:10.159 --> 00:01:16.070
+on top to look at the planes, notice that the planes facing away from the light source are the ones in shadow.
+
+00:01:16.080 --> 00:01:19.350
+These shadows are called form shadows.
+
+00:01:19.360 --> 00:01:25.590
+We can keep this in mind to help place shadows on more complicated structures as well, such as human faces and bodies.
+
+00:01:25.600 --> 00:01:30.310
+We can try imagining a wireframe on those structures or try to break them down into shapes you're more familiar
+
+00:01:30.320 --> 00:01:36.469
+with to estimate where the shadows might be. But form shadows aren't the only shadows there are. We also have cast
+
+00:01:36.479 --> 00:01:43.030
+shadows. We cast shadows on the ground, which I'm sure we're all well aware of, but also on ourselves. This can be
+
+00:01:43.040 --> 00:01:48.870
+pretty tricky to calculate, which is why it's important to gradually develop a sense of 3D space. That's why I like to
+
+00:01:48.880 --> 00:01:55.190
+recommend that people draw boxes, but that's a topic for another video. Let's focus on how we can achieve a result
+
+00:01:55.200 --> 00:02:02.469
+like this. Let me introduce you to the first of the three secret techniques, layer styles. Okay, that's actually not
+
+00:02:02.479 --> 00:02:05.510
+a secret at all, but this is YouTube, so I got to ham it up at least a little
+
+00:02:05.520 --> 00:02:09.430
+bit. Let me explain. First, I like to start by doing a sketch and then doing
+
+00:02:09.440 --> 00:02:13.430
+clean lines on top of that. Then I create a layer below my lines. You can
+
+00:02:13.440 --> 00:02:19.750
+use any drawing application for this, but I'm using Clip Studio Paint. On that layer, I add my flat colors. These are
+
+00:02:19.760 --> 00:02:25.430
+also known as local colors, which is the true color of whatever it is you're drawing. Because it's below my line art
+
+00:02:25.440 --> 00:02:30.390
+layer, I don't have to worry about coloring over my lines. You can just color them in like you would a coloring
+
+00:02:30.400 --> 00:02:36.229
+book using your brush. But often times, digital apps have tools to help make it easier. For instance, the bucket tool or
+
+00:02:36.239 --> 00:02:40.470
+the lasso tool. Some people like to separate every color into its own layer.
+
+00:02:40.480 --> 00:02:44.790
+But I find that having too many layers is confusing. So, I like to do all my
+
+00:02:44.800 --> 00:02:48.630
+flat colors on one layer. Once you've done that, we can now create a new layer
+
+00:02:48.640 --> 00:02:55.030
+on top of your flat colors. And change the blending mode to multiply. There's some math behind it, but in short,
+
+00:02:55.040 --> 00:03:00.390
+anything you put on this layer will darken the layer below it. This makes it super easy and convenient to paint
+
+00:03:00.400 --> 00:03:04.869
+shadows. Typically though, you don't just want to pick some shade of gray.
+
+00:03:04.879 --> 00:03:10.550
+But we want a bit of color in our shadows. Painting with just gray or black can make your shadows look dull or
+
+00:03:10.560 --> 00:03:12.790
+muddy. But what color should you pick?
+
+00:03:12.800 --> 00:03:17.750
+It's really up to you, especially if you're not drawing your character in a background. Typically, I like to pick a
+
+00:03:17.760 --> 00:03:24.309
+bluish color. That's because shadows are often affected by ambient light bouncing around. And in an outdoor setting, that
+
+00:03:24.319 --> 00:03:28.470
+ambient light is going to be the same color as the sky, which is blue.
+
+00:03:28.480 --> 00:03:35.190
+However, this usually doesn't look very good on skin in general. Shadows on skin tend to be warmer due to subsurface
+
+00:03:35.200 --> 00:03:40.550
+scattering. That's a big word, I know, but that basically means that light is partially absorbed by skin, bounces
+
+00:03:40.560 --> 00:03:45.750
+around a little bit in the blood and tissue, and then bounces back out. You can see this most clearly when you hold
+
+00:03:45.760 --> 00:03:48.949
+your hand up to the light. And because of that, I like to make sure that the
+
+00:03:48.959 --> 00:03:56.149
+shadows on the skin are a little bit reddish. But even after all of that, sometimes with only two colors, I feel
+
+00:03:56.159 --> 00:04:01.830
+like this looks a little boring. Isn't there anything we can do to make this look more interesting? Thankfully, yes.
+
+00:04:01.840 --> 00:04:07.910
+One thing I really like doing is varying the local colors a little bit. Instead of having just flat colors, I like using
+
+00:04:07.920 --> 00:04:14.149
+the airbrush to brush in some variations. For example, I like adding some redness on the nose and cheeks. I
+
+00:04:14.159 --> 00:04:19.509
+also like to lock the transparency of my shadow layer and brush in some soft gradients there as well. And instantly,
+
+00:04:19.519 --> 00:04:23.590
+this makes it look a little bit more dynamic. Another thing we can do is add
+
+00:04:23.600 --> 00:04:29.749
+highlights. I make a separate light layer on top to add rim light or some highlights, especially on the hair. As
+
+00:04:29.759 --> 00:04:35.670
+for the blending mode for this, I find that screen, overlay, or add all work fine. Experiment to see what you like.
+
+00:04:35.680 --> 00:04:41.670
+In particular, though, I really like the hard light layer style because it's a combination of multiply and screen in
+
+00:04:41.680 --> 00:04:48.150
+one layer. This is pretty convenient if you're like me and you get confused by having too many layers. But what if this
+
+00:04:48.160 --> 00:04:50.870
+isn't enough? What about soft shading?
+
+00:04:50.880 --> 00:04:56.790
+Real life isn't all just hard shadows like this. But before we can get into soft shading, I think it's important to
+
+00:04:56.800 --> 00:05:03.510
+understand the basics of how shadows work. Let's take a look at form shadows again and break it down further. Notice
+
+00:05:03.520 --> 00:05:10.790
+that this part of the shadow closest to the light actually tends to be the darkest. This is called the core shadow
+
+00:05:10.800 --> 00:05:19.189
+or terminator. But why is it the darkest? Why is it lighter here? This is due to the reflected light. Remember
+
+00:05:19.199 --> 00:05:25.590
+that light can bounce off surfaces to lighten the shadow a bit. In this case, it's kind of bouncing off this imaginary
+
+00:05:25.600 --> 00:05:32.070
+white table. But it's important to make sure that this reflected light isn't too bright since it'll never be as bright as
+
+00:05:32.080 --> 00:05:39.110
+the direct light source and that cast shadows can also be affected by that reflected light. There's also a
+
+00:05:39.120 --> 00:05:44.629
+different kind of shadow that I haven't talked about before. And I think this shadow is actually the most important
+
+00:05:44.639 --> 00:05:48.629
+shadow to remember if you want your shading to look lifelike and 3D.
+
+00:05:48.639 --> 00:05:56.310
+Occlusion shadows. This type of shadow has nothing to do with the direction of the light. Basically, it's a very dark
+
+00:05:56.320 --> 00:06:02.629
+shadow that occurs when two surfaces are close together or touching. And it happens because light can't get into
+
+00:06:02.639 --> 00:06:08.870
+these tiny little crevices. I find that including these shadows can make a big difference. You either add them onto a
+
+00:06:08.880 --> 00:06:13.909
+new layer or sometimes I like to incorporate into line art by blending and smudging the lines a little bit. But
+
+00:06:13.919 --> 00:06:21.749
+there's still one important key difference between this and this. And that's of course because of the edges.
+
+00:06:21.759 --> 00:06:27.909
+There are different type of edges. Hard edges which imply a sharper corner and soft edges which represent softer curves
+
+00:06:27.919 --> 00:06:30.629
+and some weird in between edges as well.
+
+00:06:30.639 --> 00:06:35.350
+If we want to start softening those edges, we can either use an airbrush to do it or use blending tools to start
+
+00:06:35.360 --> 00:06:43.830
+softening those hard edges. But we do have to be careful here because there is a trap. one that I personally completely
+
+00:06:43.840 --> 00:06:50.390
+fell into. When I first started doing soft shading, I really admired beautifully rendered pieces like this or
+
+00:06:50.400 --> 00:06:56.550
+this. I really wanted to achieve this kind of almost soft, ethereal look. So, I started softening and blending out all
+
+00:06:56.560 --> 00:07:02.629
+of my edges. But, strangely enough, when I started blending out the edges in my illustrations, it didn't look like this.
+
+00:07:02.639 --> 00:07:09.350
+It looked blurry or even muddy. It felt flat instead of soft. Why is that? to
+
+00:07:09.360 --> 00:07:15.270
+find out. If we take a closer look at some of these gorgeous illustrations, we notice that not all of the edges are
+
+00:07:15.280 --> 00:07:20.950
+soft. It's important to remember that contrast and variety and edge types are important to make your illustration look
+
+00:07:20.960 --> 00:07:27.110
+appealing. Layering all these multiply and hard light and overlight layers works pretty well, but I realize it has
+
+00:07:27.120 --> 00:07:33.350
+a pretty major weakness. Let's say there's a specific color you want to use. With all these blending layers
+
+00:07:33.360 --> 00:07:37.270
+stacked on top, it can be pretty hard to predict what the final color is going to
+
+00:07:37.280 --> 00:07:42.629
+be. Besides, isn't that over complicating things? It would be easier if you can simply pick a color and apply
+
+00:07:42.639 --> 00:07:50.390
+it to your drawing, right? And you can absolutely do that. This is the even less secret technique number two. Just
+
+00:07:50.400 --> 00:07:54.550
+do it. Just create a layer you want to add color to. Don't touch the blending
+
+00:07:54.560 --> 00:08:01.350
+modes. Select a color from your color picker and just start painting. When you want to add shadows, grab a darker color
+
+00:08:01.360 --> 00:08:07.430
+and paint it on top. Simple, easy is what I wish I could say because I
+
+00:08:07.440 --> 00:08:10.309
+actually find this really, really hard.
+
+00:08:10.319 --> 00:08:12.309
+Let's go back to picking shadow colors.
+
+00:08:12.319 --> 00:08:15.830
+I said it should be darker, but like how much darker? Should we move it to the
+
+00:08:15.840 --> 00:08:22.309
+left, to the right? Maybe we should change the color a little bit. What's the right color to pick? So, this is
+
+00:08:22.319 --> 00:08:27.830
+where color theory comes into play. All colors have three important properties.
+
+00:08:27.840 --> 00:08:34.949
+Hue, represented by where on the color wheel it is. saturation or how vibrant or colorful the color is. Moving to the
+
+00:08:34.959 --> 00:08:36.709
+right makes the color more saturated.
+
+00:08:36.719 --> 00:08:44.310
+And finally, value or brightness. This is how light or dark a color is. Moving upwards makes the color brighter. It's
+
+00:08:44.320 --> 00:08:48.870
+worth noting though that of course there are different color pickers depending on your drawing application of choice.
+
+00:08:48.880 --> 00:08:55.509
+Saturation or lightness might be arranged differently or in reverse, but hopefully you still get the idea.
+
+00:08:55.519 --> 00:09:00.949
+You can even use these sliders to pick your colors instead, which is what I personally prefer using. But as I was
+
+00:09:00.959 --> 00:09:03.350
+saying, color theory is complicated.
+
+00:09:03.360 --> 00:09:05.829
+This is all only scratching the surface.
+
+00:09:05.839 --> 00:09:12.150
+Lots of things affect the color of a shadow, such as ambient light, material, and to know all this requires a lot of
+
+00:09:12.160 --> 00:09:19.350
+study and practice that I haven't done yet. So honestly, I rarely use this technique simply because I don't
+
+00:09:19.360 --> 00:09:23.030
+understand color very well. The only time I do is when I have some kind of
+
+00:09:23.040 --> 00:09:30.070
+clear color reference. So for me, it's definitely easier to tackle all this hue, saturation, and value stuff. one
+
+00:09:30.080 --> 00:09:35.829
+step at a time. And out of these three things, one is actually the most important for making striking
+
+00:09:35.839 --> 00:09:42.710
+illustrations, and that is value. Values are probably the most crucial thing when it comes to the overall readability of a
+
+00:09:42.720 --> 00:09:48.949
+composition. But how can we make sure our piec's values are good? One simple way of checking is to simply convert our
+
+00:09:48.959 --> 00:09:54.550
+illustration to black and white. Create a layer on top with the blending mode set to color or saturation. Then you
+
+00:09:54.560 --> 00:09:56.470
+simply fill the whole layer with black.
+
+00:09:56.480 --> 00:10:02.310
+Then zoom out to check that everything is still readable when the piece is small. Due to kind of complicated color
+
+00:10:02.320 --> 00:10:07.670
+theory reasons, this won't be a completely accurate representation of the true values, but it's probably close
+
+00:10:07.680 --> 00:10:14.949
+enough for our purposes. However, having to check the values over and over again can get pretty annoying. If values are
+
+00:10:14.959 --> 00:10:21.269
+so important, wouldn't it be easier to design a drawing around values from the ground up? And fortunately, there is a
+
+00:10:21.279 --> 00:10:29.430
+way to do this. Introducing the not so secret technique number three, grayscale to color. This method seems like magic
+
+00:10:29.440 --> 00:10:35.990
+sometimes. Instead of going straight in with flat colors, I start with shades of gray. Then I gradually blend and soften
+
+00:10:36.000 --> 00:10:42.069
+my edges as needed. When I'm satisfied with how my painting looks in black and white, then I can start adding color.
+
+00:10:42.079 --> 00:10:47.269
+Once again, we can use the power of layers with blending modes here. By creating a layer on top with the color
+
+00:10:47.279 --> 00:10:51.190
+blending mode, we can paint on top to colorize the image. Then a little bit of
+
+00:10:51.200 --> 00:10:59.670
+refining and done. Except if anyone has tried this method, then they know it's not so easy. One really common issue
+
+00:10:59.680 --> 00:11:06.150
+that a lot of people seem to encounter when adding colors is that it looks really washed out or muddy even. Here's
+
+00:11:06.160 --> 00:11:11.190
+an example. Let's say you want to color in this circle a vibrant yellow color.
+
+00:11:11.200 --> 00:11:15.430
+So you create a color layer on top. Pick the most intense yellow color you can.
+
+00:11:15.440 --> 00:11:19.670
+And oh, that does not look very vibrant.
+
+00:11:19.680 --> 00:11:25.910
+How can you make the yellow look less dirty? The answer, you can't. At least not without some changes to your
+
+00:11:25.920 --> 00:11:31.990
+grayscale painting. Something important to realize is that different hues have max saturation at different values or
+
+00:11:32.000 --> 00:11:37.670
+brightnesses. You can easily make the same circle a bright red, but for yellow, you'll need to make that gray
+
+00:11:37.680 --> 00:11:39.829
+lighter. So, what does that mean for us?
+
+00:11:39.839 --> 00:11:45.509
+When doing our grayscale painting, we can't just paint without thinking. We have to know in advance what color
+
+00:11:45.519 --> 00:11:51.509
+things are going to be and how saturated we want those colors. And I actually find this pretty hard, but luckily for
+
+00:11:51.519 --> 00:11:55.750
+me, there is a way of making it just a bit easier. The color layer blending
+
+00:11:55.760 --> 00:12:01.829
+mode is very unforgiving. So, I actually prefer to use the overlay layer. The overlay layer basically works like the
+
+00:12:01.839 --> 00:12:07.509
+hard light layer except with the layer order reversed. And the nice thing about it is that you don't have to be quite as
+
+00:12:07.519 --> 00:12:13.350
+precise with your values. You can still adjust them as you add color. It does however mean I need to occasionally
+
+00:12:13.360 --> 00:12:19.509
+change the piece to grayscale to make sure I haven't changed my values too much. There's also one key tip to
+
+00:12:19.519 --> 00:12:26.310
+remember to prevent muddiness. Make sure the shadows are a different color to the light. Change the saturation and the hue
+
+00:12:26.320 --> 00:12:29.750
+a little bit. And don't forget that once the base colors are down, you can paint
+
+00:12:29.760 --> 00:12:35.750
+on top of everything else to refine things and really tie things together and get those details just right. And
+
+00:12:35.760 --> 00:12:39.350
+there you have it, the three not very secret techniques that I like to use to
+
+00:12:39.360 --> 00:12:45.670
+color and shade my drawings. Keep in mind that these are just the three I prefer using and there are a lot of
+
+00:12:45.680 --> 00:12:50.310
+other ways of going about coloring, but I hope they served at least as a useful
+
+00:12:50.320 --> 00:12:57.959
+starting point. Anyway, thank you so much for watching and I'll catch you next time. Bye-bye.
+

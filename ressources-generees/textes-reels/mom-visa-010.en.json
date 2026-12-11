@@ -1,0 +1,47 @@
+[
+ {
+  "debut": 0,
+  "fin": 2,
+  "texte": "Do you struggle with this line too?"
+ },
+ {
+  "debut": 2,
+  "fin": 5,
+  "texte": "Start with the head shape"
+ },
+ {
+  "debut": 5,
+  "fin": 7,
+  "texte": "Add guidelines to find the face direction"
+ },
+ {
+  "debut": 7,
+  "fin": 10,
+  "texte": "Cut out the side plane"
+ },
+ {
+  "debut": 10,
+  "fin": 12,
+  "texte": "Extend the center line to the cheek"
+ },
+ {
+  "debut": 12,
+  "fin": 14,
+  "texte": "Extend the side plane"
+ },
+ {
+  "debut": 14,
+  "fin": 16,
+  "texte": "Connect them"
+ },
+ {
+  "debut": 17,
+  "fin": 20,
+  "texte": "The jaw isn't a straight line, so angle it slightly"
+ },
+ {
+  "debut": 20,
+  "fin": 23,
+  "texte": "Once the jaw is defined, the face looks much more natural"
+ }
+]

@@ -1,0 +1,57 @@
+[
+ {
+  "debut": 0,
+  "fin": 1,
+  "texte": "WHAT'S THIS"
+ },
+ {
+  "debut": 1,
+  "fin": 3,
+  "texte": "We always drawathis ball... but why?"
+ },
+ {
+  "debut": 3,
+  "fin": 7,
+  "texte": "First, draw an egg shape!"
+ },
+ {
+  "debut": 7,
+  "fin": 10,
+  "texte": "This represents the rib cage"
+ },
+ {
+  "debut": 10,
+  "fin": 14,
+  "texte": "Build the body with simple shapes"
+ },
+ {
+  "debut": 14,
+  "fin": 17,
+  "texte": "Let's look at it from above"
+ },
+ {
+  "debut": 17,
+  "fin": 21,
+  "texte": "The collarbone and shoulder blade meet near the center of the ball!"
+ },
+ {
+  "debut": 21,
+  "fin": 25,
+  "texte": "Here's how the bones connect!"
+ },
+ {
+  "debut": 25,
+  "fin": 28,
+  "texte": "This helps us position the upper arm!"
+ },
+ {
+  "debut": 28,
+  "fin": 30,
+  "texte": "Use the ball's center as a guide for the collarbone!"
+ },
+ {
+  "debut": 30,
+  "fin": 34,
+  "texte": "Then add the muscles around it"
+ }
+]
