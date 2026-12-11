@@ -23,8 +23,9 @@
     rows.push(row({ title: 'Timelapse : regarder dessiner', why: 'Pour voir une illustration se construire du début à la fin, sans pression', items: tl.concat(daily(CAT.filter(t => t.categorie === 'processus-illustration'), 'tl')).slice(0, 14), more: 'catalogue.html?cat=timelapse' }));
     const favs = CAT.filter(t => S.favs[t.id]);
     if (favs.length) rows.push(row({ title: 'Mes favoris', items: favs, more: 'catalogue.html?fav=1' }));
-    rows.push(row({ title: 'Tutos complets', why: 'Des vidéos plus longues, à regarder quand tu as un peu de temps', items: CAT.filter(t => !t.vertical && t.categorie !== 'timelapse') }));
-    const themes = daily(['visage', 'yeux', 'cheveux', 'mains', 'expressions', 'vetements-plis', 'ombres-lumiere', 'poses', 'animaux'], 'themes').slice(0, 2);
+    rows.push(row({ title: 'Bien démarrer', why: 'Pour être bien dans sa tête avec le dessin', items: daily(CAT.filter(t => t.categorie === 'motivation'), 'mot').slice(0, 14), more: 'catalogue.html?cat=motivation' }));
+    rows.push(row({ title: 'Tutos complets', why: 'Des vidéos plus longues, à regarder quand tu as un peu de temps', items: daily(CAT.filter(t => !t.vertical && !['timelapse', 'motivation'].includes(t.categorie)), 'longs').slice(0, 16), more: 'catalogue.html?format=long' }));
+    const themes = daily(['visage', 'yeux', 'cheveux', 'mains', 'expressions', 'vetements-plis', 'ombres-lumiere', 'poses', 'animaux', 'personnages', 'manga'], 'themes').slice(0, 2);
     themes.forEach(c => rows.push(row({ title: catName(c), items: daily(CAT.filter(t => t.categorie === c), c).slice(0, 14), more: `catalogue.html?cat=${c}` })));
 
     $('#home').innerHTML = `

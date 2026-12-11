@@ -92,20 +92,26 @@ def main():
     cat = json.load(open(os.path.join(ROOT, "catalogue.json"), encoding="utf-8"))
     items, missing = [], []
     for t in cat["tutoriels"]:
-        src = os.path.join(ROOT, t["fichier"])
-        if not os.path.exists(src):
+        src = os.path.join(ROOT, t["fichier"]) if t.get("fichier") else None
+        thumb = os.path.join(MINI, t["id"] + ".jpg")
+        if src and os.path.exists(src):
+            duration, w, h, cover = probe(src)
+            vertical = h > w
+            if not os.path.exists(thumb):
+                if "miniature_seconde" in t:  # image choisie à la main (ex. miniature d'origine inadaptée)
+                    run([FFMPEG, "-nostdin", "-y", "-v", "error", "-ss", str(t["miniature_seconde"]), "-i", src, "-frames:v", "1",
+                         "-vf", "scale=360:-2" if vertical else "scale=640:-2", "-q:v", "3", thumb])
+                else:
+                    make_thumb(src, thumb, duration, vertical, cover)
+        elif t.get("youtube") and t.get("secondes"):  # lue seulement avec le lecteur YouTube
+            duration, vertical = t["secondes"], False
+            if not os.path.exists(thumb) and t.get("miniature_source"):
+                run([FFMPEG, "-nostdin", "-y", "-v", "error", "-i", os.path.join(ROOT, t["miniature_source"]),
+                     "-vf", "scale=640:360:force_original_aspect_ratio=increase,crop=640:360", "-q:v", "3", thumb])
+        else:
             missing.append(t["id"])
             continue
-        duration, w, h, cover = probe(src)
-        vertical = h > w
-        thumb = os.path.join(MINI, t["id"] + ".jpg")
-        if not os.path.exists(thumb):
-            if "miniature_seconde" in t:  # image choisie à la main (ex. miniature d'origine inadaptée)
-                run([FFMPEG, "-nostdin", "-y", "-v", "error", "-ss", str(t["miniature_seconde"]), "-i", src, "-frames:v", "1",
-                     "-vf", "scale=360:-2" if vertical else "scale=640:-2", "-q:v", "3", thumb])
-            else:
-                make_thumb(src, thumb, duration, vertical, cover)
-        item = {k: v for k, v in t.items() if k not in ("sous_titres_en", "miniature_seconde")}
+        item = {k: v for k, v in t.items() if k not in ("sous_titres_en", "miniature_seconde", "miniature_source")}
         item.update(secondes=round(duration), vertical=vertical,
                     miniature=f"ressources-generees/miniatures/{t['id']}.jpg")
         pistes = []

@@ -1,0 +1,497 @@
+WEBVTT
+
+00:00:01.243 --> 00:00:06.235
+my illustrations from boring to spectacular. It's easy. I will show you step by step how to
+
+00:00:06.268 --> 00:00:09.775
+do it. So, I start my illustration as usual.
+
+00:00:09.875 --> 00:00:15.930
+First a sketch, then line art, and then base colors. After that, I add very simple shadows. A
+
+00:00:16.030 --> 00:00:20.020
+popular way to add shadows in digital art is to create a new layer with the
+
+00:00:20.044 --> 00:00:24.657
+"Multiply" blend mode . This mode makes everything underneath it darker, so it's useful for drawing shadows.
+
+00:00:24.757 --> 00:00:25.607
+Personally, I prefer the
+
+00:00:27.495 --> 00:00:33.793
+works similarly but has its own differences. But we'll talk about that Anyway, here's what the illustration looks like at this
+
+00:00:33.819 --> 00:00:36.196
+point. My layer structure is pretty simple.
+
+00:00:36.296 --> 00:00:40.068
+Line art on the top layer, a layer of shadows just below it, and the base colors at the
+
+00:00:40.097 --> 00:00:41.132
+very bottom.
+
+00:00:41.162 --> 00:00:44.934
+Honestly, I think I did a pretty good job with the line art and shading. It's
+
+00:00:44.969 --> 00:00:50.630
+not bad, but a little boring. This is not eye-catching at all. How to make it more interesting?
+
+00:00:51.001 --> 00:00:55.410
+The first thing I like to change is probably the most important: the contrast of light and
+
+00:00:55.444 --> 00:01:02.003
+dark in my image. In my case, I start by making the shadows darker. Fortunately, since the shadows
+
+00:01:02.033 --> 00:01:04.599
+are on a separate layer, this is easy to do.
+
+00:01:04.850 --> 00:01:10.051
+First, I lock the transparency of the layer, which prevents me from drawing over transparent pixels.
+
+00:01:10.151 --> 00:01:14.468
+Then I can just pick a color on the palette and experiment with the shades. But an
+
+00:01:14.496 --> 00:01:16.434
+easier way to adjust these colors is
+
+00:01:18.182 --> 00:01:20.083
+saturation, and brightness sliders. They are in
+
+00:01:21.308 --> 00:01:27.275
+drawing apps, and in Clip Studio Paint these sliders are here. But what color should I make the shadows? Well,
+
+00:01:27.308 --> 00:01:32.184
+first of all, we need to decide what the light source should be. The shadow should usually
+
+00:01:32.215 --> 00:01:37.246
+be a complementary color, that is, a hue from the opposite side of the color wheel. In
+
+00:01:37.279 --> 00:01:40.951
+my case, I want the light to appear to be coming from the monitor, so I
+
+00:01:40.983 --> 00:01:44.038
+choose a blue color for the light, which means choosing an
+
+00:01:45.240 --> 00:01:46.378
+hue for the shadows.
+
+00:01:46.478 --> 00:01:50.925
+Then I adjust my shadows using the sliders. It is important to make sure they are
+
+00:01:50.954 --> 00:01:55.171
+dark enough. And I'm also adding some color to the background. And finally, here's a tip on how to
+
+00:01:55.199 --> 00:02:00.566
+make sure your new colors work together. I create a new layer on top of everything and fill it with
+
+00:02:00.597 --> 00:02:04.071
+black. Then change the blending mode to "Color ". And then I zoom
+
+00:02:05.544 --> 00:02:10.523
+make sure everything looks clear. This way I can make sure my illustration is clear at a
+
+00:02:10.550 --> 00:02:15.625
+glance. So, just with these simple changes, our illustration looks much more impressive.
+
+00:02:15.795 --> 00:02:21.410
+Before and after. So let's move on to the next step. Where we will use one
+
+00:02:21.440 --> 00:02:22.363
+of the most powerful
+
+00:02:23.702 --> 00:02:28.870
+airbrush. But wait, hold on a second. Is n't an airbrush considered a bad tool? Many
+
+00:02:28.891 --> 00:02:33.111
+digital artists on the internet say it shouldn't be used. And they say this for a
+
+00:02:34.565 --> 00:02:39.958
+an airbrush, it can be very difficult to control shadows. Everything can easily look blurry or unattractive.
+
+00:02:40.058 --> 00:02:43.918
+But in our case, things are a little different, because we have already determined where the shadows are.
+
+00:02:44.018 --> 00:02:48.921
+We will only use the airbrush to apply subtle to enhance existing shadows.
+
+00:02:49.021 --> 00:02:54.387
+First, I'll add shade variations to the flat colors. I like to do this on a new layer
+
+00:02:54.413 --> 00:02:56.047
+above the layer with the primary colors.
+
+00:02:56.147 --> 00:03:01.140
+To stay within the lines, I use the “magic wand” to highlight all the areas I want to
+
+00:03:01.167 --> 00:03:05.756
+work with. I'll start by adding a little blush to the skin of my cheeks, as well as
+
+00:03:05.790 --> 00:03:13.477
+areas where the skin is thinner, like my fingertips, and elbows. I use an eraser to touch up some
+
+00:03:13.504 --> 00:03:18.114
+of these gradients, as airbrushing can be very difficult to control. And on other parts, like
+
+00:03:18.140 --> 00:03:21.763
+the hair and shirt, I just add simple gradients for more interest.
+
+00:03:21.863 --> 00:03:28.059
+Nothing special, I do everything very discreetly. After that, I also add some directly to the
+
+00:03:28.087 --> 00:03:33.546
+shadows. This is the same layer of shadows that I used for shading. Now I'm taking the color of my shadow
+
+00:03:33.546 --> 00:03:38.997
+, but if you're having trouble getting the original color with the eyedropper, reverting the blending mode to
+
+00:03:39.023 --> 00:03:44.015
+standard may help. Then I choose a color that is a little darker and more saturated or
+
+00:03:44.048 --> 00:03:50.626
+bright. In the color picker, I'm moving the slider about here. Then I use an airbrush and lightly
+
+00:03:50.652 --> 00:03:53.818
+brush this color along the line of light and shadow. I even emphasize it a little with a
+
+00:03:55.471 --> 00:03:59.949
+really highlight this effect. Then I add a little vignette effect by creating a regular layer on top of
+
+00:03:59.972 --> 00:04:03.984
+everything, and then using an airbrush I add some shadows around the edges. If it looks too
+
+00:04:04.007 --> 00:04:09.148
+dark, I adjust the layer's transparency until the right to me. And here's what everything looks like before and
+
+00:04:09.182 --> 00:04:16.304
+after these changes. These gradients help, of course, but it still looks a bit bland. I want to add
+
+00:04:16.335 --> 00:04:21.119
+a little more detail, and this can be done with occlusive shadows. These are very dark
+
+00:04:21.150 --> 00:04:27.031
+shadows that appear in cracks where light does not enter. I just take a hard brush, create a
+
+00:04:27.059 --> 00:04:30.099
+new layer, and start painting these darkest shadows.
+
+00:04:30.128 --> 00:04:36.117
+Essentially, it's just thickening the lines where surfaces touch or almost touch each other. For larger
+
+00:04:36.149 --> 00:04:41.559
+indentations, like on the back or sleeve, I also use an airbrush. But we can create even
+
+00:04:41.590 --> 00:04:42.451
+more details.
+
+00:04:42.551 --> 00:04:48.148
+First, I create a layer in Hard Light mode. Then I start adding very faint shadows.
+
+00:04:48.498 --> 00:04:54.174
+Again, when you do this, it's easier to hide the current shadow layer. Let me explain why the
+
+00:04:54.174 --> 00:04:57.434
+Hard Light layer is so great for creating shadows.
+
+00:04:57.434 --> 00:05:03.468
+First, it allows you to make details darker or lighter depending on whether the color is brighter or darker than the
+
+00:05:04.630 --> 00:05:09.546
+But where exactly should you add these extra shadows? You can think of them as halftones and apply them to
+
+00:05:09.575 --> 00:05:11.807
+surfaces facing away from the light source.
+
+00:05:11.907 --> 00:05:17.007
+Lighter colors be used as highlights. And if you're not sure how to do it, there's an easier
+
+00:05:17.035 --> 00:05:23.973
+way. I like to just subtle shadows along the lines, like this. For uneven textures, like hair or a sleeve, I
+
+00:05:24.005 --> 00:05:29.990
+paint as if I were creating a relief surface. It doesn't really matter anatomically accurate it is.
+
+00:05:30.283 --> 00:05:35.019
+Since the shadows are very faint, any mistakes will still be hard to notice. To prevent
+
+00:05:35.055 --> 00:05:39.862
+the shading from being too noticeable, it is important not to stray too far from 50%
+
+00:05:39.862 --> 00:05:44.290
+brightness. It is also worth making sure that the chosen color is not too saturated.
+
+00:05:44.390 --> 00:05:49.010
+It is better to stay within the last 10% of saturation, that is, closer to gray.
+
+00:05:49.110 --> 00:05:55.705
+Then you'll be sure to stay around the brightness mark—in fact, you only need a tiny area in the
+
+00:05:55.738 --> 00:05:56.788
+color palette.
+
+00:05:59.899 --> 00:06:00.681
+often prefer the
+
+00:06:03.269 --> 00:06:06.521
+the brightness in the range of 45 to 55 is a good rule of thumb.
+
+00:06:06.621 --> 00:06:10.554
+So when I'm done, this is what the additional shadows look like when I hide the other
+
+00:06:10.581 --> 00:06:14.347
+shadow layers. And finally, I like to adjust the color of the lines themselves (line art
+
+00:06:14.347 --> 00:06:20.010
+). I could just the transparency of the line art layer and pick colors for different areas,
+
+00:06:20.041 --> 00:06:25.316
+but that takes too much time. Here's an easier way to do it. First, I move all the layers with
+
+00:06:25.344 --> 00:06:29.371
+the coloring into a group, duplicate it, and merge it into one layer so that all the colors are
+
+00:06:29.399 --> 00:06:33.902
+on one layer. Then I move this layer above the line art layer and clipping mask to the
+
+00:06:33.929 --> 00:06:38.911
+line art. I've already used this clipping mask throughout the video; it ensures that the top layer does not
+
+00:06:38.936 --> 00:06:43.302
+cover the transparent pixels of the bottom layer. Now it will look like you just hid the
+
+00:06:43.327 --> 00:06:44.044
+line art layer.
+
+00:06:44.144 --> 00:06:47.188
+After that, I apply a blur filter to the color layer.
+
+00:06:47.288 --> 00:06:55.041
+Then I open the Saturation, and Brightness sliders, reduce the Brightness, and increase the Saturation . And that's it. Instant
+
+00:06:56.922 --> 00:07:01.761
+not perfect, so it may refinement, but it's a good start. Here's what it looks like before and
+
+00:07:01.790 --> 00:07:07.474
+after with all the extra shadows and colored line art. Everything is starting to come together. Adding
+
+00:07:07.501 --> 00:07:09.364
+a little texture really helps.
+
+00:07:09.464 --> 00:07:13.919
+However, this part of the work takes a lot of time. So there must be some easier
+
+00:07:13.954 --> 00:07:16.115
+way. Unfortunately, it is.
+
+00:07:16.215 --> 00:07:22.718
+We can simply images from the internet. But you can't take just any images, say, from a Google search. These
+
+00:07:22.743 --> 00:07:28.207
+images usually belong to someone, and they don't become free just because we found them . That's why I
+
+00:07:28.243 --> 00:07:32.235
+prefer sites like Unsplash or Pexels, and for textures, Texture Labs.
+
+00:07:32.335 --> 00:07:38.869
+These sites have licenses that allow the free images in such cases. So, now that I've found a nice
+
+00:07:38.895 --> 00:07:41.673
+free texture , it's time to add it to my drawing.
+
+00:07:41.697 --> 00:07:47.175
+Honestly, the best way is to experiment and process. I start by my shadow layers into
+
+00:07:47.198 --> 00:07:49.931
+folders so I can apply texture exactly where I need it.
+
+00:07:50.031 --> 00:07:51.964
+And then I choose a cool texture.
+
+00:07:52.064 --> 00:07:57.694
+Let's use this one from Texture Labs. I insert the image directly into my illustration.
+
+00:07:57.976 --> 00:08:01.602
+The first thing I need to do is lower the opacity of the texture layer so
+
+00:08:01.633 --> 00:08:05.353
+I can see the artwork underneath. It looks good, but I think it would be more
+
+00:08:05.380 --> 00:08:07.978
+interesting if the texture wasn't all over the image.
+
+00:08:08.078 --> 00:08:12.532
+So I choose a part that I will look good with that texture. In this case, I think the shadows would
+
+00:08:14.353 --> 00:08:18.831
+place the texture layer directly above the shadow group, then link it to that group so it doesn't
+
+00:08:18.856 --> 00:08:24.458
+affect the rest of the elements. Then I just experiment with different blending modes and transparency until I
+
+00:08:24.486 --> 00:08:25.487
+find something interesting.
+
+00:08:26.097 --> 00:08:30.150
+I also add a gemstone texture to the eye and a blue reflection on the lens of
+
+00:08:30.180 --> 00:08:34.687
+the glasses. For the background, I take the marble ink texture, adjust it a bit, and
+
+00:08:34.716 --> 00:08:35.523
+make sure
+
+00:08:36.906 --> 00:08:41.998
+centered. You will notice that the textures, while noticeable, are not too noticeable. It's actually important
+
+00:08:42.024 --> 00:08:47.447
+to keep the transparency level relatively low so that everything doesn't cluttered or messy. Just try different
+
+00:08:47.471 --> 00:08:49.502
+settings and see what works best for you.
+
+00:08:49.602 --> 00:08:54.206
+However, next I take some interesting brushes that also have cool You can usually find a lot of
+
+00:08:54.227 --> 00:08:55.825
+interesting things for free online for your
+
+00:08:57.305 --> 00:09:02.129
+got mine at the Clip Studio Paint store. I decided to use this toned brush to give
+
+00:09:02.155 --> 00:09:06.070
+the illustration a dramatic graphic look, and I applied it lightly on the border between shadow and
+
+00:09:06.096 --> 00:09:06.874
+light, like this.
+
+00:09:06.974 --> 00:09:10.111
+However, I try not to do this on every edge. The key is to add
+
+00:09:11.496 --> 00:09:16.972
+throughout the image to make it more interesting. If every edge looks the same, it will eventually look
+
+00:09:16.999 --> 00:09:21.821
+monotonous. Well, I'm done with adding textures . This is what it looks like without them and with
+
+00:09:21.855 --> 00:09:26.824
+them. I already the result, but I think we're still missing something.
+
+00:09:27.299 --> 00:09:28.578
+More airbrush.
+
+00:09:28.678 --> 00:09:33.311
+Let's start by adding soft glow effects to draw attention to the important parts of the drawing. I
+
+00:09:33.336 --> 00:09:35.581
+create a layer on top and change the blending mode to "
+
+00:09:37.353 --> 00:09:42.290
+favorites. I like to choose a very dark, rich color to apply radiant shades. Something from
+
+00:09:42.323 --> 00:09:46.768
+this area of ​​the color palette. I choose blue because that is the color of my light,
+
+00:09:46.795 --> 00:09:48.535
+but you can use any other color.
+
+00:09:48.635 --> 00:09:52.872
+Then I take my large soft airbrush and use light strokes to go over the parts I want to
+
+00:09:52.897 --> 00:09:56.553
+draw attention to. I lightly highlight the eyes and highlights in the hair to make them
+
+00:09:56.581 --> 00:10:01.750
+look luminous. And using an overlay layer, I darken the outer edges of the character and
+
+00:10:01.780 --> 00:10:04.595
+brighten the face to direct the gaze where it needs to be.
+
+00:10:04.695 --> 00:10:10.493
+This is how it was "before" and became "after." It seems we're almost done. These layers, with all their
+
+00:10:10.523 --> 00:10:16.249
+blend modes, are extremely convenient. " Multiplication", " overlap", " base lighting" —each has its own
+
+00:10:16.278 --> 00:10:17.792
+application. However,
+
+00:10:19.572 --> 00:10:23.007
+problem with these blend modes: after I layer them on top of each other, I have
+
+00:10:23.039 --> 00:10:29.580
+almost no direct control over the colors. This should be a dark room where the only
+
+00:10:29.612 --> 00:10:35.295
+light source is the monitor. It's probably too bright, warm, and gives off orange for such a scene. So
+
+00:10:35.324 --> 00:10:41.378
+now it's time to fix all those flaws with the finishing touches. I keep a copy first. Then
+
+00:10:41.415 --> 00:10:46.884
+I merge everything into one layer and add a chromatic aberration filter . This filter separates
+
+00:10:46.913 --> 00:10:47.789
+colors and adds a subtle bit of
+
+00:10:50.490 --> 00:10:55.629
+not to overdo it , because the image can become blurry. And now I use adjustment layers
+
+00:10:55.652 --> 00:10:59.631
+to tweak the colors and get them closer to the desired look. I usually use three
+
+00:10:59.658 --> 00:11:04.838
+different adjustment layers. First, I start by adjusting the curves to adjust the balance of light and shadow.
+
+00:11:04.938 --> 00:11:05.632
+I think I did a pretty good job with this
+
+00:11:07.176 --> 00:11:07.948
+so I don't need to
+
+00:11:09.719 --> 00:11:14.838
+add a Gradient Map adjustment layer . I just randomly choose a few options until I
+
+00:11:14.866 --> 00:11:17.185
+find one that interesting enough, like this one.
+
+00:11:17.285 --> 00:11:18.202
+I usually change the
+
+00:11:20.064 --> 00:11:24.981
+lower the opacity so the effect isn't too harsh. You may notice that I have more
+
+00:11:25.009 --> 00:11:29.367
+gradient maps than the standard ones, but I just went to the asset store and downloaded a bunch of
+
+00:11:29.395 --> 00:11:33.191
+free ones. And as a final touch, I add a little "noise" to make the image
+
+00:11:33.219 --> 00:11:39.057
+look more organic. I change the noise layer's mode to Overlay and reduce the opacity until it's
+
+00:11:39.085 --> 00:11:44.606
+barely noticeable. But you know, each of these steps is very small. You're unlikely to notice a difference
+
+00:11:44.637 --> 00:11:50.149
+if you just turn them on or off, but together they create a significant effect. This is
+
+00:11:50.183 --> 00:11:54.079
+where we started, and here is the final result, and in my opinion, the difference is
+
+00:11:54.113 --> 00:11:59.864
+very noticeable. Of course , remember that you don't use all of these techniques, or any of
+
+00:11:59.891 --> 00:12:04.513
+them at all. You can only choose what you like. And while these spectacular techniques look
+
+00:12:04.540 --> 00:12:09.870
+cool, remember that they will not replace knowledge of the basics and Anyway, if you enjoyed the video,
+
+00:12:09.895 --> 00:12:13.442
+check out my Twitch stream, where I often draw live . Thank you very much for
+
+00:12:13.472 --> 00:12:15.542
+watching, see you next time.
+
+00:12:15.642 --> 00:12:20.694
+See you later. I can't see anything because my eyes are closed. Goodbye.
+

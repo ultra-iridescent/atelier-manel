@@ -10,3 +10,4 @@ sources/videos/**/lum-*.mp4
 sources/_import/
 *.part
 __pycache__/
+ressources-generees/mise_a_jour.log

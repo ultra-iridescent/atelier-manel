@@ -52,7 +52,7 @@ function lecteurYouTube(videoId) {
   const lecture = fr || pistes[0];
   // en ligne, les tutos longs sont lus avec le lecteur YouTube (les fichiers sont trop lourds pour être hébergés)
   const local = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
-  const useYT = !!t.youtube && (!local || url.has('yt'));
+  const useYT = !!t.youtube && (!local || url.has('yt') || !t.fichier);
 
   // fiche mémo : étapes à cocher (mémorisées), conseils, et d'où vient le contenu
   const coches = S.etapes[t.id] || [];

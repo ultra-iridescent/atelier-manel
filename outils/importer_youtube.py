@@ -10,7 +10,10 @@ import json
 import os
 import re
 import shutil
+import sys
 import unicodedata
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 IMP = os.path.join(ROOT, "sources", "_import")
@@ -97,6 +100,37 @@ def main():
                 entry["sous_titres_en"] = dst
                 break
         cat["tutoriels"].append(entry)
+        ajout += 1
+    # vidéos lues seulement avec le lecteur YouTube : infos, miniature et sous-titres, pas de fichier vidéo
+    from videos_en_ligne import VIDEOS_EN_LIGNE
+    yt_dir = os.path.join(IMP, "yt")
+    for yt, (pre, categorie, diff, titre) in VIDEOS_EN_LIGNE.items():
+        info = os.path.join(yt_dir, yt + ".info.json")
+        if yt in deja or not os.path.exists(info):
+            if yt not in deja:
+                print("infos absentes, ignorée :", yt)
+            continue
+        meta = json.load(open(info, encoding="utf-8"))
+        compte[pre] = compte.get(pre, 0) + 1
+        tid = f"{pre}-{compte[pre]:03d}"
+        entry = {"id": tid, "titre_fr": titre, "titre_original": meta.get("title"), "createur": meta.get("channel"),
+                 "format": "long", "categorie": categorie, "difficulte": diff, "youtube": yt,
+                 "secondes": int(meta.get("duration") or 0), "sous_titres_en": None, "analyse": "a_faire"}
+        mini = os.path.join(yt_dir, yt + ".jpg")
+        if os.path.exists(mini):
+            dst = f"sources/miniatures-youtube/{tid}.jpg"
+            os.makedirs(os.path.join(ROOT, "sources", "miniatures-youtube"), exist_ok=True)
+            shutil.copyfile(mini, os.path.join(ROOT, dst))
+            entry["miniature_source"] = dst
+        for lang in ("en", "en-orig"):
+            vtt = os.path.join(yt_dir, f"{yt}.{lang}.vtt")
+            if os.path.exists(vtt):
+                dst = f"sources/sous-titres-en/{tid}.en.vtt"
+                shutil.copyfile(vtt, os.path.join(ROOT, dst))
+                entry["sous_titres_en"] = dst
+                break
+        cat["tutoriels"].append(entry)
+        deja.add(yt)
         ajout += 1
     json.dump(cat, open(cat_path, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     print(f"{ajout} vidéos ajoutées au catalogue")

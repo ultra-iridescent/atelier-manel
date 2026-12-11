@@ -1,0 +1,581 @@
+WEBVTT
+
+00:00:01.920 --> 00:00:07.430
+commercials that I've animated for bigger companies. And maybe you've wondered while watching them, how does
+
+00:00:07.440 --> 00:00:17.029
+he do that? Well, today I'll show you how to animate completely from scratch with simple examples for beginners step
+
+00:00:17.039 --> 00:00:21.109
+by step.
+
+00:00:22.880 --> 00:00:29.669
+animating is really complicated if you've never done it before. If you can't really draw digitally yet, you'll
+
+00:00:29.679 --> 00:00:34.150
+have a really bad time here. Don't worry, I've made a video on where I show
+
+00:00:34.160 --> 00:00:39.830
+in a really simple way how to get into digital art, including everything you need to know. If you're still a bit
+
+00:00:39.840 --> 00:00:44.150
+unsure about digital art, maybe take a look at that one first. All right, then.
+
+00:00:44.160 --> 00:00:48.950
+Let's go. My name doesn't really matter to you guys anymore. And we will take a
+
+00:00:48.960 --> 00:00:56.549
+look at what you need to start animation like a sir. Let's go.
+
+00:00:59.120 --> 00:01:04.869
+Studio Paint. There are some free alternatives like Creta, which are pretty nice, but if you already know
+
+00:01:04.879 --> 00:01:10.469
+that you'll be doing a lot of animation later, trust me, you want Clip Studio.
+
+00:01:10.479 --> 00:01:16.789
+I'm not getting paid to say that, and I'm not sponsored. Two of my friends, Chris and Ehabo, both work at Toy
+
+00:01:16.799 --> 00:01:23.190
+Animation on One Piece, and they and all of their co-workers also use Clip Studio. If you want to know what kind of
+
+00:01:23.200 --> 00:01:28.950
+features this software has, I explained all of that in the beginner video I mentioned earlier. Animating is an
+
+00:01:28.960 --> 00:01:33.910
+insane amount of work, and this app has some features to make it a lot easier.
+
+00:01:33.920 --> 00:01:39.990
+Now, when it comes to tablets, it really doesn't matter what kind of tablet you use. You can even use one without a
+
+00:01:40.000 --> 00:01:44.310
+display. That's how I work most of the time at the moment, and it works totally
+
+00:01:44.320 --> 00:01:50.630
+fine. Don't let anyone tell you otherwise. It's always about the artist, not about the tablet. Now, in this
+
+00:01:50.640 --> 00:01:57.350
+video, I'll be using the new Waco Moving Pad 11. Wake is sponsoring this video, and they sent me their new mobile tablet
+
+00:01:57.360 --> 00:02:03.670
+that I can use in this video. Honestly, it's one of the most highest quality tablets that I've ever used. Usually, I
+
+00:02:03.680 --> 00:02:08.949
+work with stuff that's a bit more budget. So, getting my hands on something that's this luxurious was
+
+00:02:08.959 --> 00:02:15.270
+actually a really nice change. You can already tell by the display. It doesn't reflect at all. It's completely matte
+
+00:02:15.280 --> 00:02:21.270
+even in sunlight. And it's also fingerprint free, so it doesn't smear when you draw. The setup is super
+
+00:02:21.280 --> 00:02:27.270
+simple. No installing drivers or something. It's just like starting a new phone. And you actually get 2 years of
+
+00:02:27.280 --> 00:02:33.830
+Clip Studio Paint included for free. I personally don't need that since I already use Clip Studio. But for you
+
+00:02:33.840 --> 00:02:39.350
+guys, that's a really nice bonus. So throughout this video, you'll see me working with this tablet. But if you
+
+00:02:39.360 --> 00:02:44.710
+think it looks interesting already, check out the info box. I've already linked it there. Also, you can win this
+
+00:02:44.720 --> 00:02:49.270
+Waco Moving Pad 11 on my Instagram at the moment as part of my current draw
+
+00:02:49.280 --> 00:02:58.630
+this new style challenge. There's still time to participate. All the details are over there on my Insta.
+
+00:03:00.640 --> 00:03:06.949
+software and create a new document. In Clip Studio, you don't have to set up much. There are great presets that you
+
+00:03:06.959 --> 00:03:13.670
+can use right away. Just switch to the animation tab and there's already an easy preset for full HD. When I do
+
+00:03:13.680 --> 00:03:19.430
+professional animation, like the commercials and trailers you've seen before, I usually work at double the
+
+00:03:19.440 --> 00:03:24.309
+size. So, I work in 4K. But depending on your computer or tablet, that might be a
+
+00:03:24.319 --> 00:03:31.110
+bit too much. So, for the basics, let's stick to full HD. Another super important thing are your FPS. So, your
+
+00:03:31.120 --> 00:03:38.789
+frames per second. That simply means how many images will appear per second in your animation. More frames mean
+
+00:03:38.799 --> 00:03:45.750
+smoother animation. Fewer frames mean choppier animation, but we will talk about that later. The important number
+
+00:03:45.760 --> 00:03:50.309
+right now is 24 fps. Please do not change that at all.
+
+00:03:50.319 --> 00:03:53.750
+&gt;&gt; So, if I enter 60 fps, it's going to look a lot better, right?
+
+00:03:53.760 --> 00:03:57.910
+&gt;&gt; Oh, I told you 24 fps IS &gt;&gt; HOW ABOUT 5,000?
+
+00:04:05.439 --> 00:04:10.869
+Disney or anime, it's always 24 frames pers maximum.
+
+00:04:10.879 --> 00:04:13.030
+&gt;&gt; This is a work of art.
+
+00:04:13.040 --> 00:04:18.629
+&gt;&gt; If you ever see a video on YouTube with thinkf in a title, that's just AI
+
+00:04:18.639 --> 00:04:25.830
+interpolated frames. So, this uh this is So, let's confirm. And if you're now seeing this blue kind of
+
+00:04:25.840 --> 00:04:31.670
+rectangle here, that's basically your camera. Everything inside of this is going to be visible in your animation
+
+00:04:31.680 --> 00:04:39.670
+later on. everything outside isn't. It's pretty useful for camera movement or drawing perspective. Now, if you don't
+
+00:04:39.680 --> 00:04:44.390
+see a timeline at the bottom, go up to the window tab, and there you can enable
+
+00:04:44.400 --> 00:04:46.550
+a timeline.
+
+00:04:46.560 --> 00:04:53.909
+In my setup, the timeline looks pretty clean and pretty narrow, but yours might look kind of ugly and cluttered. Most
+
+00:04:53.919 --> 00:05:01.110
+pros go into that little menu right there and simply turn off the preview thumbnails with the option none. This
+
+00:05:01.120 --> 00:05:05.430
+gives you a lot more room to animate especially on a small tablet. Now at the
+
+00:05:05.440 --> 00:05:14.390
+beginning we do not use any regular drawing layers. Instead we are using animation layers and animation folders.
+
+00:05:14.400 --> 00:05:18.150
+Regular layers are not going to move.
+
+00:05:18.160 --> 00:05:25.189
+Okay, that was a lot of setup but it's super important. If you don't already have one, create an animation folder
+
+00:05:25.199 --> 00:05:32.710
+now. And inside of those folders, you'll put your individual drawings, also called cells. Now, let's create our
+
+00:05:32.720 --> 00:05:39.990
+first cell. It works just like a regular drawing layer, but it's made for animation. Now, if you scrub through the
+
+00:05:40.000 --> 00:05:44.629
+timeline, nothing will happen yet because we only have one drawing so far.
+
+00:05:44.639 --> 00:05:49.510
+Let's go to frame number two and create a second cell.
+
+00:05:49.520 --> 00:05:58.870
+A number two appears right in the timeline there. Now, let's draw something on that new cell.
+
+00:06:01.520 --> 00:06:07.909
+movement. Now you got that. But of course, there's going to be a lot more to it. We'll get more professional
+
+00:06:07.919 --> 00:06:14.469
+later. Don't worry.
+
+00:06:16.240 --> 00:06:23.270
+right, you'll see that all of your cells are listed inside of the animation folder that we've made. They work just
+
+00:06:23.280 --> 00:06:30.550
+like regular layers. You can adjust opacity, you can fill them, you can transform, rename them, whatever. But
+
+00:06:30.560 --> 00:06:37.029
+Clip Studio is pretty smart. If you rename your layers, it is going to remember that logic and is going to
+
+00:06:37.039 --> 00:06:48.870
+continue it automatically for future cells. This is going to be a gamecher later on.
+
+00:06:50.639 --> 00:06:58.150
+create an animation, let's make one together using a more professional workflow. I'll start completely from
+
+00:06:58.160 --> 00:07:08.309
+scratch again. So, let's go for a new animation folder and I will color it blue. That's for my sketches.
+
+00:07:10.160 --> 00:07:17.589
+little pep. That's the mascot of my manga series. Just draw something really simple for now. Or maybe just copy what
+
+00:07:17.599 --> 00:07:25.909
+I'm doing.
+
+00:07:28.639 --> 00:07:35.909
+go any further, we have to turn on the onion skinning. Otherwise, you're not going to see anything. This onion
+
+00:07:35.919 --> 00:07:39.670
+skinning is going to show the drawings before and after the current frame.
+
+00:07:39.680 --> 00:07:45.430
+Without them, animating is going to be completely impossible. If you want to, you can change their colors and opacity
+
+00:07:45.440 --> 00:07:52.870
+in the settings if you like. But yeah, now we can continue drawing frame by frame by frame by frame. Uh, wait,
+
+00:07:52.880 --> 00:07:59.589
+beginner mistake incoming. Don't just start drawing like crazy. If you're going to animate like that, your drawing
+
+00:07:59.599 --> 00:08:05.830
+will look like it has melted halfway through. There are two animation techniques. There's straight ahead, when
+
+00:08:05.840 --> 00:08:12.230
+you just draw one frame after the other without planning. That's what you just saw. It's actually great for drawing
+
+00:08:12.240 --> 00:08:19.589
+effects like lightning or fire where a bit of chaos actually looks good. But for characters, humans or animals, you
+
+00:08:19.599 --> 00:08:27.909
+don't animate like that. Instead, you use pose to pose. That means you plan your poses beforehand. In this case, I
+
+00:08:27.919 --> 00:08:33.190
+actually want Pep to look upwards. So, I need to draw the final pose first where
+
+00:08:33.200 --> 00:08:47.590
+we want him to end up.
+
+00:08:49.920 --> 00:08:51.829
+planning, even more than with regular
+
+00:08:59.120 --> 00:09:06.710
+are the most important ones. They are called your key frames. Okay, so both of our key frames are drawn. Let's ink them
+
+00:09:06.720 --> 00:09:14.470
+with black lines. You probably know this process from drawing digitally. You just lower the sketch's opacity and then you
+
+00:09:14.480 --> 00:09:17.829
+can focus on the line art.
+
+00:09:17.839 --> 00:09:26.389
+Now, let's make our new folder for our lineup. Don't forget for animations, we always need a special animation folder.
+
+00:09:26.399 --> 00:09:29.670
+Regular folders are not going to move.
+
+00:09:29.680 --> 00:09:35.590
+Now, you'll notice that you will end up with a bunch of animation folders and animation layers. So, for better
+
+00:09:35.600 --> 00:09:39.990
+organization, I'll mark this one black so I know this is the one where I'm
+
+00:09:46.160 --> 00:09:49.910
+sketch with black lines.
+
+00:09:49.920 --> 00:09:53.030
+Important, you want to use a pixel pen.
+
+00:09:53.040 --> 00:09:54.710
+And you'll find them under the marker
+
+00:09:56.560 --> 00:10:04.310
+Now, here's why. later when we'll have to fill in every drawing with color, the pixel lines are detected perfectly pixel
+
+00:10:04.320 --> 00:10:10.470
+by pixel. But if you use a regular brush, there's always some kind of white left between these lines. And now
+
+00:10:10.480 --> 00:10:18.069
+imagine having to fix that for hundreds and hundreds of drawing. Ah, yeah, no thanks. Drawing with pixelated lines is
+
+00:10:18.079 --> 00:10:25.030
+actually the industry standard. Every anime studio works with flat colors and pixel lines before the next department
+
+00:10:25.040 --> 00:10:32.069
+polishes everything up. Now, another tip. Set your pen stabilization to maximum. Yes, I know it is going to feel
+
+00:10:32.079 --> 00:10:37.350
+a lot more laggy, but in exchange, you'll get a lot more smoother lines.
+
+00:10:37.360 --> 00:10:42.069
+And if you don't want to draw by hand at all, you can just use the line tool.
+
+00:10:42.079 --> 00:10:49.750
+Just make sure to turn the anti-aliasing off so the lines stay pixelated. This works really well, sometimes even better
+
+00:10:49.760 --> 00:10:53.509
+than a pen if you're used to it. Just make sure of the most important thing.
+
+00:10:53.519 --> 00:11:14.710
+Your lines have to be pixelated.
+
+00:11:16.959 --> 00:11:22.870
+really complicated because now we need to add shadows and highlights as well.
+
+00:11:22.880 --> 00:11:29.030
+So, what I'm doing in my layers panel is turning my current cell into a regular
+
+00:11:34.399 --> 00:11:41.590
+your black line art. But you also need one more layer for shadows and highlights. You can just use a regular
+
+00:11:41.600 --> 00:11:48.630
+layer for that since it's not going to move anymore. Put this new layer under your line art and start making your
+
+00:11:48.640 --> 00:12:02.470
+shadows and highlights. I'm using blue for shadows and red for highlights.
+
+00:12:04.480 --> 00:12:08.790
+these areas with the paint bucket if you want to. I know all of this is very
+
+00:12:08.800 --> 00:12:15.269
+confusing at first, but this workflow is going to keep you from losing track later on. Also, now you understand why
+
+00:12:15.279 --> 00:12:21.350
+pros always have these colored lines in their animations. They are marking shadows and highlights. For this, you
+
+00:12:21.360 --> 00:12:25.110
+can use any color you want. By the way, red and blue are just the industry
+
+00:12:25.120 --> 00:12:27.590
+standard. And now, here's the cool part.
+
+00:12:27.600 --> 00:12:34.069
+Clip Studio reme remembered that process that you've just used. So, when you move forward and create another shell, it
+
+00:12:34.079 --> 00:12:40.629
+remembers your folder setup. So, it already created a new folder with the same structure, layers, and everything.
+
+00:12:40.639 --> 00:12:45.350
+So, you only have to do that setup stuff once. And now we do the same thing for
+
+00:12:45.360 --> 00:13:01.670
+our second key frame.
+
+00:13:03.839 --> 00:13:26.550
+something, use an eraser that's also pixelated. [music] It should be obvious, but it is worth mentioning.
+
+00:13:29.839 --> 00:13:36.629
+delete your original sketch. Now, at this point, you can take a look at your timing for a final time before the real
+
+00:13:36.639 --> 00:13:43.750
+work starts. How long should this action take? Don't worry if you have no idea how long you should make all of this. It
+
+00:13:43.760 --> 00:13:48.550
+takes a few days of practice to develop a feeling for timing. But right now you
+
+00:13:48.560 --> 00:13:53.350
+have two key frames, the start and the end of the animation. And now we will
+
+00:13:53.360 --> 00:13:56.629
+draw the inbetweens.
+
+00:13:56.639 --> 00:14:01.350
+But how many? One for every single frame. Now again, beginner mistake
+
+00:14:03.120 --> 00:14:10.069
+A lot of beginners think the more drawings, the smoother the animation, but that's not necessarily true. Here's
+
+00:14:10.079 --> 00:14:15.189
+an example. An animation with half as many drawings, but it still looks silky
+
+00:14:20.079 --> 00:14:22.790
+should do here, here's a helpful rule.
+
+00:14:22.800 --> 00:14:30.550
+Pros usually work with 24, 12, or eight frames per second. That's called ones, twos, and threes because you can draw on
+
+00:14:30.560 --> 00:14:33.430
+every frame of your animation.
+
+00:14:33.440 --> 00:14:42.710
+You can only draw on every second frame or on every third frame. There's no right or wrong or better or worse. All
+
+00:14:42.720 --> 00:14:47.189
+of these can look good. Even fight scenes are sometimes animated on threes.
+
+00:14:47.199 --> 00:14:54.230
+They can still look awesome if your drawings are dynamic. It's not about how many drawings you make. It's about how
+
+00:14:54.240 --> 00:14:57.030
+good and how well timed they are.
+
+00:14:57.040 --> 00:15:04.550
+Drawing on once, meaning every frame is something only giants like old Disney movies did. With these movies, every
+
+00:15:04.560 --> 00:15:11.509
+drawing was a masterpiece. So, of course, this looked amazing. But for this tutorial, I'll animate on twos,
+
+00:15:11.519 --> 00:15:20.310
+meaning I'll add one drawing every second frame. So, let's draw our first in between. There's one, two,
+
+00:15:20.320 --> 00:15:24.870
+and bam. This is where I'm going to add another shell. So, let's draw our first
+
+00:15:24.880 --> 00:15:26.550
+in between.
+
+00:15:26.560 --> 00:15:33.590
+Thanks to the onion skinning, you can already see your first and your final drawing. Now, it's up to your
+
+00:15:33.600 --> 00:15:40.550
+imagination to figure out what the middle drawing should look like. Let's take the eye for example. The left eye
+
+00:15:40.560 --> 00:15:46.949
+is the first frame. The right one is the last frame. We're still at the beginning, so let's start near the left
+
+00:15:57.360 --> 00:16:01.670
+lower beak is the first frame. The upper beak is the last one. Now, we're drawing
+
+00:16:01.680 --> 00:16:05.590
+closer to the lower beak since we are still at the start of our animation.
+
+00:16:05.600 --> 00:16:12.230
+Even with simple character drawings, this can get very confusing, even for me. But don't worry, your inbetweens
+
+00:16:12.240 --> 00:16:16.790
+don't have to look perfect. Even if one of them is a bit off, you usually won't
+
+00:16:16.800 --> 00:16:30.790
+notice in the final animation.
+
+00:16:32.720 --> 00:17:03.766
+markings. And also, don't forget to keep them on separate layers.
+
+00:17:25.039 --> 00:17:33.830
+color. Each folder has your black line art and red and blue markings. And now we will add a new layer for color. I
+
+00:17:33.840 --> 00:17:39.750
+know I could have added these layers earlier, but I thought that might be confusing. So, we are adding them now.
+
+00:17:39.760 --> 00:17:46.950
+Now, you could manually pick and fill colors each time, but there is a more professional way to create it, and
+
+00:17:46.960 --> 00:17:49.590
+that's a color set.
+
+00:17:49.600 --> 00:17:54.070
+If you don't see that window, again, you can just activate it in the window tab.
+
+00:17:54.080 --> 00:17:59.270
+I've made a color set for almost all of my characters.
+
+00:17:59.280 --> 00:18:09.590
+That way, I can just pick the colors instantly without searching for them every time.
+
+00:18:11.679 --> 00:18:18.390
+right click and then add your active color that you have picked out. For big animations with hundreds of frames and
+
+00:18:18.400 --> 00:18:26.870
+colors, this is going to save days of work. Now, for filling your animation, we are using the paint bucket.
+
+00:18:26.880 --> 00:18:34.070
+When animating, I recommend turning off settings like tolerance and any other special options. The only thing you
+
+00:18:34.080 --> 00:18:37.510
+should keep on is refer to other layers.
+
+00:18:37.520 --> 00:18:49.510
+Now fill in your flat colors. No shading or highlighting yet.
+
+00:18:52.320 --> 00:19:01.190
+markings. And then you can fill in your shadows and highlights.
+
+00:19:04.160 --> 00:19:37.430
+Now comes the rest.
+
+00:19:38.880 --> 00:19:45.750
+probably still annoyed how pixelated your lines look. Don't worry, Clip Studio has a smoothing filter for that.
+
+00:19:45.760 --> 00:19:53.270
+But be careful. Once you close this app, you can't undo this filter anymore. So, make a backup of your animation first,
+
+00:19:53.280 --> 00:20:06.070
+just like I'm doing right now.
+
+00:20:08.240 --> 00:20:14.150
+folders individually by rightclick and merge selected layers.
+
+00:20:14.160 --> 00:20:33.990
+And then you can apply your smoothing filter. You'll find it under filters, blur, smoothing.
+
+00:20:36.320 --> 00:20:43.669
+inside of Clip Studio. I prefer other softwares during compositing later on, but compositing is way too advanced for
+
+00:20:43.679 --> 00:20:49.029
+this video. So let's stick with this simple option here because this way you don't need to download any additional
+
+00:20:49.039 --> 00:20:56.789
+software. And that's it. The final step for the basics of animation. You can now easily export your animation as a video.
+
+00:20:56.799 --> 00:21:01.669
+Just go to file animation export and then movie. If you want to export all of
+
+00:21:01.679 --> 00:21:08.390
+it without a white background, export it as an image sequence instead. I will gladly show you more animation
+
+00:21:08.400 --> 00:21:14.310
+techniques in a second part if this video does well. For now, you've got all of the basics that you need to start
+
+00:21:14.320 --> 00:21:18.710
+animating. Use this to practice timing, key frames, perspective, dynamics.
+
+00:21:18.720 --> 00:21:27.029
+Basically, what we've been doing together in my live streams these past few months.
+
+00:21:28.640 --> 00:21:35.909
+animation, this step is what you need to focus on. Coloring and line work won't make you better, but actually drawing
+
+00:21:35.919 --> 00:21:38.390
+will. Try creating your own animations.
+
+00:21:38.400 --> 00:21:45.190
+Try to experiment. Even if it looks dumb at first. My first attempts also looked awful. This can take days or weeks. You
+
+00:21:45.200 --> 00:21:50.549
+only learn it through practice. You can also try redrawing movie scenes. You could do it with key frames. You could
+
+00:21:50.559 --> 00:21:52.390
+do it straight ahead. It doesn't matter.
+
+00:21:52.400 --> 00:21:58.630
+The important thing is to get drawing and to get animation practice [music] because even something simple like a
+
+00:21:58.640 --> 00:22:06.390
+head turn requires you to draw a head from multiple angles since you have to draw all of these in between steps. So,
+
+00:22:06.400 --> 00:22:12.070
+here's a little example of how I would animate a head turn. First, I draw the
+
+00:22:12.080 --> 00:22:15.830
+starting and the ending positions just like I showed you earlier with my key
+
+00:22:30.159 --> 00:22:53.190
+the exact same proportions. It would be weird if the eyes are suddenly double the size.
+
+00:22:55.039 --> 00:22:59.990
+side. For example, I noticed the skull that I drew was way too big, so I
+
+00:23:00.000 --> 00:23:04.549
+quickly fixed it. Your key frames have to look perfect. So, better correct them
+
+00:23:20.080 --> 00:23:26.789
+side view of the same face look totally different just like in real life. So, how would you draw the inbetweens here?
+
+00:23:26.799 --> 00:23:32.390
+Well, in this case, you add a third key frame. That would be a threearter view.
+
+00:23:32.400 --> 00:23:36.470
+That makes everything much easier.
+
+00:23:36.480 --> 00:23:42.011
+And again, I measure everything from ear to chin, eye positions, everything
+
+00:23:43.280 --> 00:23:49.430
+because I need to keep all of these proportions consistent. This makes creating the in between drawing way
+
+00:24:35.840 --> 00:24:38.630
+when you practice how to measure things.
+
+00:24:38.640 --> 00:24:42.390
+When does it make sense to add another key frame and so on. [music] There are
+
+00:24:42.400 --> 00:24:46.470
+tons of other drawing techniques that I would love to show you. So maybe I will
+
+00:24:46.480 --> 00:24:52.630
+actually make a second part of how to animate like a s someday. If you're struggling with drawing faces and stuff,
+
+00:24:52.640 --> 00:24:57.520
+I did make tutorials on that, so maybe check that one out.
+

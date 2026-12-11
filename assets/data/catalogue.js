@@ -6860,5 +6860,2588 @@ window.CATALOGUE = [
     "fichier": "ressources-generees/sous-titres/tl-005.en.vtt"
    }
   ]
+ },
+ {
+  "id": "dls-007",
+  "titre_fr": "Manga : utiliser les trames",
+  "titre_original": "Make Your Manga Look PROFESSIONAL (Screentone Tutorial) | Drawlikeasir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "manga",
+  "difficulte": 2,
+  "youtube": "3HX-nek6LWE",
+  "secondes": 588,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-007.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-007.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-008",
+  "titre_fr": "La pire méthode pour apprendre à dessiner",
+  "titre_original": "The objectively worst drawing method. | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "motivation",
+  "difficulte": 1,
+  "youtube": "6V0Y2HtKJ5g",
+  "secondes": 618,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-008.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-008.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-009",
+  "titre_fr": "Les 12 principes de l'animation",
+  "titre_original": "The 12 Principles of Animation EXPLAINED | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "animation",
+  "difficulte": 2,
+  "youtube": "C7M75FSwOsg",
+  "secondes": 968,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-009.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-009.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-010",
+  "titre_fr": "5 erreurs que font tous les mangakas",
+  "titre_original": "5 Mistakes EVERY manga artist makes | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "manga",
+  "difficulte": 2,
+  "youtube": "toJmirOAfek",
+  "secondes": 591,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-010.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-010.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-011",
+  "titre_fr": "Le raccourci facile : la technique du ressort",
+  "titre_original": "The Easiest Way to Draw Foreshortening (Coil Technique) | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "perspective-construction",
+  "difficulte": 2,
+  "youtube": "r0VInG0fgpo",
+  "secondes": 458,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-011.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-011.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-012",
+  "titre_fr": "Choisir le bon crayon",
+  "titre_original": "STOP using the wrong pencil! | ULTIMATE PENCIL GUIDE",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "outils-numeriques",
+  "difficulte": 1,
+  "youtube": "zHIsVVTIBoI",
+  "secondes": 594,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-012.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-012.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-013",
+  "titre_fr": "Le corps sous n'importe quel angle",
+  "titre_original": "How to Draw the Human Body From Any Angle  (Beginner Drawing Tutorial) | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "poses",
+  "difficulte": 2,
+  "youtube": "3pmaUaMj0b8",
+  "secondes": 772,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-013.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-013.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-014",
+  "titre_fr": "Le meilleur plan d'exercices pour progresser",
+  "titre_original": "The BEST Exercise Plan to improve your art | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "motivation",
+  "difficulte": 1,
+  "youtube": "6XyHnrnJ1DY",
+  "secondes": 958,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-014.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-014.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-015",
+  "titre_fr": "5 idées fausses sur le dessin",
+  "titre_original": "5 LIES about drawing that everyone still believes | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "motivation",
+  "difficulte": 1,
+  "youtube": "c_B1i_szqvA",
+  "secondes": 489,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-015.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-015.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-016",
+  "titre_fr": "Un exercice pour mieux penser les formes",
+  "titre_original": "This Drawing Exercise will BREAK you (Shape Design) | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "fondamentaux",
+  "difficulte": 2,
+  "youtube": "5brzxLlTizg",
+  "secondes": 951,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-016.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-016.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-017",
+  "titre_fr": "Ta première animation, pas à pas",
+  "titre_original": "Your First ANIMATION – Easy Step-by-Step Tutorial for Beginners | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "animation",
+  "difficulte": 2,
+  "youtube": "8MzkKmBXi1Q",
+  "secondes": 1499,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-017.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-017.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-018",
+  "titre_fr": "Créer un manga de A à Z",
+  "titre_original": "HOW TO CREATE A MANGA/COMIC  [Complete Process] | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "manga",
+  "difficulte": 3,
+  "youtube": "ChsJPFvjMk8",
+  "secondes": 1244,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-018.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-018.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-019",
+  "titre_fr": "Peindre la peau rapidement",
+  "titre_original": "How to Paint Skin FAST [ Digital Art Tutorial for Beginners ] | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "couleurs",
+  "difficulte": 2,
+  "youtube": "XeryarINMks",
+  "secondes": 493,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-019.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-019.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-020",
+  "titre_fr": "La perspective à 5 points",
+  "titre_original": "The Secret Behind Five Point Perspective Drawings | Tutorial",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "perspective-construction",
+  "difficulte": 3,
+  "youtube": "IrPvrim91Vo",
+  "secondes": 484,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-020.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-020.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-021",
+  "titre_fr": "Quel matériel choisir pour dessiner ?",
+  "titre_original": "Which Art Medium Should You Use in 2026? | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "outils-numeriques",
+  "difficulte": 1,
+  "youtube": "qU-P0hsBIeE",
+  "secondes": 1017,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-021.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-021.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-022",
+  "titre_fr": "Un dessin très long, du début à la fin",
+  "titre_original": "This Drawing BROKE me - Was it worth it? | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "timelapse",
+  "difficulte": 3,
+  "youtube": "-YZs-BbkrAU",
+  "secondes": 1397,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-022.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-022.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-023",
+  "titre_fr": "Comment (ne pas) dessiner les nez",
+  "titre_original": "How (NOT) to draw Noses | Tutorial for Beginners | Drawlikeasir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "visage",
+  "difficulte": 1,
+  "youtube": "MoziDzRT29w",
+  "secondes": 613,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-023.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-023.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-024",
+  "titre_fr": "4 techniques pro pour dessiner le corps",
+  "titre_original": "4 Professional Techniques to draw Perfect Bodies | Tutorial | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "poses",
+  "difficulte": 2,
+  "youtube": "8yVPJzdVWkw",
+  "secondes": 919,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-024.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-024.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-025",
+  "titre_fr": "Transformer son histoire en manga",
+  "titre_original": "How I Turn My Story Into a Manga | Tutorial | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "manga",
+  "difficulte": 2,
+  "youtube": "HRzC1WQMgYs",
+  "secondes": 736,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-025.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-025.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-026",
+  "titre_fr": "La meilleure compétence d'une artiste",
+  "titre_original": "The BEST Skill an artist could have. (Here's how you get it) | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "motivation",
+  "difficulte": 1,
+  "youtube": "wb8WZplqkxU",
+  "secondes": 1006,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-026.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-026.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-027",
+  "titre_fr": "À voir avant d'acheter une tablette",
+  "titre_original": "Watch this BEFORE you buy a tablet. | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "outils-numeriques",
+  "difficulte": 1,
+  "youtube": "xDkaUZCfcSw",
+  "secondes": 954,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-027.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-027.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-028",
+  "titre_fr": "Les yeux sous toutes les perspectives",
+  "titre_original": "How to draw Eyes from ANY perspective | Tutorial | Drawlikeasir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "yeux",
+  "difficulte": 2,
+  "youtube": "TWe0NYmWc8A",
+  "secondes": 552,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-028.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-028.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-029",
+  "titre_fr": "Éviter de dessiner toujours le même visage",
+  "titre_original": "Same Face Syndrome could ruin your art | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "visage",
+  "difficulte": 2,
+  "youtube": "dvsDefzCm2k",
+  "secondes": 484,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-029.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-029.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-030",
+  "titre_fr": "Peindre un portrait : le guide complet",
+  "titre_original": "FULL GUIDE - How to Paint Portaits | Tutorial | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "couleurs",
+  "difficulte": 3,
+  "youtube": "GzM3ZLqfqW8",
+  "secondes": 880,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-030.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-030.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-031",
+  "titre_fr": "Dessiner n'importe quelle coiffure",
+  "titre_original": "How to draw ANY Hairstyle & invent your own! | Tutorial | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "cheveux",
+  "difficulte": 2,
+  "youtube": "1gZMuS7ipgU",
+  "secondes": 589,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-031.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-031.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-032",
+  "titre_fr": "Teste tes dessins",
+  "titre_original": "How good is your Art? Test your Drawings! | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "motivation",
+  "difficulte": 1,
+  "youtube": "NSvGEpAUO4c",
+  "secondes": 613,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-032.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-032.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-033",
+  "titre_fr": "La méthode Loomis pour dessiner la tête",
+  "titre_original": "How to draw heads with Loomis Method (Tutorial) | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "visage",
+  "difficulte": 2,
+  "youtube": "A6KMT4Potss",
+  "secondes": 1070,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-033.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-033.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-034",
+  "titre_fr": "Les erreurs avec la méthode Loomis",
+  "titre_original": "DON'T use the Loomis method wrong. | How NOT to draw heads | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "visage",
+  "difficulte": 2,
+  "youtube": "dfVbF64klLU",
+  "secondes": 449,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-034.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-034.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-035",
+  "titre_fr": "Les proportions du visage",
+  "titre_original": "EVOLVE your Art by learning to draw face proportions | Tutorial | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "visage",
+  "difficulte": 1,
+  "youtube": "efdhf-4_kmA",
+  "secondes": 659,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-035.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-035.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-036",
+  "titre_fr": "Corriger des dessins",
+  "titre_original": "Fixing your Artworks! | ART AID | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "corrections-poses",
+  "difficulte": 2,
+  "youtube": "c11MPr34BBI",
+  "secondes": 627,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-036.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-036.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-037",
+  "titre_fr": "Créer des tenues pour ses personnages",
+  "titre_original": "How to design Outfits for characters | Tutorial | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "vetements-plis",
+  "difficulte": 2,
+  "youtube": "dIsESg6gTrQ",
+  "secondes": 676,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-037.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-037.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-038",
+  "titre_fr": "Le corps humain : 5 méthodes",
+  "titre_original": "How to draw human Bodies [5 METHODS] | Tutorial | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "poses",
+  "difficulte": 2,
+  "youtube": "zv6UU2kq5Dg",
+  "secondes": 606,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-038.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-038.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-039",
+  "titre_fr": "Bien utiliser le vert",
+  "titre_original": "DO. NOT. Paint with Green (If you don't know Color Theory) | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "couleurs",
+  "difficulte": 2,
+  "youtube": "V5EpLqvqUBw",
+  "secondes": 617,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-039.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-039.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-040",
+  "titre_fr": "Dessiner la bouche et les lèvres",
+  "titre_original": "How to draw hot mouths & lips | Tutorial | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "visage",
+  "difficulte": 2,
+  "youtube": "5wAufkTqKss",
+  "secondes": 576,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-040.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-040.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-041",
+  "titre_fr": "Les mains, en plus simple",
+  "titre_original": "Drawing Hands is hard. This Tutorial isn't. | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "mains",
+  "difficulte": 2,
+  "youtube": "-tQlEjvBIi0",
+  "secondes": 523,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-041.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-041.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-042",
+  "titre_fr": "Commencer le dessin numérique",
+  "titre_original": "How to Start Drawing Digitally | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "outils-numeriques",
+  "difficulte": 1,
+  "youtube": "TbLazDkudQo",
+  "secondes": 1274,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-042.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-042.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-043",
+  "titre_fr": "Faire son manga : le storyboard",
+  "titre_original": "Make your OWN MANGA | Tutorial on how to Storyboard | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "manga",
+  "difficulte": 2,
+  "youtube": "bh_zB1zf4Hs",
+  "secondes": 747,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-043.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-043.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-044",
+  "titre_fr": "Dessiner un visage féminin",
+  "titre_original": "How to draw a face | GIRL VERSION | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "visage",
+  "difficulte": 1,
+  "youtube": "SEu4NE1zV9U",
+  "secondes": 552,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-044.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-044.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-045",
+  "titre_fr": "L'épaisseur du trait",
+  "titre_original": "This is a normal video about how to draw lineweight. I swear. | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "trait-encrage",
+  "difficulte": 2,
+  "youtube": "wbT2MCAWOt8",
+  "secondes": 695,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-045.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-045.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-046",
+  "titre_fr": "Des proportions justes",
+  "titre_original": "Draw CORRECT PROPORTONS (Best practises) | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "proportions-corps",
+  "difficulte": 2,
+  "youtube": "lCaf9RHEfpc",
+  "secondes": 783,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-046.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-046.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-047",
+  "titre_fr": "Dessiner un visage : ma méthode",
+  "titre_original": "How to draw a face | My Method | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "visage",
+  "difficulte": 1,
+  "youtube": "zDq9s9ZG_Ts",
+  "secondes": 496,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-047.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-047.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-048",
+  "titre_fr": "3 effets de manga à connaître",
+  "titre_original": "3 Manga/Comic Effects EVERYONE needs to know | Tutorial | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "manga",
+  "difficulte": 2,
+  "youtube": "1eH9VRHbeqE",
+  "secondes": 593,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-048.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-048.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-049",
+  "titre_fr": "Apprendre à dessiner de 0 à 100 : la feuille de route",
+  "titre_original": "LEARN TO DRAW FROM 0 to 100! | Roadmap| DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "motivation",
+  "difficulte": 1,
+  "youtube": "1jjmOF1hQqI",
+  "secondes": 1371,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-049.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-049.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-050",
+  "titre_fr": "À voir avant de vouloir progresser",
+  "titre_original": "Watch this before you try to draw better | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "motivation",
+  "difficulte": 1,
+  "youtube": "Dg4oqZhKbaE",
+  "secondes": 419,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-050.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-050.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-051",
+  "titre_fr": "Ombrer un visage",
+  "titre_original": "How to SHADE FACES | Tutorial | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "ombres-lumiere",
+  "difficulte": 2,
+  "youtube": "MkReRW4ZCOY",
+  "secondes": 794,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-051.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-051.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-052",
+  "titre_fr": "Les erreurs de dessin les plus courantes",
+  "titre_original": "Most common DRAWING MISTAKES (and how to solve them) | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "fondamentaux",
+  "difficulte": 1,
+  "youtube": "9zE8DqH6Gx4",
+  "secondes": 480,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-052.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-052.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-053",
+  "titre_fr": "Dessiner un corps féminin",
+  "titre_original": "How to draw female Bodies | Woman Tutorial | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "poses",
+  "difficulte": 2,
+  "youtube": "AHdAkO0W9J0",
+  "secondes": 616,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-053.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-053.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-054",
+  "titre_fr": "Dessiner les animaux",
+  "titre_original": "How to draw ANIMALS | Drawing Tutorial | Drawlikeasir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "animaux",
+  "difficulte": 2,
+  "youtube": "tNJ6pIKelkg",
+  "secondes": 816,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-054.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-054.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-055",
+  "titre_fr": "Trouver son propre style",
+  "titre_original": "Develop your OWN Art Style | And how to draw with it | Drawlikeasir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "motivation",
+  "difficulte": 2,
+  "youtube": "DHzJMa_pqPY",
+  "secondes": 778,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-055.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-055.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-056",
+  "titre_fr": "Corriger ses dessins d'yeux",
+  "titre_original": "(And how to fix it) | Eye drawing tutorial | Drawlikeasir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "yeux",
+  "difficulte": 1,
+  "youtube": "GypRo5vZ2-w",
+  "secondes": 538,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-056.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-056.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-057",
+  "titre_fr": "Mettre ses dessins en couleur",
+  "titre_original": "How to COLOR YOUR DRAWINGS | Tutorial | Drawlikeasir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "couleurs",
+  "difficulte": 2,
+  "youtube": "wcUAuPm0nZQ",
+  "secondes": 501,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-057.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-057.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-058",
+  "titre_fr": "Dessiner des décors",
+  "titre_original": "How to draw Backgrounds | Tutorial | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "perspective-construction",
+  "difficulte": 2,
+  "youtube": "ZhzdeThllUM",
+  "secondes": 704,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-058.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-058.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-059",
+  "titre_fr": "Inventer ses propres poses",
+  "titre_original": "How to draw your own Poses (from scratch) | Tutorial | Drawlikeasir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "poses",
+  "difficulte": 2,
+  "youtube": "312gWI3DQOI",
+  "secondes": 684,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-059.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-059.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-060",
+  "titre_fr": "Découper une page de manga",
+  "titre_original": "How to draft and panel MANGA PAGES | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "manga",
+  "difficulte": 2,
+  "youtube": "UGamHJjKwNw",
+  "secondes": 535,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-060.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-060.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-061",
+  "titre_fr": "Le corps en 10 minutes",
+  "titre_original": "I'll teach you drawing bodies in 10 minutes. (Yes, really.) | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "poses",
+  "difficulte": 1,
+  "youtube": "9m4Hf_6U4Rc",
+  "secondes": 600,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-061.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-061.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-062",
+  "titre_fr": "Encrer : les bases",
+  "titre_original": "HOW TO INK | The Basics | Drawlikeasir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "trait-encrage",
+  "difficulte": 1,
+  "youtube": "HVqSY_sHuyI",
+  "secondes": 821,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-062.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-062.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-063",
+  "titre_fr": "La perspective pour débutants",
+  "titre_original": "How to draw Perspective | Beginner Tutorial | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "perspective-construction",
+  "difficulte": 1,
+  "youtube": "LXjSduaOXEk",
+  "secondes": 502,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-063.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-063.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-064",
+  "titre_fr": "Créer un personnage étape par étape",
+  "titre_original": "CHARACTER DESIGN - Step by Step Tutorial | Drawinglikeasir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "personnages",
+  "difficulte": 2,
+  "youtube": "bUCx3WW8s3g",
+  "secondes": 722,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-064.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-064.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-065",
+  "titre_fr": "Réussir son encrage",
+  "titre_original": "How NOT to suck at Lineart | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "trait-encrage",
+  "difficulte": 1,
+  "youtube": "O61NED7VZIc",
+  "secondes": 489,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-065.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-065.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-066",
+  "titre_fr": "Dessiner des scènes de combat",
+  "titre_original": "How to draw FIGHT SCENES | Drawlikeasir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "poses",
+  "difficulte": 3,
+  "youtube": "FNgidxxdN6E",
+  "secondes": 803,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-066.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-066.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-067",
+  "titre_fr": "Dessiner une page de manga",
+  "titre_original": "How to draw a Manga Page | Drawlikeasir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "manga",
+  "difficulte": 2,
+  "youtube": "eNtv1_8MQds",
+  "secondes": 482,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-067.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-067.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-068",
+  "titre_fr": "Dessiner en détail avec des hachures",
+  "titre_original": "How to DRAW DETAILED | Crosshatching Tutorial | Drawlikeasir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "trait-encrage",
+  "difficulte": 2,
+  "youtube": "aR5jxvSQ14Q",
+  "secondes": 761,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-068.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-068.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-069",
+  "titre_fr": "Dessiner de tête, sans modèle",
+  "titre_original": "How to draw ANYTHING from IMAGINATION | Drawlikeasir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "fondamentaux",
+  "difficulte": 2,
+  "youtube": "DiMsst3OxAA",
+  "secondes": 736,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-069.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-069.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-070",
+  "titre_fr": "N'importe quelle pose en 10 minutes",
+  "titre_original": "How to draw ANY POSE in 10 minutes | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "poses",
+  "difficulte": 1,
+  "youtube": "aPflB7_XXaY",
+  "secondes": 600,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-070.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-070.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-071",
+  "titre_fr": "Les yeux, dans tous les styles",
+  "titre_original": "HOW TO DRAW EYES | All styles | Drawlikeasir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "yeux",
+  "difficulte": 1,
+  "youtube": "Q_dpP6MyWQA",
+  "secondes": 710,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-071.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-071.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-072",
+  "titre_fr": "Les muscles en 10 minutes : abdos, bras, pectoraux",
+  "titre_original": "HOW TO DRAW MUSCLES IN 10 MINUTES | SixPack, Arms and Chest | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "anatomie-haut-du-corps",
+  "difficulte": 2,
+  "youtube": "m583-GDIFCQ",
+  "secondes": 645,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-072.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-072.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-073",
+  "titre_fr": "L'aquarelle pour débutants",
+  "titre_original": "The ultimate WATERCOLOUR TUTORIAL | For beginners | Drawlikeasir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "couleurs",
+  "difficulte": 2,
+  "youtube": "C8iKj4pfqAA",
+  "secondes": 1468,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-073.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-073.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-074",
+  "titre_fr": "Mon parcours : comment j'ai appris à dessiner",
+  "titre_original": "MY ART JOURNEY (How I learned to draw) | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "motivation",
+  "difficulte": 1,
+  "youtube": "QZtr3gkVVlk",
+  "secondes": 1176,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-074.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-074.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-075",
+  "titre_fr": "Dessiner n'importe quoi",
+  "titre_original": "HOW TO DRAW ANYTHING (No clickbait) | Drawlikeasir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "fondamentaux",
+  "difficulte": 1,
+  "youtube": "gKijkM15Fso",
+  "secondes": 513,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-075.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-075.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-076",
+  "titre_fr": "Apprendre à dessiner : le plus important",
+  "titre_original": "LEARNING TO DRAW - The most important thing | 100k Special | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "motivation",
+  "difficulte": 1,
+  "youtube": "YxFv3PpsrnE",
+  "secondes": 905,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-076.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-076.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-077",
+  "titre_fr": "Les visages sous tous les angles",
+  "titre_original": "How to DRAW FACES (From ALL angles) | Drawlikeasir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "visage",
+  "difficulte": 2,
+  "youtube": "Uf6mtrcUj_U",
+  "secondes": 730,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-077.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-077.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-078",
+  "titre_fr": "Les visages dans ton propre style",
+  "titre_original": "How to DRAW FACES - In your own Style [Front + Sideview] | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "visage",
+  "difficulte": 1,
+  "youtube": "5W3Wj-a_7Vo",
+  "secondes": 752,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-078.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-078.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-079",
+  "titre_fr": "Les points de fuite",
+  "titre_original": "How to draw VANISHING POINTS | Perspective for Beginners | Drawlikeasir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "perspective-construction",
+  "difficulte": 1,
+  "youtube": "rFFX4R0lyv4",
+  "secondes": 998,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-079.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-079.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-080",
+  "titre_fr": "Les mains en 10 minutes",
+  "titre_original": "How to draw Hands in 10 Minutes | Tutorial | Drawlikeasir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "mains",
+  "difficulte": 1,
+  "youtube": "vUSWfeY7xAs",
+  "secondes": 600,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-080.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-080.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-081",
+  "titre_fr": "Le raccourci en perspective",
+  "titre_original": "How to draw FORESHORTENING | Perspective Tutorial | Drawlikeasir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "perspective-construction",
+  "difficulte": 2,
+  "youtube": "G9ufRhWNeB8",
+  "secondes": 602,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-081.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-081.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-082",
+  "titre_fr": "Dessiner une femme",
+  "titre_original": "How to draw Women (Tutorial) | Drawlikeasir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "poses",
+  "difficulte": 1,
+  "youtube": "r0NlfaCIaB8",
+  "secondes": 358,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-082.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-082.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-083",
+  "titre_fr": "Les cheveux longs",
+  "titre_original": "How to draw LONG HAIR | Tutorial for Beginners | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "cheveux",
+  "difficulte": 1,
+  "youtube": "MLO0TDQFN5I",
+  "secondes": 629,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-083.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-083.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-084",
+  "titre_fr": "Comment faire un croquis",
+  "titre_original": "HOW TO SKETCH | Tips and Tricks | Draw like a Sir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "fondamentaux",
+  "difficulte": 1,
+  "youtube": "2jBbTweQuaU",
+  "secondes": 673,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-084.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-084.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-085",
+  "titre_fr": "Les ombres pour débutants",
+  "titre_original": "HOW TO DRAW SHADOWS | For Beginners | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "ombres-lumiere",
+  "difficulte": 1,
+  "youtube": "8SZONs9hiRc",
+  "secondes": 481,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-085.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-085.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-086",
+  "titre_fr": "Les cheveux pour débutants",
+  "titre_original": "How to draw HAIR | Beginner Tutorial | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "cheveux",
+  "difficulte": 1,
+  "youtube": "aLUI7M7MW3w",
+  "secondes": 463,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-086.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-086.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-087",
+  "titre_fr": "Les poses en 5 minutes",
+  "titre_original": "Learn to draw Poses in 5 Minutes! [Beginner Tutorial] | Drawlikeasir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "poses",
+  "difficulte": 1,
+  "youtube": "dRLgG-oq-zc",
+  "secondes": 328,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-087.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-087.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-088",
+  "titre_fr": "Quelle appli de dessin choisir ?",
+  "titre_original": "DIGITAL ART - Which App should you use? | Drawinglikeasir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "outils-numeriques",
+  "difficulte": 1,
+  "youtube": "69YvnuxCW4A",
+  "secondes": 857,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-088.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-088.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-089",
+  "titre_fr": "Dessiner le corps simplement",
+  "titre_original": "How to draw Bodies (Tutorial) | Drawlikeasir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "poses",
+  "difficulte": 1,
+  "youtube": "mT9Vbb7WDMo",
+  "secondes": 548,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-089.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-089.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-090",
+  "titre_fr": "Les émotions et les expressions",
+  "titre_original": "How to draw Emotions & Facial Expressions | Tutorial | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "expressions",
+  "difficulte": 1,
+  "youtube": "Wnt0qDMbWuE",
+  "secondes": 563,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-090.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-090.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "dls-091",
+  "titre_fr": "Les vêtements et les plis",
+  "titre_original": "How to draw Clothes & Wrinkles | Beginner Tutorial | DrawlikeaSir",
+  "createur": "Draw like a Sir",
+  "format": "long",
+  "categorie": "vetements-plis",
+  "difficulte": 1,
+  "youtube": "E1RiMecwZlA",
+  "secondes": 498,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/dls-091.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/dls-091.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "pik-027",
+  "titre_fr": "Améliorer ses illustrations sans étudier",
+  "titre_original": "Easy tricks to improve your illustrations (without studying!)",
+  "createur": "pikat",
+  "format": "long",
+  "categorie": "composition",
+  "difficulte": 1,
+  "youtube": "Fnq5FihooGE",
+  "secondes": 741,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/pik-027.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/pik-027.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "pik-028",
+  "titre_fr": "Les meilleures références gratuites",
+  "titre_original": "Best FREE art references",
+  "createur": "pikat",
+  "format": "long",
+  "categorie": "outils-numeriques",
+  "difficulte": 1,
+  "youtube": "kg1bI-BHQRA",
+  "secondes": 481,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/pik-028.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/pik-028.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "pik-029",
+  "titre_fr": "Du croquis brouillon à l'illustration en couleur",
+  "titre_original": "How I go from rough sketch to colored illustration",
+  "createur": "pikat",
+  "format": "long",
+  "categorie": "timelapse",
+  "difficulte": 3,
+  "youtube": "2byS1tzcdVo",
+  "secondes": 953,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/pik-029.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/pik-029.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "pik-030",
+  "titre_fr": "Les valeurs pour composer une image",
+  "titre_original": "How to use VALUES to create compelling compositions",
+  "createur": "pikat",
+  "format": "long",
+  "categorie": "composition",
+  "difficulte": 3,
+  "youtube": "wI4GVKYBIsg",
+  "secondes": 991,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/pik-030.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/pik-030.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "pik-031",
+  "titre_fr": "La technique qui m'a fait progresser vite",
+  "titre_original": "This practice technique made my art improve QUICKLY",
+  "createur": "pikat",
+  "format": "long",
+  "categorie": "motivation",
+  "difficulte": 1,
+  "youtube": "1eCHXBGV1lc",
+  "secondes": 698,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/pik-031.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/pik-031.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "pik-032",
+  "titre_fr": "Préparer une illustration qui raconte une histoire",
+  "titre_original": "How I plan complex narrative illustrations",
+  "createur": "pikat",
+  "format": "long",
+  "categorie": "composition",
+  "difficulte": 3,
+  "youtube": "0nNgZu6zgz0",
+  "secondes": 696,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/pik-032.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/pik-032.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "pik-033",
+  "titre_fr": "Améliorer ses designs de personnages",
+  "titre_original": "How I make my character designs BETTER",
+  "createur": "pikat",
+  "format": "long",
+  "categorie": "personnages",
+  "difficulte": 2,
+  "youtube": "z_kNutIs_rc",
+  "secondes": 1411,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/pik-033.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/pik-033.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "pik-034",
+  "titre_fr": "Trouver des idées de personnages",
+  "titre_original": "How I come up with IDEAS for character designs",
+  "createur": "pikat",
+  "format": "long",
+  "categorie": "personnages",
+  "difficulte": 2,
+  "youtube": "8WpwG5dNUkw",
+  "secondes": 979,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/pik-034.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/pik-034.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "pik-035",
+  "titre_fr": "Dessiner des boîtes, ça sert vraiment ?",
+  "titre_original": "Does drawing boxes ACTUALLY improve your art?",
+  "createur": "pikat",
+  "format": "long",
+  "categorie": "perspective-construction",
+  "difficulte": 1,
+  "youtube": "w4CNDkXQjN4",
+  "secondes": 485,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/pik-035.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/pik-035.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "pik-036",
+  "titre_fr": "Dessiner une armure",
+  "titre_original": "How I draw armor",
+  "createur": "pikat",
+  "format": "long",
+  "categorie": "vetements-plis",
+  "difficulte": 3,
+  "youtube": "AWdd0PaZYSk",
+  "secondes": 1341,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/pik-036.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/pik-036.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "pik-037",
+  "titre_fr": "Des illustrations façon manga",
+  "titre_original": "How I draw manga-like illustrations",
+  "createur": "pikat",
+  "format": "long",
+  "categorie": "manga",
+  "difficulte": 3,
+  "youtube": "XFj2PnN9rIs",
+  "secondes": 1714,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/pik-037.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/pik-037.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "pik-038",
+  "titre_fr": "Mes outils numériques préférés",
+  "titre_original": "My favorite digital art features and tools",
+  "createur": "pikat",
+  "format": "long",
+  "categorie": "outils-numeriques",
+  "difficulte": 1,
+  "youtube": "n1oaXdfIujY",
+  "secondes": 578,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/pik-038.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/pik-038.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "pik-039",
+  "titre_fr": "Les applis de dessin gratuites pour iPad",
+  "titre_original": "Best & Worst FREE drawing apps ranked for iPad",
+  "createur": "pikat",
+  "format": "long",
+  "categorie": "outils-numeriques",
+  "difficulte": 1,
+  "youtube": "DA6cGrAIhLE",
+  "secondes": 1781,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/pik-039.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/pik-039.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "pik-040",
+  "titre_fr": "« Dessine tous les jours » : vraiment ?",
+  "titre_original": "\"JUST DRAW EVERYDAY\"",
+  "createur": "pikat",
+  "format": "long",
+  "categorie": "motivation",
+  "difficulte": 1,
+  "youtube": "-MC8I3Zm6Vk",
+  "secondes": 577,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/pik-040.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/pik-040.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "pik-041",
+  "titre_fr": "Des illustrations qui attirent l'œil",
+  "titre_original": "How to draw eye-catching illustrations",
+  "createur": "pikat",
+  "format": "long",
+  "categorie": "composition",
+  "difficulte": 2,
+  "youtube": "m4TFHn6vkrI",
+  "secondes": 692,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/pik-041.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/pik-041.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "pik-042",
+  "titre_fr": "Dessiner des décors",
+  "titre_original": "How to draw backgrounds",
+  "createur": "pikat",
+  "format": "long",
+  "categorie": "perspective-construction",
+  "difficulte": 2,
+  "youtube": "Md70-o6Iy-Q",
+  "secondes": 781,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/pik-042.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/pik-042.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "pik-043",
+  "titre_fr": "Dessiner plus vite en numérique",
+  "titre_original": "How to do digital art FASTER",
+  "createur": "pikat",
+  "format": "long",
+  "categorie": "outils-numeriques",
+  "difficulte": 2,
+  "youtube": "Ka9K6r87uYY",
+  "secondes": 604,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/pik-043.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/pik-043.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "pik-044",
+  "titre_fr": "Rendre un personnage attachant",
+  "titre_original": "How to improve a character's appeal",
+  "createur": "pikat",
+  "format": "long",
+  "categorie": "personnages",
+  "difficulte": 2,
+  "youtube": "lmdFhVUYUfQ",
+  "secondes": 575,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/pik-044.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/pik-044.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "pik-045",
+  "titre_fr": "Pourquoi apprendre à dessiner ?",
+  "titre_original": "Why bother learning to draw?",
+  "createur": "pikat",
+  "format": "long",
+  "categorie": "motivation",
+  "difficulte": 1,
+  "youtube": "01ibVcBwspU",
+  "secondes": 741,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/pik-045.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/pik-045.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "pik-046",
+  "titre_fr": "Vaincre la panne d'inspiration",
+  "titre_original": "How to defeat ART BLOCK",
+  "createur": "pikat",
+  "format": "long",
+  "categorie": "motivation",
+  "difficulte": 1,
+  "youtube": "WZF27nhd5U4",
+  "secondes": 531,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/pik-046.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/pik-046.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "pik-047",
+  "titre_fr": "Ce dont tu n'as pas besoin pour progresser",
+  "titre_original": "You don't need this to improve at art",
+  "createur": "pikat",
+  "format": "long",
+  "categorie": "motivation",
+  "difficulte": 1,
+  "youtube": "W_kmgixe4wk",
+  "secondes": 349,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/pik-047.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/pik-047.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "pik-048",
+  "titre_fr": "Rendre ses dessins « finis »",
+  "titre_original": "How to make your drawings look complete (Critique)",
+  "createur": "pikat",
+  "format": "long",
+  "categorie": "corrections-poses",
+  "difficulte": 2,
+  "youtube": "kYjn8neJZAE",
+  "secondes": 505,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/pik-048.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/pik-048.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "pik-049",
+  "titre_fr": "Les logiciels de dessin gratuits pour PC",
+  "titre_original": "Best & Worst FREE drawing apps ranked for PC",
+  "createur": "pikat",
+  "format": "long",
+  "categorie": "outils-numeriques",
+  "difficulte": 1,
+  "youtube": "LpL1t5zMJ4g",
+  "secondes": 1429,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/pik-049.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/pik-049.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "pik-050",
+  "titre_fr": "Dessiner dans le style Arcane",
+  "titre_original": "How to draw in Arcane’s art style",
+  "createur": "pikat",
+  "format": "long",
+  "categorie": "couleurs",
+  "difficulte": 3,
+  "youtube": "471Lbh-XpTY",
+  "secondes": 569,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/pik-050.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/pik-050.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "pik-051",
+  "titre_fr": "Le matériel numérique recommandé",
+  "titre_original": "BEST Digital Art Tools | Software & Tablet Recommendations",
+  "createur": "pikat",
+  "format": "long",
+  "categorie": "outils-numeriques",
+  "difficulte": 1,
+  "youtube": "1QcREmOe4gM",
+  "secondes": 633,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/pik-051.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/pik-051.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "pik-052",
+  "titre_fr": "Astuces pour les plis des vêtements",
+  "titre_original": "Tips for drawing clothing folds and wrinkles",
+  "createur": "pikat",
+  "format": "long",
+  "categorie": "vetements-plis",
+  "difficulte": 2,
+  "youtube": "ZqL-F9W6pFM",
+  "secondes": 657,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/pik-052.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/pik-052.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "pik-053",
+  "titre_fr": "9 façons de ne jamais progresser",
+  "titre_original": "9 Ways to NEVER Improve at Art",
+  "createur": "pikat",
+  "format": "long",
+  "categorie": "motivation",
+  "difficulte": 1,
+  "youtube": "YbbfXJB9OJ4",
+  "secondes": 549,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/pik-053.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/pik-053.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "pik-054",
+  "titre_fr": "Rendre ses personnages moins ennuyeux",
+  "titre_original": "Fixing your boring character designs",
+  "createur": "pikat",
+  "format": "long",
+  "categorie": "personnages",
+  "difficulte": 2,
+  "youtube": "4d6QYFuWXk0",
+  "secondes": 720,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/pik-054.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/pik-054.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "pik-055",
+  "titre_fr": "Mieux dessiner les cheveux",
+  "titre_original": "Draw better hair like this!",
+  "createur": "pikat",
+  "format": "long",
+  "categorie": "cheveux",
+  "difficulte": 2,
+  "youtube": "8fAvS36tc5U",
+  "secondes": 1140,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/pik-055.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/pik-055.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "pik-056",
+  "titre_fr": "Comment apprendre n'importe quoi",
+  "titre_original": "How to learn ANYTHING",
+  "createur": "pikat",
+  "format": "long",
+  "categorie": "motivation",
+  "difficulte": 1,
+  "youtube": "27F9bFGFzfI",
+  "secondes": 599,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/pik-056.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/pik-056.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "pik-057",
+  "titre_fr": "Comment les pros créent des personnages",
+  "titre_original": "How professional CONCEPT ARTISTS design characters",
+  "createur": "pikat",
+  "format": "long",
+  "categorie": "personnages",
+  "difficulte": 2,
+  "youtube": "9l_nuMGphW0",
+  "secondes": 533,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/pik-057.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/pik-057.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "pik-058",
+  "titre_fr": "Apprendre seule, c'est difficile",
+  "titre_original": "Why learning art alone sucks",
+  "createur": "pikat",
+  "format": "long",
+  "categorie": "motivation",
+  "difficulte": 1,
+  "youtube": "ZGpeuGv9dJY",
+  "secondes": 541,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/pik-058.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/pik-058.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "pik-059",
+  "titre_fr": "La clé de bons designs de personnages",
+  "titre_original": "The KEY to better character designs",
+  "createur": "pikat",
+  "format": "long",
+  "categorie": "personnages",
+  "difficulte": 2,
+  "youtube": "k6onAZUoQLI",
+  "secondes": 778,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/pik-059.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/pik-059.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "pik-060",
+  "titre_fr": "Améliorer vite ses visages",
+  "titre_original": "Quick improvements for your face drawings",
+  "createur": "pikat",
+  "format": "long",
+  "categorie": "visage",
+  "difficulte": 2,
+  "youtube": "46ocIcrU4Os",
+  "secondes": 655,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/pik-060.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/pik-060.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "pik-061",
+  "titre_fr": "Pourquoi vouloir dessiner vite ?",
+  "titre_original": "Why are you trying to draw quickly?",
+  "createur": "pikat",
+  "format": "long",
+  "categorie": "motivation",
+  "difficulte": 1,
+  "youtube": "ylnl5WTxVhU",
+  "secondes": 506,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/pik-061.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/pik-061.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "pik-062",
+  "titre_fr": "Changer d'état d'esprit face au dessin",
+  "titre_original": "How to change your art mentality",
+  "createur": "pikat",
+  "format": "long",
+  "categorie": "motivation",
+  "difficulte": 1,
+  "youtube": "v5b3-Yx4upk",
+  "secondes": 495,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/pik-062.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/pik-062.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "pik-063",
+  "titre_fr": "Dessiner sans « talent »",
+  "titre_original": "How I draw with no talent",
+  "createur": "pikat",
+  "format": "long",
+  "categorie": "motivation",
+  "difficulte": 1,
+  "youtube": "4kDY63EukAs",
+  "secondes": 590,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/pik-063.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/pik-063.en.vtt"
+   }
+  ]
+ },
+ {
+  "id": "pik-064",
+  "titre_fr": "Trouver son style",
+  "titre_original": "How to find your art style",
+  "createur": "pikat",
+  "format": "long",
+  "categorie": "motivation",
+  "difficulte": 2,
+  "youtube": "S2TAGqyUPKk",
+  "secondes": 634,
+  "analyse": "a_faire",
+  "vertical": false,
+  "miniature": "ressources-generees/miniatures/pik-064.jpg",
+  "sous_titres": [
+   {
+    "langue": "en",
+    "nom": "Anglais",
+    "fichier": "ressources-generees/sous-titres/pik-064.en.vtt"
+   }
+  ]
  }
 ];

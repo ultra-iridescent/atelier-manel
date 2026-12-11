@@ -24,8 +24,12 @@ window.CATEGORIES = [
   { id: 'timelapse', nom: 'Timelapse', inclut: ['processus-illustration'] },
   { id: 'processus-illustration', nom: 'Du croquis à la couleur' },
   { id: 'animaux', nom: 'Animaux' },
+  { id: 'personnages', nom: 'Créer des personnages' },
+  { id: 'composition', nom: 'Composition et idées' },
+  { id: 'manga', nom: 'BD et manga' },
+  { id: 'animation', nom: 'Animation' },
   { id: 'corrections-poses', nom: 'Corrections' },
-  { id: 'outils-numeriques', nom: 'Outils' },
+  { id: 'outils-numeriques', nom: 'Outils et matériel' },
   { id: 'progression', nom: 'Progression' },
 ];
 
