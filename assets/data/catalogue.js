@@ -12,10 +12,16 @@ window.CATALOGUE = [
   "observe": "Un exercice par jour sur 30 jours : sphère coupée en deux, sphères qui se chevauchent, sphère avec lumière et ombre, cylindres, cubes flottants, yeux, objets sculptés, tasse, perspective à 1 puis 2 points (rue, coffre, angle de bâtiment, labyrinthe), main tenant un cylindre, crâne simplifié.",
   "usage_plateforme": "Base idéale pour un programme de 30 jours 'Bases du dessin'.",
   "analyse": "a_faire",
+  "youtube": "K5AV42mgAe0",
   "secondes": 860,
   "vertical": false,
   "miniature": "ressources-generees/miniatures/fond-001.jpg",
   "sous_titres": [
+   {
+    "langue": "fr",
+    "nom": "Français (traduction automatique)",
+    "fichier": "ressources-generees/sous-titres/fond-001.fr.vtt"
+   },
    {
     "langue": "en",
     "nom": "Anglais",
@@ -35,10 +41,16 @@ window.CATALOGUE = [
   "observe": "12 exercices numérotés : lignes imaginaires (relier des points), échelle de vitesse, toutes directions, lignes superposées, traits avec pression, courbes à 3 points, épaisseur de trait sur des cubes, hachures, encrage sur un croquis, lignes simplifiées (animaux), symétrie (yeux), mise en pratique complète.",
   "usage_plateforme": "Exercices courts découpables (format 'J'ai 5 minutes'). Les 1 à 6 sont accessibles (1 étoile), 9 et 12 plus exigeants.",
   "analyse": "a_faire",
+  "youtube": "V8wrCfdrv4c",
   "secondes": 720,
   "vertical": false,
   "miniature": "ressources-generees/miniatures/trait-001.jpg",
   "sous_titres": [
+   {
+    "langue": "fr",
+    "nom": "Français (traduction automatique)",
+    "fichier": "ressources-generees/sous-titres/trait-001.fr.vtt"
+   },
    {
     "langue": "en",
     "nom": "Anglais",
@@ -58,6 +70,7 @@ window.CATALOGUE = [
   "observe": "Rotation de volumes, structures en volumes (bras), mannequin en boîtes, poses rapides sur photo, groupes musculaires, repérage des muscles sur photo, de la construction aux muscles, silhouette, rotation du personnage, changements de proportions.",
   "usage_plateforme": "Programme 'Anatomie'. Références photo en maillot/sous-vêtements (classique en dessin de modèle).",
   "analyse": "a_faire",
+  "youtube": "VBvtAfumIEI",
   "secondes": 612,
   "vertical": false,
   "miniature": "ressources-generees/miniatures/anat-001.jpg",
@@ -86,6 +99,7 @@ window.CATALOGUE = [
   "observe": "Bilan de départ (gestes de 30 min), cubes en rotation et perspective à 3 points, crâne et visage anime, repères osseux ('landmarks' : genou, coude…), proportions (tête = unité), mouvement sur photo, copie d'études, bilan final comparé au départ.",
   "usage_plateforme": "Très adapté au style anime. Le principe 'dessin avant / après' rejoint la galerie de comparaison.",
   "analyse": "a_faire",
+  "youtube": "DmZdjspTsTw",
   "secondes": 545,
   "vertical": false,
   "miniature": "ressources-generees/miniatures/anat-002.jpg",
@@ -114,6 +128,7 @@ window.CATALOGUE = [
   "observe": "Quiz d'ouverture (le mât est bleuté), teinte / saturation / valeur, harmonies monochrome, analogue, complémentaire, triade, contexte de couleur, lumière rebondie verte, perspective atmosphérique (le lointain devient plus bleu, plus clair, moins saturé). Traditionnel (aquarelle, crayons) et numérique.",
   "usage_plateforme": "Pilier de la catégorie Couleurs ; fiche mémo très visuelle possible (roue des couleurs).",
   "analyse": "a_faire",
+  "youtube": "pAK0cvVQr_4",
   "secondes": 874,
   "vertical": false,
   "miniature": "ressources-generees/miniatures/coul-001.jpg",
@@ -142,10 +157,16 @@ window.CATALOGUE = [
   "observe": "Décomposition de 6 scénarios d'éclairage (plage lumineuse, ciel de nuit, projecteur, contre-jour, coucher de soleil, lumière filtrée en sous-bois). Méthode par calques : fond, couleur de base, ombre en mode Produit, lumière. Peinture numérique (Clip Studio).",
   "usage_plateforme": "Niveau avancé : suppose la mise en couleur numérique. À proposer après coul-001.",
   "analyse": "a_faire",
+  "youtube": "tCgSRtDRR-8",
   "secondes": 956,
   "vertical": false,
   "miniature": "ressources-generees/miniatures/lum-001.jpg",
   "sous_titres": [
+   {
+    "langue": "fr",
+    "nom": "Français (traduction automatique)",
+    "fichier": "ressources-generees/sous-titres/lum-001.fr.vtt"
+   },
    {
     "langue": "en",
     "nom": "Anglais",
@@ -5884,6 +5905,11 @@ window.CATALOGUE = [
   "miniature": "ressources-generees/miniatures/dls-002.jpg",
   "sous_titres": [
    {
+    "langue": "fr",
+    "nom": "Français (traduction automatique)",
+    "fichier": "ressources-generees/sous-titres/dls-002.fr.vtt"
+   },
+   {
     "langue": "en",
     "nom": "Anglais",
     "fichier": "ressources-generees/sous-titres/dls-002.en.vtt"
@@ -5905,6 +5931,11 @@ window.CATALOGUE = [
   "vertical": false,
   "miniature": "ressources-generees/miniatures/dls-003.jpg",
   "sous_titres": [
+   {
+    "langue": "fr",
+    "nom": "Français (traduction automatique)",
+    "fichier": "ressources-generees/sous-titres/dls-003.fr.vtt"
+   },
    {
     "langue": "en",
     "nom": "Anglais",
@@ -5928,6 +5959,11 @@ window.CATALOGUE = [
   "miniature": "ressources-generees/miniatures/dls-004.jpg",
   "sous_titres": [
    {
+    "langue": "fr",
+    "nom": "Français (traduction automatique)",
+    "fichier": "ressources-generees/sous-titres/dls-004.fr.vtt"
+   },
+   {
     "langue": "en",
     "nom": "Anglais",
     "fichier": "ressources-generees/sous-titres/dls-004.en.vtt"
@@ -5949,6 +5985,11 @@ window.CATALOGUE = [
   "vertical": false,
   "miniature": "ressources-generees/miniatures/dls-005.jpg",
   "sous_titres": [
+   {
+    "langue": "fr",
+    "nom": "Français (traduction automatique)",
+    "fichier": "ressources-generees/sous-titres/dls-005.fr.vtt"
+   },
    {
     "langue": "en",
     "nom": "Anglais",
@@ -5972,6 +6013,11 @@ window.CATALOGUE = [
   "miniature": "ressources-generees/miniatures/dls-006.jpg",
   "sous_titres": [
    {
+    "langue": "fr",
+    "nom": "Français (traduction automatique)",
+    "fichier": "ressources-generees/sous-titres/dls-006.fr.vtt"
+   },
+   {
     "langue": "en",
     "nom": "Anglais",
     "fichier": "ressources-generees/sous-titres/dls-006.en.vtt"
@@ -5993,6 +6039,11 @@ window.CATALOGUE = [
   "vertical": false,
   "miniature": "ressources-generees/miniatures/pik-001.jpg",
   "sous_titres": [
+   {
+    "langue": "fr",
+    "nom": "Français (traduction automatique)",
+    "fichier": "ressources-generees/sous-titres/pik-001.fr.vtt"
+   },
    {
     "langue": "en",
     "nom": "Anglais",
@@ -6016,6 +6067,11 @@ window.CATALOGUE = [
   "miniature": "ressources-generees/miniatures/pik-002.jpg",
   "sous_titres": [
    {
+    "langue": "fr",
+    "nom": "Français (traduction automatique)",
+    "fichier": "ressources-generees/sous-titres/pik-002.fr.vtt"
+   },
+   {
     "langue": "en",
     "nom": "Anglais",
     "fichier": "ressources-generees/sous-titres/pik-002.en.vtt"
@@ -6037,6 +6093,11 @@ window.CATALOGUE = [
   "vertical": false,
   "miniature": "ressources-generees/miniatures/pik-003.jpg",
   "sous_titres": [
+   {
+    "langue": "fr",
+    "nom": "Français (traduction automatique)",
+    "fichier": "ressources-generees/sous-titres/pik-003.fr.vtt"
+   },
    {
     "langue": "en",
     "nom": "Anglais",
@@ -6060,6 +6121,11 @@ window.CATALOGUE = [
   "miniature": "ressources-generees/miniatures/pik-004.jpg",
   "sous_titres": [
    {
+    "langue": "fr",
+    "nom": "Français (traduction automatique)",
+    "fichier": "ressources-generees/sous-titres/pik-004.fr.vtt"
+   },
+   {
     "langue": "en",
     "nom": "Anglais",
     "fichier": "ressources-generees/sous-titres/pik-004.en.vtt"
@@ -6081,6 +6147,11 @@ window.CATALOGUE = [
   "vertical": false,
   "miniature": "ressources-generees/miniatures/pik-005.jpg",
   "sous_titres": [
+   {
+    "langue": "fr",
+    "nom": "Français (traduction automatique)",
+    "fichier": "ressources-generees/sous-titres/pik-005.fr.vtt"
+   },
    {
     "langue": "en",
     "nom": "Anglais",
@@ -6104,6 +6175,11 @@ window.CATALOGUE = [
   "miniature": "ressources-generees/miniatures/pik-006.jpg",
   "sous_titres": [
    {
+    "langue": "fr",
+    "nom": "Français (traduction automatique)",
+    "fichier": "ressources-generees/sous-titres/pik-006.fr.vtt"
+   },
+   {
     "langue": "en",
     "nom": "Anglais",
     "fichier": "ressources-generees/sous-titres/pik-006.en.vtt"
@@ -6125,6 +6201,11 @@ window.CATALOGUE = [
   "vertical": false,
   "miniature": "ressources-generees/miniatures/pik-007.jpg",
   "sous_titres": [
+   {
+    "langue": "fr",
+    "nom": "Français (traduction automatique)",
+    "fichier": "ressources-generees/sous-titres/pik-007.fr.vtt"
+   },
    {
     "langue": "en",
     "nom": "Anglais",
@@ -6148,6 +6229,11 @@ window.CATALOGUE = [
   "miniature": "ressources-generees/miniatures/pik-008.jpg",
   "sous_titres": [
    {
+    "langue": "fr",
+    "nom": "Français (traduction automatique)",
+    "fichier": "ressources-generees/sous-titres/pik-008.fr.vtt"
+   },
+   {
     "langue": "en",
     "nom": "Anglais",
     "fichier": "ressources-generees/sous-titres/pik-008.en.vtt"
@@ -6169,6 +6255,11 @@ window.CATALOGUE = [
   "vertical": false,
   "miniature": "ressources-generees/miniatures/pik-009.jpg",
   "sous_titres": [
+   {
+    "langue": "fr",
+    "nom": "Français (traduction automatique)",
+    "fichier": "ressources-generees/sous-titres/pik-009.fr.vtt"
+   },
    {
     "langue": "en",
     "nom": "Anglais",
@@ -6192,6 +6283,11 @@ window.CATALOGUE = [
   "miniature": "ressources-generees/miniatures/pik-010.jpg",
   "sous_titres": [
    {
+    "langue": "fr",
+    "nom": "Français (traduction automatique)",
+    "fichier": "ressources-generees/sous-titres/pik-010.fr.vtt"
+   },
+   {
     "langue": "en",
     "nom": "Anglais",
     "fichier": "ressources-generees/sous-titres/pik-010.en.vtt"
@@ -6213,6 +6309,11 @@ window.CATALOGUE = [
   "vertical": false,
   "miniature": "ressources-generees/miniatures/pik-011.jpg",
   "sous_titres": [
+   {
+    "langue": "fr",
+    "nom": "Français (traduction automatique)",
+    "fichier": "ressources-generees/sous-titres/pik-011.fr.vtt"
+   },
    {
     "langue": "en",
     "nom": "Anglais",
@@ -6236,6 +6337,11 @@ window.CATALOGUE = [
   "miniature": "ressources-generees/miniatures/pik-012.jpg",
   "sous_titres": [
    {
+    "langue": "fr",
+    "nom": "Français (traduction automatique)",
+    "fichier": "ressources-generees/sous-titres/pik-012.fr.vtt"
+   },
+   {
     "langue": "en",
     "nom": "Anglais",
     "fichier": "ressources-generees/sous-titres/pik-012.en.vtt"
@@ -6257,6 +6363,11 @@ window.CATALOGUE = [
   "vertical": false,
   "miniature": "ressources-generees/miniatures/pik-013.jpg",
   "sous_titres": [
+   {
+    "langue": "fr",
+    "nom": "Français (traduction automatique)",
+    "fichier": "ressources-generees/sous-titres/pik-013.fr.vtt"
+   },
    {
     "langue": "en",
     "nom": "Anglais",
@@ -6280,6 +6391,11 @@ window.CATALOGUE = [
   "miniature": "ressources-generees/miniatures/pik-014.jpg",
   "sous_titres": [
    {
+    "langue": "fr",
+    "nom": "Français (traduction automatique)",
+    "fichier": "ressources-generees/sous-titres/pik-014.fr.vtt"
+   },
+   {
     "langue": "en",
     "nom": "Anglais",
     "fichier": "ressources-generees/sous-titres/pik-014.en.vtt"
@@ -6301,6 +6417,11 @@ window.CATALOGUE = [
   "vertical": false,
   "miniature": "ressources-generees/miniatures/pik-015.jpg",
   "sous_titres": [
+   {
+    "langue": "fr",
+    "nom": "Français (traduction automatique)",
+    "fichier": "ressources-generees/sous-titres/pik-015.fr.vtt"
+   },
    {
     "langue": "en",
     "nom": "Anglais",
@@ -6324,6 +6445,11 @@ window.CATALOGUE = [
   "miniature": "ressources-generees/miniatures/pik-016.jpg",
   "sous_titres": [
    {
+    "langue": "fr",
+    "nom": "Français (traduction automatique)",
+    "fichier": "ressources-generees/sous-titres/pik-016.fr.vtt"
+   },
+   {
     "langue": "en",
     "nom": "Anglais",
     "fichier": "ressources-generees/sous-titres/pik-016.en.vtt"
@@ -6345,6 +6471,11 @@ window.CATALOGUE = [
   "vertical": false,
   "miniature": "ressources-generees/miniatures/pik-017.jpg",
   "sous_titres": [
+   {
+    "langue": "fr",
+    "nom": "Français (traduction automatique)",
+    "fichier": "ressources-generees/sous-titres/pik-017.fr.vtt"
+   },
    {
     "langue": "en",
     "nom": "Anglais",
@@ -6368,6 +6499,11 @@ window.CATALOGUE = [
   "miniature": "ressources-generees/miniatures/pik-018.jpg",
   "sous_titres": [
    {
+    "langue": "fr",
+    "nom": "Français (traduction automatique)",
+    "fichier": "ressources-generees/sous-titres/pik-018.fr.vtt"
+   },
+   {
     "langue": "en",
     "nom": "Anglais",
     "fichier": "ressources-generees/sous-titres/pik-018.en.vtt"
@@ -6389,6 +6525,11 @@ window.CATALOGUE = [
   "vertical": false,
   "miniature": "ressources-generees/miniatures/pik-019.jpg",
   "sous_titres": [
+   {
+    "langue": "fr",
+    "nom": "Français (traduction automatique)",
+    "fichier": "ressources-generees/sous-titres/pik-019.fr.vtt"
+   },
    {
     "langue": "en",
     "nom": "Anglais",
@@ -6412,6 +6553,11 @@ window.CATALOGUE = [
   "miniature": "ressources-generees/miniatures/pik-020.jpg",
   "sous_titres": [
    {
+    "langue": "fr",
+    "nom": "Français (traduction automatique)",
+    "fichier": "ressources-generees/sous-titres/pik-020.fr.vtt"
+   },
+   {
     "langue": "en",
     "nom": "Anglais",
     "fichier": "ressources-generees/sous-titres/pik-020.en.vtt"
@@ -6433,6 +6579,11 @@ window.CATALOGUE = [
   "vertical": false,
   "miniature": "ressources-generees/miniatures/pik-021.jpg",
   "sous_titres": [
+   {
+    "langue": "fr",
+    "nom": "Français (traduction automatique)",
+    "fichier": "ressources-generees/sous-titres/pik-021.fr.vtt"
+   },
    {
     "langue": "en",
     "nom": "Anglais",
@@ -6456,6 +6607,11 @@ window.CATALOGUE = [
   "miniature": "ressources-generees/miniatures/pik-022.jpg",
   "sous_titres": [
    {
+    "langue": "fr",
+    "nom": "Français (traduction automatique)",
+    "fichier": "ressources-generees/sous-titres/pik-022.fr.vtt"
+   },
+   {
     "langue": "en",
     "nom": "Anglais",
     "fichier": "ressources-generees/sous-titres/pik-022.en.vtt"
@@ -6477,6 +6633,11 @@ window.CATALOGUE = [
   "vertical": false,
   "miniature": "ressources-generees/miniatures/pik-023.jpg",
   "sous_titres": [
+   {
+    "langue": "fr",
+    "nom": "Français (traduction automatique)",
+    "fichier": "ressources-generees/sous-titres/pik-023.fr.vtt"
+   },
    {
     "langue": "en",
     "nom": "Anglais",
@@ -6500,6 +6661,11 @@ window.CATALOGUE = [
   "miniature": "ressources-generees/miniatures/pik-024.jpg",
   "sous_titres": [
    {
+    "langue": "fr",
+    "nom": "Français (traduction automatique)",
+    "fichier": "ressources-generees/sous-titres/pik-024.fr.vtt"
+   },
+   {
     "langue": "en",
     "nom": "Anglais",
     "fichier": "ressources-generees/sous-titres/pik-024.en.vtt"
@@ -6521,6 +6687,11 @@ window.CATALOGUE = [
   "vertical": false,
   "miniature": "ressources-generees/miniatures/pik-025.jpg",
   "sous_titres": [
+   {
+    "langue": "fr",
+    "nom": "Français (traduction automatique)",
+    "fichier": "ressources-generees/sous-titres/pik-025.fr.vtt"
+   },
    {
     "langue": "en",
     "nom": "Anglais",
@@ -6544,6 +6715,11 @@ window.CATALOGUE = [
   "miniature": "ressources-generees/miniatures/pik-026.jpg",
   "sous_titres": [
    {
+    "langue": "fr",
+    "nom": "Français (traduction automatique)",
+    "fichier": "ressources-generees/sous-titres/pik-026.fr.vtt"
+   },
+   {
     "langue": "en",
     "nom": "Anglais",
     "fichier": "ressources-generees/sous-titres/pik-026.en.vtt"
@@ -6565,6 +6741,11 @@ window.CATALOGUE = [
   "vertical": false,
   "miniature": "ressources-generees/miniatures/tl-001.jpg",
   "sous_titres": [
+   {
+    "langue": "fr",
+    "nom": "Français (traduction automatique)",
+    "fichier": "ressources-generees/sous-titres/tl-001.fr.vtt"
+   },
    {
     "langue": "en",
     "nom": "Anglais",
@@ -6588,6 +6769,11 @@ window.CATALOGUE = [
   "miniature": "ressources-generees/miniatures/tl-002.jpg",
   "sous_titres": [
    {
+    "langue": "fr",
+    "nom": "Français (traduction automatique)",
+    "fichier": "ressources-generees/sous-titres/tl-002.fr.vtt"
+   },
+   {
     "langue": "en",
     "nom": "Anglais",
     "fichier": "ressources-generees/sous-titres/tl-002.en.vtt"
@@ -6609,6 +6795,11 @@ window.CATALOGUE = [
   "vertical": false,
   "miniature": "ressources-generees/miniatures/tl-003.jpg",
   "sous_titres": [
+   {
+    "langue": "fr",
+    "nom": "Français (traduction automatique)",
+    "fichier": "ressources-generees/sous-titres/tl-003.fr.vtt"
+   },
    {
     "langue": "en",
     "nom": "Anglais",
@@ -6632,6 +6823,11 @@ window.CATALOGUE = [
   "miniature": "ressources-generees/miniatures/tl-004.jpg",
   "sous_titres": [
    {
+    "langue": "fr",
+    "nom": "Français (traduction automatique)",
+    "fichier": "ressources-generees/sous-titres/tl-004.fr.vtt"
+   },
+   {
     "langue": "en",
     "nom": "Anglais",
     "fichier": "ressources-generees/sous-titres/tl-004.en.vtt"
@@ -6653,6 +6849,11 @@ window.CATALOGUE = [
   "vertical": false,
   "miniature": "ressources-generees/miniatures/tl-005.jpg",
   "sous_titres": [
+   {
+    "langue": "fr",
+    "nom": "Français (traduction automatique)",
+    "fichier": "ressources-generees/sous-titres/tl-005.fr.vtt"
+   },
    {
     "langue": "en",
     "nom": "Anglais",
