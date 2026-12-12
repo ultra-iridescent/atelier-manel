@@ -1,0 +1,497 @@
+WEBVTT
+
+00:00:01.243 --> 00:00:06.235
+mes illustrations de ennuyeux à spectaculaire. C'est facile. Je vais vous montrer pas à pas comment
+
+00:00:06.268 --> 00:00:09.775
+Fais-le. Donc, je commence mon illustration comme d'habitude.
+
+00:00:09.875 --> 00:00:15.930
+D'abord un croquis, puis une encrage, puis des couleurs de base. Après cela, j'ajoute des ombres très simples. A
+
+00:00:16.030 --> 00:00:20.020
+façon populaire d'ajouter des ombres dans l'art numérique est de créer un nouveau calque avec le
+
+00:00:20.044 --> 00:00:24.657
+Mode mélange "multiplier" . Ce mode rend tout en dessous plus sombre, donc il est utile pour dessiner des ombres.
+
+00:00:24.757 --> 00:00:25.607
+Personnellement, je préfère
+
+00:00:27.495 --> 00:00:33.793
+fonctionne de la même manière, mais a ses propres différences. Mais on en parlera de toute façon, voilà à quoi ressemble l'illustration.
+
+00:00:33.819 --> 00:00:36.196
+C'est vrai. Ma structure de couche est assez simple.
+
+00:00:36.296 --> 00:00:40.068
+Ligne art sur la couche supérieure, une couche d'ombres juste en dessous, et les couleurs de base au
+
+00:00:40.097 --> 00:00:41.132
+très bas.
+
+00:00:41.162 --> 00:00:44.934
+Honnêtement, je pense que j'ai fait un bon travail avec l'art de la ligne et l'ombrage. C'est
+
+00:00:44.969 --> 00:00:50.630
+Pas mal, mais un peu ennuyeux. Ce n'est pas du tout accrocheur. Comment le rendre plus intéressant ?
+
+00:00:51.001 --> 00:00:55.410
+La première chose que j'aime changer est probablement la plus importante: le contraste de la lumière et
+
+00:00:55.444 --> 00:01:02.003
+sombre à mon image. Dans mon cas, je commence par rendre les ombres plus sombres. Heureusement, depuis les ombres
+
+00:01:02.033 --> 00:01:04.599
+sont sur une couche séparée, c'est facile à faire.
+
+00:01:04.850 --> 00:01:10.051
+D'abord, je verrouille la transparence du calque, ce qui m'empêche de dessiner sur des pixels transparents.
+
+00:01:10.151 --> 00:01:14.468
+Puis je peux simplement choisir une couleur sur la palette et expérimenter les nuances. Mais un
+
+00:01:14.496 --> 00:01:16.434
+plus facile à ajuster ces couleurs est
+
+00:01:18.182 --> 00:01:20.083
+la saturation et les curseurs de luminosité. Ils sont en
+
+00:01:21.308 --> 00:01:27.275
+les applications de dessin, et dans Clip Studio Paint ces curseurs sont ici. Mais de quelle couleur devrais-je faire les ombres ? Et bien,
+
+00:01:27.308 --> 00:01:32.184
+Tout d'abord, nous devons décider de la source lumineuse. L'ombre devrait généralement
+
+00:01:32.215 --> 00:01:37.246
+être une couleur complémentaire, c'est-à-dire une teinte du côté opposé de la roue de couleur. Dans
+
+00:01:37.279 --> 00:01:40.951
+Je veux que la lumière vienne du moniteur.
+
+00:01:40.983 --> 00:01:44.038
+choisir une couleur bleue pour la lumière, ce qui signifie
+
+00:01:45.240 --> 00:01:46.378
+pour les ombres.
+
+00:01:46.478 --> 00:01:50.925
+Puis j'ai ajusté mes ombres en utilisant les curseurs. Il est important de s'assurer qu'ils sont
+
+00:01:50.954 --> 00:01:55.171
+Assez sombre. Et j'ajoute aussi une couleur à l'arrière-plan. Et enfin, voici un conseil sur la façon de
+
+00:01:55.199 --> 00:02:00.566
+Assurez-vous que vos nouvelles couleurs fonctionnent ensemble. Je crée un nouveau calque sur tout et je le remplit avec
+
+00:02:00.597 --> 00:02:04.071
+Noir. Changez ensuite le mode de mélange en "couleur". Et puis je zoome
+
+00:02:05.544 --> 00:02:10.523
+Assurez-vous que tout soit clair. De cette façon, je peux m'assurer que mon illustration est claire
+
+00:02:10.550 --> 00:02:15.625
+regard. Donc, juste avec ces changements simples, notre illustration semble beaucoup plus impressionnante.
+
+00:02:15.795 --> 00:02:21.410
+Avant et après. Passons à l'étape suivante. Où nous en utiliserons un
+
+00:02:21.440 --> 00:02:22.363
+des plus puissants
+
+00:02:23.702 --> 00:02:28.870
+l'aérographe. Attendez une seconde. Un aérographe n'est-il pas considéré comme un mauvais outil ? Nombreux
+
+00:02:28.891 --> 00:02:33.111
+Les artistes numériques sur Internet disent qu'il ne devrait pas être utilisé. Et ils disent ceci pour un
+
+00:02:34.565 --> 00:02:39.958
+une aérographe, il peut être très difficile de contrôler les ombres. Tout peut facilement sembler flou ou peu attrayant.
+
+00:02:40.058 --> 00:02:43.918
+Mais dans notre cas, les choses sont un peu différentes, parce que nous avons déjà déterminé où sont les ombres.
+
+00:02:44.018 --> 00:02:48.921
+Nous utiliserons seulement l'aérographe pour appliquer subtilement pour améliorer les ombres existantes.
+
+00:02:49.021 --> 00:02:54.387
+D'abord, je vais ajouter des variations d'ombre aux couleurs plates. J'aime faire ça sur une nouvelle couche
+
+00:02:54.413 --> 00:02:56.047
+au-dessus de la couche avec les couleurs primaires.
+
+00:02:56.147 --> 00:03:01.140
+Pour rester dans les lignes, j'utilise la baguette magique pour mettre en évidence toutes les zones que je veux
+
+00:03:01.167 --> 00:03:05.756
+travailler avec. Je commencerai par ajouter un peu de blush à la peau de mes joues, ainsi que
+
+00:03:05.790 --> 00:03:13.477
+les zones où la peau est plus mince, comme mes doigts, et les coudes. J'utilise une gomme pour en retoucher
+
+00:03:13.504 --> 00:03:18.114
+de ces gradients, car le broyage d'air peut être très difficile à contrôler. Et sur d'autres parties, comme
+
+00:03:18.140 --> 00:03:21.763
+les cheveux et la chemise, j'ajoute simplement des dégradés simples pour plus d'intérêt.
+
+00:03:21.863 --> 00:03:28.059
+Rien de spécial, je fais tout très discrètement. Après cela, j'en ajoute aussi directement
+
+00:03:28.087 --> 00:03:33.546
+Des ombres. C'est la même couche d'ombres que j'ai utilisée pour l'ombrage. Maintenant je prends la couleur de mon ombre
+
+00:03:33.546 --> 00:03:38.997
+, mais si vous avez du mal à obtenir la couleur originale avec la goutte à paupières , en retournant le mode de mélange à
+
+00:03:39.023 --> 00:03:44.015
+La norme peut aider. Puis je choisis une couleur qui est un peu plus sombre et plus saturée ou
+
+00:03:44.048 --> 00:03:50.626
+lumineux. Dans le sélectionneur de couleurs, je déplace le curseur. Puis j'utilise une aérographe et légèrement
+
+00:03:50.652 --> 00:03:53.818
+brosser cette couleur le long de la ligne de lumière et d'ombre. Je le souligne même un peu avec
+
+00:03:55.471 --> 00:03:59.949
+vraiment mettre en évidence cet effet. Puis j'ajoute un petit effet de vignette en créant une couche régulière sur le dessus de
+
+00:03:59.972 --> 00:04:03.984
+Tout, et puis à l'aide d'une aérographe j'ajoute des ombres autour des bords. Si ça a l'air aussi
+
+00:04:04.007 --> 00:04:09.148
+sombre, je règle la transparence de la couche jusqu'à ce que le droit à moi. Et voici à quoi tout ressemble avant et
+
+00:04:09.182 --> 00:04:16.304
+après ces changements. Ces gradients aident, bien sûr, mais il semble encore un peu fade. Je veux ajouter
+
+00:04:16.335 --> 00:04:21.119
+un peu plus de détails, et cela peut être fait avec des ombres occlusives. Ils sont très sombres
+
+00:04:21.150 --> 00:04:27.031
+ombres qui apparaissent dans les fissures où la lumière n'entre pas. Je prends juste un pinceau dur, créer un
+
+00:04:27.059 --> 00:04:30.099
+nouveau calque, et commencer à peindre ces ombres les plus sombres.
+
+00:04:30.128 --> 00:04:36.117
+Essentiellement, c'est juste épaissir les lignes où les surfaces se touchent ou presque. Pour
+
+00:04:36.149 --> 00:04:41.559
+indentations, comme sur le dos ou la manche, j'utilise aussi une aérographe. Mais nous pouvons créer même
+
+00:04:41.590 --> 00:04:42.451
+plus de détails.
+
+00:04:42.551 --> 00:04:48.148
+D'abord, je crée un calque en mode Lumière Dur. Puis je commence à ajouter de très faibles ombres.
+
+00:04:48.498 --> 00:04:54.174
+Encore une fois, lorsque vous faites cela, il est plus facile de cacher la couche d'ombre actuelle. Je vais vous expliquer pourquoi
+
+00:04:54.174 --> 00:04:57.434
+La couche de lumière dure est si bonne pour créer des ombres.
+
+00:04:57.434 --> 00:05:03.468
+Premièrement, il vous permet de rendre les détails plus sombres ou plus légers selon que la couleur est plus claire ou plus foncée que la
+
+00:05:04.630 --> 00:05:09.546
+Mais où devrais-tu ajouter ces ombres supplémentaires ? Vous pouvez les considérer comme des demi-tons et les appliquer à
+
+00:05:09.575 --> 00:05:11.807
+surfaces orientées loin de la source lumineuse.
+
+00:05:11.907 --> 00:05:17.007
+Des couleurs plus légères seront utilisées comme points forts. Et si vous n'êtes pas sûr comment faire, il y a un plus facile
+
+00:05:17.035 --> 00:05:23.973
+Bien sûr. J'aime juste les ombres subtiles le long des lignes, comme ça. Pour des textures inégales, comme les cheveux ou une manche,
+
+00:05:24.005 --> 00:05:29.990
+peindre comme si je créais une surface de relief. Ce n'est pas vraiment anatomiquement précis.
+
+00:05:30.283 --> 00:05:35.019
+Puisque les ombres sont très faibles, toute erreur sera encore difficile à remarquer. Prévenir
+
+00:05:35.055 --> 00:05:39.862
+l'ombrage d'être trop perceptible, il est important de ne pas s'éloigner trop de 50%
+
+00:05:39.862 --> 00:05:44.290
+luminosité. Il vaut également la peine de s'assurer que la couleur choisie n'est pas trop saturée.
+
+00:05:44.390 --> 00:05:49.010
+Il est préférable de rester dans les derniers 10% de saturation, c'est-à-dire plus près du gris.
+
+00:05:49.110 --> 00:05:55.705
+Alors vous serez sûr de rester autour de la marque de luminosité — en fait, vous avez seulement besoin d'une petite zone dans le
+
+00:05:55.738 --> 00:05:56.788
+palette de couleurs.
+
+00:05:59.899 --> 00:06:00.681
+souvent préférer le
+
+00:06:03.269 --> 00:06:06.521
+la luminosité dans la gamme de 45 à 55 est une bonne règle du pouce.
+
+00:06:06.621 --> 00:06:10.554
+Donc quand j'ai fini, c'est à quoi ressemblent les ombres supplémentaires quand je cache l'autre
+
+00:06:10.581 --> 00:06:14.347
+Des couches d'ombre. Et enfin, j'aime ajuster la couleur des lignes elles-mêmes (ligne art
+
+00:06:14.347 --> 00:06:20.010
+). Je pourrais simplement la transparence de la couche d'encrage et choisir des couleurs pour différentes zones,
+
+00:06:20.041 --> 00:06:25.316
+Mais ça prend trop de temps. Voici une façon plus facile de le faire. D'abord, je déplace toutes les couches avec
+
+00:06:25.344 --> 00:06:29.371
+la coloration dans un groupe, le dupliquer, et le fusionner en un seul calque afin que toutes les couleurs soient
+
+00:06:29.399 --> 00:06:33.902
+sur une couche. Puis je déplace cette couche au-dessus de la couche art ligne et le masque de clipping à la
+
+00:06:33.929 --> 00:06:38.911
+ligne art. J'ai déjà utilisé ce masque de coupure tout au long de la vidéo; il assure que le calque supérieur ne
+
+00:06:38.936 --> 00:06:43.302
+couvrir les pixels transparents de la couche inférieure. Maintenant, on dirait que vous venez de cacher le
+
+00:06:43.327 --> 00:06:44.044
+couche art ligne.
+
+00:06:44.144 --> 00:06:47.188
+Après cela, j'applique un filtre flou sur la couche de couleur.
+
+00:06:47.288 --> 00:06:55.041
+Puis j'ouvre la Saturation, et les curseurs de Luminosité, de réduire la Luminosité, et d'augmenter la Saturation. Et c'est tout. Instantané
+
+00:06:56.922 --> 00:07:01.761
+Ce n'est pas parfait, donc il peut être raffiné, mais c'est un bon début. Voilà à quoi ça ressemble.
+
+00:07:01.790 --> 00:07:07.474
+après avec toutes les ombres supplémentaires et l'encrage de couleur. Tout commence à se réunir. Ajout
+
+00:07:07.501 --> 00:07:09.364
+un peu de texture aide vraiment.
+
+00:07:09.464 --> 00:07:13.919
+Cependant, cette partie du travail prend beaucoup de temps. Donc il doit y avoir un peu plus facile
+
+00:07:13.954 --> 00:07:16.115
+Bien sûr. Malheureusement, si.
+
+00:07:16.215 --> 00:07:22.718
+Nous pouvons simplement des images sur Internet. Mais vous ne pouvez pas prendre n'importe quelle image, par exemple, d'une recherche Google. Ces
+
+00:07:22.743 --> 00:07:28.207
+les images appartiennent généralement à quelqu'un, et ils ne deviennent pas libres juste parce que nous les avons trouvés. C'est pourquoi je
+
+00:07:28.243 --> 00:07:32.235
+préfèrent les sites comme Unsplash ou Pexels, et pour les textures, Texture Labs.
+
+00:07:32.335 --> 00:07:38.869
+Ces sites ont des licences qui permettent les images libres dans de tels cas. Donc, maintenant que j'ai trouvé une belle
+
+00:07:38.895 --> 00:07:41.673
+texture libre, il est temps de l'ajouter à mon dessin.
+
+00:07:41.697 --> 00:07:47.175
+Honnêtement, le meilleur moyen est d'expérimenter et de traiter. Je commence par mes couches d'ombre en
+
+00:07:47.198 --> 00:07:49.931
+dossiers afin que je puisse appliquer la texture exactement où j'en ai besoin.
+
+00:07:50.031 --> 00:07:51.964
+Et puis je choisis une texture cool.
+
+00:07:52.064 --> 00:07:57.694
+Utilisons celui de Texture Labs. J'insère l'image directement dans mon illustration.
+
+00:07:57.976 --> 00:08:01.602
+La première chose que je dois faire est de réduire l'opacité de la couche de texture donc
+
+00:08:01.633 --> 00:08:05.353
+Je peux voir l'œuvre en dessous. Ça a l'air bien, mais je pense que ce serait plus
+
+00:08:05.380 --> 00:08:07.978
+intéressant si la texture n'était pas partout sur l'image.
+
+00:08:08.078 --> 00:08:12.532
+Donc je choisis une partie que je vais avoir l'air bien avec cette texture. Dans ce cas, je pense que les ombres
+
+00:08:14.353 --> 00:08:18.831
+placer la couche de texture directement au-dessus du groupe d'ombre, puis le lier à ce groupe afin qu'il ne
+
+00:08:18.856 --> 00:08:24.458
+affecter le reste des éléments. Ensuite, je fais des expériences avec différents modes de mélange et de transparence jusqu'à ce que je
+
+00:08:24.486 --> 00:08:25.487
+Trouvez quelque chose d'intéressant.
+
+00:08:26.097 --> 00:08:30.150
+J'ajoute aussi une texture de pierre gemme à l'œil et une réflexion bleue sur la lentille de
+
+00:08:30.180 --> 00:08:34.687
+les lunettes. Pour le fond, je prends la texture d'encre de marbre, je l'ajuste un peu, et
+
+00:08:34.716 --> 00:08:35.523
+Assurez-vous
+
+00:08:36.906 --> 00:08:41.998
+centré. Vous remarquerez que les textures, bien que visibles, ne sont pas trop visibles. C'est important.
+
+00:08:42.024 --> 00:08:47.447
+de maintenir le niveau de transparence relativement bas afin que tout ne soit pas encombré ou désordonné. Essaie juste différent
+
+00:08:47.471 --> 00:08:49.502
+les paramètres et voir ce qui fonctionne le mieux pour vous.
+
+00:08:49.602 --> 00:08:54.206
+Cependant, ensuite je prends quelques pinceaux intéressants qui ont aussi cool Vous pouvez généralement trouver beaucoup de
+
+00:08:54.227 --> 00:08:55.825
+des choses intéressantes gratuitement en ligne pour votre
+
+00:08:57.305 --> 00:09:02.129
+J'ai la mienne au magasin Clip Studio Paint. J'ai décidé d'utiliser cette brosse tonique pour donner
+
+00:09:02.155 --> 00:09:06.070
+l'illustration un aspect graphique dramatique, et je l'ai appliqué légèrement sur la frontière entre l'ombre et
+
+00:09:06.096 --> 00:09:06.874
+Lumière, comme ça.
+
+00:09:06.974 --> 00:09:10.111
+Cependant, j'essaie de ne pas le faire à tous les niveaux. La clé est d'ajouter
+
+00:09:11.496 --> 00:09:16.972
+tout au long de l'image pour le rendre plus intéressant. Si chaque bord ressemble à la même, il finira par regarder
+
+00:09:16.999 --> 00:09:21.821
+monotone. J'ai fini d'ajouter des textures. C'est ce à quoi ça ressemble sans eux et avec
+
+00:09:21.855 --> 00:09:26.824
+eux. J'ai déjà le résultat, mais je pense qu'on manque toujours quelque chose.
+
+00:09:27.299 --> 00:09:28.578
+Plus d'aérographe.
+
+00:09:28.678 --> 00:09:33.311
+Commençons par ajouter des effets doux pour attirer l'attention sur les parties importantes du dessin. Les
+
+00:09:33.336 --> 00:09:35.581
+créer un calque sur le dessus et changer le mode de mélange en "
+
+00:09:37.353 --> 00:09:42.290
+Les favoris. J'aime choisir une couleur très sombre, riche pour appliquer des nuances radieuses. Quelque chose de
+
+00:09:42.323 --> 00:09:46.768
+cette zone de la palette de couleurs. Je choisis le bleu parce que c'est la couleur de ma lumière,
+
+00:09:46.795 --> 00:09:48.535
+mais vous pouvez utiliser n'importe quelle autre couleur.
+
+00:09:48.635 --> 00:09:52.872
+Puis je prends ma grande aérographe douce et utilise des coups légers pour passer au-dessus des parties que je veux
+
+00:09:52.897 --> 00:09:56.553
+attirer l'attention. Je souligne légèrement les yeux et les reflets dans les cheveux pour les faire
+
+00:09:56.581 --> 00:10:01.750
+Regarde lumineux. Et à l'aide d'une couche de superposition, j'obscurcis les bords extérieurs du personnage et
+
+00:10:01.780 --> 00:10:04.595
+Éclairer le visage pour diriger le regard où il doit être.
+
+00:10:04.695 --> 00:10:10.493
+C'est ainsi que c'était "avant" et est devenu "après". On a presque fini. Ces couches, avec toutes leurs
+
+00:10:10.523 --> 00:10:16.249
+les modes de mélange, sont extrêmement pratiques. " Multiplication ", " chevauchement ", " éclairage de base " — chacun a ses propres
+
+00:10:16.278 --> 00:10:17.792
+demande. Toutefois,
+
+00:10:19.572 --> 00:10:23.007
+problème avec ces modes de mélange: après je les couche sur l'autre, j'ai
+
+00:10:23.039 --> 00:10:29.580
+presque aucun contrôle direct sur les couleurs. Cela devrait être une chambre sombre où la seule
+
+00:10:29.612 --> 00:10:35.295
+la source lumineuse est le moniteur. Il est probablement trop lumineux, chaud, et donne de l'orange pour une telle scène. Alors
+
+00:10:35.324 --> 00:10:41.378
+Maintenant, il est temps de réparer tous ces défauts avec les touches finales. Je garde une copie d'abord. Alors
+
+00:10:41.415 --> 00:10:46.884
+Je fusionne tout en un seul calque et j'ajoute un filtre d'aberration chromatique. Ce filtre sépare
+
+00:10:46.913 --> 00:10:47.789
+couleurs et ajoute un peu subtil de
+
+00:10:50.490 --> 00:10:55.629
+ne pas trop faire, parce que l'image peut devenir flou. Et maintenant j'utilise des couches de réglage
+
+00:10:55.652 --> 00:10:59.631
+pour modifier les couleurs et les rapprocher du look désiré. J'en utilise habituellement trois.
+
+00:10:59.658 --> 00:11:04.838
+différentes couches de réglage. Tout d'abord, je commence par ajuster les courbes pour ajuster l'équilibre entre lumière et ombre.
+
+00:11:04.938 --> 00:11:05.632
+Je crois que j'ai fait du bon travail avec ça.
+
+00:11:07.176 --> 00:11:07.948
+donc je n'ai pas besoin de
+
+00:11:09.719 --> 00:11:14.838
+ajouter une couche de réglage de la carte graduée . Je choisis au hasard quelques options jusqu'à ce que je
+
+00:11:14.866 --> 00:11:17.185
+trouve-le assez intéressant, comme celui-ci.
+
+00:11:17.285 --> 00:11:18.202
+D'habitude, je change
+
+00:11:20.064 --> 00:11:24.981
+Réduire l'opacité pour que l'effet ne soit pas trop dur. Vous pouvez remarquer que j'ai plus
+
+00:11:25.009 --> 00:11:29.367
+cartes de gradient que les standard, mais je suis juste allé au magasin d'actifs et téléchargé un tas de
+
+00:11:29.395 --> 00:11:33.191
+les libres. Et comme dernière touche, j'ajoute un peu de "bruit" pour faire l'image
+
+00:11:33.219 --> 00:11:39.057
+ça a l'air plus organique. Je change le mode de la couche de bruit en Overlay et de réduire l'opacité jusqu'à ce que ce soit
+
+00:11:39.085 --> 00:11:44.606
+à peine perceptible. Mais chacune de ces étapes est très petite. Il est peu probable que vous remarquiez une différence
+
+00:11:44.637 --> 00:11:50.149
+si vous les allumez ou les désactivez, mais ensemble, ils créent un effet significatif. Voici
+
+00:11:50.183 --> 00:11:54.079
+où nous avons commencé, et voici le résultat final, et à mon avis, la différence est
+
+00:11:54.113 --> 00:11:59.864
+très remarquable. Bien sûr, n'oubliez pas que vous n'utilisez pas toutes ces techniques,
+
+00:11:59.891 --> 00:12:04.513
+C'est tout. Tu ne peux choisir que ce que tu aimes. Et alors que ces techniques spectaculaires semblent
+
+00:12:04.540 --> 00:12:09.870
+cool, rappelez-vous qu'ils ne remplaceront pas la connaissance des bases et de toute façon, si vous avez apprécié la vidéo,
+
+00:12:09.895 --> 00:12:13.442
+vérifier mon flux Twitch, où je dessine souvent en direct. Merci beaucoup pour
+
+00:12:13.472 --> 00:12:15.542
+À la prochaine.
+
+00:12:15.642 --> 00:12:20.694
+A tout à l'heure. Je ne vois rien parce que mes yeux sont fermés. Au revoir.
+

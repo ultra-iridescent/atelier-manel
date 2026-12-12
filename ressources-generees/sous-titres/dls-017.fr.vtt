@@ -1,0 +1,581 @@
+WEBVTT
+
+00:00:01.920 --> 00:00:07.430
+Des publicités que j'ai animées pour de plus grandes entreprises. Et peut-être que vous vous êtes demandé en les regardant, comment
+
+00:00:07.440 --> 00:00:17.029
+Il a fait ça ? Aujourd'hui, je vais vous montrer comment animer complètement à partir de zéro avec des exemples simples pour les débutants pas
+
+00:00:17.039 --> 00:00:21.109
+Par étapes.
+
+00:00:22.880 --> 00:00:29.669
+animation est vraiment compliqué si vous ne l'avez jamais fait avant. Si vous ne pouvez pas vraiment dessiner numériquement, vous
+
+00:00:29.679 --> 00:00:34.150
+Passez un très mauvais moment ici. Ne t'inquiète pas, j'ai fait une vidéo où je montre
+
+00:00:34.160 --> 00:00:39.830
+d'une manière vraiment simple comment entrer dans l'art numérique, y compris tout ce que vous devez savoir. Si tu es encore un peu
+
+00:00:39.840 --> 00:00:44.150
+Je ne suis pas sûr de l'art numérique, jetez un oeil à celui-là d'abord. Très bien.
+
+00:00:44.160 --> 00:00:48.950
+Allons-y. Mon nom ne compte plus pour vous. Et nous prendrons une
+
+00:00:48.960 --> 00:00:56.549
+Regardez ce que vous devez commencer à animation comme un monsieur. Allons-y.
+
+00:00:59.120 --> 00:01:04.869
+Peinture de studio. Il y a des alternatives gratuites comme Creta, qui sont assez agréables, mais si vous savez déjà
+
+00:01:04.879 --> 00:01:10.469
+que vous ferez beaucoup d'animation plus tard, croyez-moi, vous voulez Clip Studio.
+
+00:01:10.479 --> 00:01:16.789
+Je ne suis pas payé pour dire ça, et je ne suis pas parrainé. Deux de mes amis, Chris et Ehabo, travaillent tous les deux chez Toy
+
+00:01:16.799 --> 00:01:23.190
+Animation sur une pièce, et eux et tous leurs collègues utilisent également Clip Studio. Si vous voulez savoir quel genre de
+
+00:01:23.200 --> 00:01:28.950
+caractéristiques de ce logiciel a, J'ai expliqué tout cela dans la vidéo débutante que j'ai mentionné précédemment. L'animation est
+
+00:01:28.960 --> 00:01:33.910
+la quantité folle de travail, et cette application a quelques fonctionnalités pour le rendre beaucoup plus facile.
+
+00:01:33.920 --> 00:01:39.990
+Maintenant, quand il s'agit de comprimés, peu importe quel genre de comprimé vous utilisez. Vous pouvez même en utiliser un sans
+
+00:01:40.000 --> 00:01:44.310
+affichage. C'est comme ça que je travaille la plupart du temps en ce moment, et ça marche totalement.
+
+00:01:44.320 --> 00:01:50.630
+Très bien. Ne laisse personne te dire le contraire. Il s'agit toujours de l'artiste, pas de la tablette. Maintenant, dans ce
+
+00:01:50.640 --> 00:01:57.350
+vidéo, je vais utiliser le nouveau Waco Moving Pad 11. Wake parraine cette vidéo, et ils m'ont envoyé leur nouvelle tablette mobile
+
+00:01:57.360 --> 00:02:03.670
+que je peux utiliser dans cette vidéo. Honnêtement, c'est l'un des comprimés de la plus haute qualité que j'ai jamais utilisé. D'habitude,
+
+00:02:03.680 --> 00:02:08.949
+travailler avec des trucs qui sont un peu plus de budget. Donc, mettre la main sur quelque chose qui est aussi luxueux était
+
+00:02:08.959 --> 00:02:15.270
+En fait, c'est un très bon changement. Vous pouvez déjà le dire par l'affichage. Ça ne réfléchit pas du tout. C'est complètement mat
+
+00:02:15.280 --> 00:02:21.270
+même au soleil. Et il est aussi sans empreintes digitales, donc il ne frotte pas quand vous dessinez. La configuration est super
+
+00:02:21.280 --> 00:02:27.270
+Simple. Pas d'installation de pilotes. C'est comme commencer un nouveau téléphone. Et vous avez 2 ans de
+
+00:02:27.280 --> 00:02:33.830
+Clip Studio Paint inclus gratuitement. Personnellement, je n'en ai pas besoin puisque j'utilise déjà Clip Studio. Mais pour toi
+
+00:02:33.840 --> 00:02:39.350
+C'est un très bon bonus. Donc tout au long de cette vidéo, vous me verrez travailler avec cette tablette. Mais si vous
+
+00:02:39.360 --> 00:02:44.710
+Ça a déjà l'air intéressant, regarde la boîte d'information. Je l'ai déjà lié là-bas. Aussi, vous pouvez gagner ceci
+
+00:02:44.720 --> 00:02:49.270
+Waco Moving Pad 11 sur mon Instagram en ce moment dans le cadre de mon dessins actuel
+
+00:02:49.280 --> 00:02:58.630
+ce nouveau défi de style. Il est encore temps de participer. Tous les détails sont là sur mon Insta.
+
+00:03:00.640 --> 00:03:06.949
+et créer un nouveau document. Dans Clip Studio, vous n'avez pas à installer beaucoup. Il y a de grands préréglages que vous
+
+00:03:06.959 --> 00:03:13.670
+peut utiliser immédiatement. Il suffit de passer à l'onglet animation et il ya déjà un préréglage facile pour Full HD. Quand je le ferai
+
+00:03:13.680 --> 00:03:19.430
+animation professionnelle, comme les publicités et les bandes-annonces que vous avez vu avant, je travaille habituellement au double de la
+
+00:03:19.440 --> 00:03:24.309
+taille. Donc, je travaille au 4K. Mais selon votre ordinateur ou tablette, cela pourrait être un
+
+00:03:24.319 --> 00:03:31.110
+un peu trop. Donc, pour les bases, nous tenons à pleine HD. Une autre chose super importante est votre FPS. Alors,
+
+00:03:31.120 --> 00:03:38.789
+les cadres par seconde. Cela signifie simplement combien d'images apparaîtra par seconde dans votre animation. Plus de cadres signifient
+
+00:03:38.799 --> 00:03:45.750
+une animation plus fluide. Moins de cadres signifient animation d'hélicoptère, mais nous en parlerons plus tard. Le nombre important
+
+00:03:45.760 --> 00:03:50.309
+En ce moment c'est 24 fps. Ne changez pas du tout.
+
+00:03:50.319 --> 00:03:53.750
+&gt;&gt; Donc, si j'entre 60 fps, ça va beaucoup mieux, non?
+
+00:03:53.760 --> 00:03:57.910
+&gt;&gt; Oh, je vous ai dit 24 fps IS &gt;&gt; QUEL EST-IL DE 5000?
+
+00:04:05.439 --> 00:04:10.869
+Disney ou anime, c'est toujours 24 cadres maximum.
+
+00:04:10.879 --> 00:04:13.030
+&gt;&gt; C'est une œuvre d'art.
+
+00:04:13.040 --> 00:04:18.629
+&gt;&gt; Si jamais vous voyez une vidéo sur YouTube avec thinkf dans un titre, c'est juste l'IA
+
+00:04:18.639 --> 00:04:25.830
+les cadres interpolés. Donc, c'est donc, confirmons. Et si vous voyez maintenant ce genre de bleu
+
+00:04:25.840 --> 00:04:31.670
+C'est votre caméra. Tout à l'intérieur de ce sera visible dans votre animation
+
+00:04:31.680 --> 00:04:39.670
+Plus tard. Tout n'est pas dehors. Il est assez utile pour le mouvement de la caméra ou la perspective de dessin. Maintenant, si vous ne le faites pas
+
+00:04:39.680 --> 00:04:44.390
+voir une timeline en bas, monter à l'onglet fenêtre, et là vous pouvez activer
+
+00:04:44.400 --> 00:04:46.550
+une chronologie.
+
+00:04:46.560 --> 00:04:53.909
+Dans mon installation, la chronologie semble assez propre et assez étroite, mais la vôtre pourrait sembler un peu laid et encombré. La plupart
+
+00:04:53.919 --> 00:05:01.110
+Les pros vont dans ce petit menu juste là et il suffit d'éteindre les vignettes de prévisualisation avec l'option aucun. Cette
+
+00:05:01.120 --> 00:05:05.430
+vous donne beaucoup plus de place pour animer surtout sur une petite tablette. Maintenant au
+
+00:05:05.440 --> 00:05:14.390
+début nous n'utilisons aucune couche de dessin régulière. Nous utilisons plutôt des couches d'animation et des dossiers d'animation.
+
+00:05:14.400 --> 00:05:18.150
+Les couches régulières ne vont pas bouger.
+
+00:05:18.160 --> 00:05:25.189
+Ok, c'était beaucoup d'installation mais c'est super important. Si vous n'en avez pas déjà, créez un dossier d'animation
+
+00:05:25.199 --> 00:05:32.710
+Tout de suite. Et à l'intérieur de ces dossiers, vous mettrez vos dessins individuels, également appelés cellules. Maintenant, créons notre
+
+00:05:32.720 --> 00:05:39.990
+Première cellule. Il fonctionne comme une couche de dessin régulière, mais il est fait pour l'animation. Maintenant, si vous frottez à travers le
+
+00:05:40.000 --> 00:05:44.629
+timeline, rien ne se passera encore parce que nous n'avons qu'un seul dessin jusqu'ici.
+
+00:05:44.639 --> 00:05:49.510
+Allons au cadre numéro deux et créons une seconde cellule.
+
+00:05:49.520 --> 00:05:58.870
+Un numéro deux apparaît dans la chronologie. Maintenant, dessinons quelque chose sur cette nouvelle cellule.
+
+00:06:01.520 --> 00:06:07.909
+mouvement. Voilà. Mais bien sûr, il y aura beaucoup plus à faire. Nous serons plus professionnels
+
+00:06:07.919 --> 00:06:14.469
+plus tard. Ne t'inquiète pas.
+
+00:06:16.240 --> 00:06:23.270
+Vous verrez que toutes vos cellules sont listées dans le dossier d'animation que nous avons fait. Ils travaillent juste
+
+00:06:23.280 --> 00:06:30.550
+comme des couches régulières. Vous pouvez ajuster l'opacité, vous pouvez les remplir, vous pouvez les transformer, les renommer, n'importe quoi. Mais
+
+00:06:30.560 --> 00:06:37.029
+Clip Studio est plutôt intelligent. Si vous renommez vos calques, il va se rappeler cette logique et va
+
+00:06:37.039 --> 00:06:48.870
+continuer automatiquement pour les futures cellules. Ça va être un gamecher plus tard.
+
+00:06:50.639 --> 00:06:58.150
+créer une animation, faisons-en une ensemble en utilisant un workflow plus professionnel. Je commencerai par
+
+00:06:58.160 --> 00:07:08.309
+Encore une égratignure. Alors, allons chercher un nouveau dossier d'animation et je le colorierai en bleu. C'est pour mes croquis.
+
+00:07:10.160 --> 00:07:17.589
+Petit pep. C'est la mascotte de ma série de manga. Dessinez quelque chose de très simple pour l'instant. Ou peut-être juste copier quoi
+
+00:07:17.599 --> 00:07:25.909
+Je le fais.
+
+00:07:28.639 --> 00:07:35.909
+aller plus loin, nous devons allumer la peau d'oignon. Sinon, vous ne verrez rien. Cet oignon
+
+00:07:35.919 --> 00:07:39.670
+La peau va montrer les dessins avant et après le cadre actuel.
+
+00:07:39.680 --> 00:07:45.430
+Sans eux, l'animation sera complètement impossible. Si vous le souhaitez, vous pouvez changer leurs couleurs et leur opacité
+
+00:07:45.440 --> 00:07:52.870
+dans les paramètres si vous voulez. Mais oui, maintenant nous pouvons continuer à dessiner le cadre par cadre par cadre. Attendez.
+
+00:07:52.880 --> 00:07:59.589
+Erreur de débutant. Ne commence pas à dessiner comme un fou. Si vous allez animer comme ça, votre dessin
+
+00:07:59.599 --> 00:08:05.830
+On dirait qu'il a fondu à mi-chemin. Il y a deux techniques d'animation. Il y a tout droit devant, quand
+
+00:08:05.840 --> 00:08:12.230
+Vous dessinez juste un cadre après l'autre sans planifier. C'est ce que tu viens de voir. C'est super pour dessiner.
+
+00:08:12.240 --> 00:08:19.589
+effets comme la foudre ou le feu où un peu de chaos semble vraiment bon. Mais pour les personnages, les humains ou les animaux, vous
+
+00:08:19.599 --> 00:08:27.909
+N'anime pas comme ça. Vous utilisez plutôt la pose pour poser. Cela signifie que vous planifiez vos poses avant. Dans ce cas, je
+
+00:08:27.919 --> 00:08:33.190
+Je veux que Pep regarde vers le haut. Donc, je dois dessiner la pose finale d'abord où
+
+00:08:33.200 --> 00:08:47.590
+Nous voulons qu'il finisse.
+
+00:08:49.920 --> 00:08:51.829
+planification, même plus qu'avec
+
+00:08:59.120 --> 00:09:06.710
+sont les plus importants. Ils sont appelés vos cadres de clés. Ok, donc nos deux cadres clés sont dessinés. Allons-y.
+
+00:09:06.720 --> 00:09:14.470
+avec des lignes noires. Vous connaissez probablement ce processus de dessin numérique. Vous baissez l'opacité du croquis et ensuite vous
+
+00:09:14.480 --> 00:09:17.829
+peut se concentrer sur l'art de la ligne.
+
+00:09:17.839 --> 00:09:26.389
+Faisons notre nouveau dossier pour notre lineup. N'oubliez pas pour les animations, nous avons toujours besoin d'un dossier d'animation spécial.
+
+00:09:26.399 --> 00:09:29.670
+Les dossiers réguliers ne vont pas bouger.
+
+00:09:29.680 --> 00:09:35.590
+Maintenant, vous remarquerez que vous finirez avec un tas de dossiers d'animation et de couches d'animation. Donc, pour mieux
+
+00:09:35.600 --> 00:09:39.990
+organisation, je vais marquer ce noir pour que je sache que c'est celui où je suis
+
+00:09:46.160 --> 00:09:49.910
+croquis avec des lignes noires.
+
+00:09:49.920 --> 00:09:53.030
+Important, vous voulez utiliser un stylo pixel.
+
+00:09:53.040 --> 00:09:54.710
+Et vous les trouverez sous le marqueur
+
+00:09:56.560 --> 00:10:04.310
+Voilà pourquoi. plus tard quand nous devrons remplir chaque dessin de couleur, les lignes de pixel sont détectées parfaitement pixel
+
+00:10:04.320 --> 00:10:10.470
+par pixel. Mais si vous utilisez une brosse régulière, il reste toujours une sorte de blanc entre ces lignes. Et maintenant
+
+00:10:10.480 --> 00:10:18.069
+Imaginez avoir à fixer cela pour des centaines et des centaines de dessins. Ah, oui, non merci. Dessin avec des lignes pixelisées est
+
+00:10:18.079 --> 00:10:25.030
+En fait, la norme de l'industrie. Chaque studio d'anime fonctionne avec des couleurs plates et des lignes de pixel avant le prochain département
+
+00:10:25.040 --> 00:10:32.069
+polit tout. Encore un pourboire. Réglez la stabilisation de votre stylo au maximum. Oui, je sais que ça va sentir
+
+00:10:32.079 --> 00:10:37.350
+beaucoup plus largué, mais en échange, vous aurez des lignes beaucoup plus douces.
+
+00:10:37.360 --> 00:10:42.069
+Et si vous ne voulez pas dessiner à la main du tout, vous pouvez simplement utiliser l'outil de ligne.
+
+00:10:42.079 --> 00:10:49.750
+Assurez-vous juste d'éteindre l'anti-aliasing afin que les lignes restent pixelisées. Cela fonctionne vraiment bien, parfois encore mieux
+
+00:10:49.760 --> 00:10:53.509
+que d'un stylo si vous avez l'habitude. Assurez-vous de la chose la plus importante.
+
+00:10:53.519 --> 00:11:14.710
+Vos lignes doivent être pixelisées.
+
+00:11:16.959 --> 00:11:22.870
+vraiment compliqué parce que maintenant nous devons ajouter des ombres et des faits saillants aussi bien.
+
+00:11:22.880 --> 00:11:29.030
+Donc, ce que je fais dans mon panneau de couches transforme ma cellule actuelle en une cellule régulière
+
+00:11:34.399 --> 00:11:41.590
+ton encrage noire. Mais vous avez aussi besoin d'une couche de plus pour les ombres et les reflets. Vous pouvez simplement utiliser un régulier
+
+00:11:41.600 --> 00:11:48.630
+Couche pour ça car il ne va plus bouger. Mettez ce nouveau calque sous votre encrage et commencez à faire votre
+
+00:11:48.640 --> 00:12:02.470
+ombres et reflets. J'utilise le bleu pour les ombres et le rouge pour les reflets.
+
+00:12:04.480 --> 00:12:08.790
+ces zones avec le seau de peinture si vous voulez. Je sais que tout ça est très
+
+00:12:08.800 --> 00:12:15.269
+d'abord confus, mais ce flux de travail va vous empêcher de perdre la trace plus tard. Et maintenant, vous comprenez pourquoi
+
+00:12:15.279 --> 00:12:21.350
+Les pros ont toujours ces lignes colorées dans leurs animations. Ils marquent des ombres et des reflets. Pour cela, vous
+
+00:12:21.360 --> 00:12:25.110
+peut utiliser n'importe quelle couleur que vous voulez. Au fait, le rouge et le bleu ne sont que l'industrie
+
+00:12:25.120 --> 00:12:27.590
+standard. Et maintenant, voilà la partie cool.
+
+00:12:27.600 --> 00:12:34.069
+Clip Studio me rappelle ce processus que vous venez d'utiliser. Donc, quand vous avancez et créez un autre shell, il
+
+00:12:34.079 --> 00:12:40.629
+se souvient de la configuration de votre dossier. Ainsi, il a déjà créé un nouveau dossier avec la même structure, les mêmes couches, et tout.
+
+00:12:40.639 --> 00:12:45.350
+Donc, tu n'as qu'à faire ce truc d'installation une fois. Et maintenant nous faisons la même chose pour
+
+00:12:45.360 --> 00:13:01.670
+notre deuxième cadre clé.
+
+00:13:03.839 --> 00:13:26.550
+Quelque chose, utilisez une gomme qui est aussi pixelisée. [musique] Cela devrait être évident, mais cela vaut la peine d'être mentionné.
+
+00:13:29.839 --> 00:13:36.629
+supprimer votre croquis original. Maintenant, à ce stade, vous pouvez jeter un oeil à votre timing pour une dernière fois avant le réel
+
+00:13:36.639 --> 00:13:43.750
+Le travail commence. Combien de temps cette action devrait-elle prendre? Ne vous inquiétez pas si vous n'avez aucune idée de combien de temps vous devriez faire tout cela. C'est
+
+00:13:43.760 --> 00:13:48.550
+prend quelques jours de pratique pour développer un sentiment de timing. Mais maintenant, toi
+
+00:13:48.560 --> 00:13:53.350
+ont deux cadres clés, le début et la fin de l'animation. Et maintenant nous allons
+
+00:13:53.360 --> 00:13:56.629
+dessiner les intermédiaires.
+
+00:13:56.639 --> 00:14:01.350
+Mais combien ? Un pour chaque cadre. Encore une fois, erreur de débutant
+
+00:14:03.120 --> 00:14:10.069
+Beaucoup de débutants pensent plus de dessins, plus l'animation est douce, mais ce n'est pas nécessairement vrai. Voilà.
+
+00:14:10.079 --> 00:14:15.189
+un exemple. Une animation avec la moitié de tous les dessins, mais elle semble encore soyeuse
+
+00:14:20.079 --> 00:14:22.790
+C'est une règle utile.
+
+00:14:22.800 --> 00:14:30.550
+Les pros travaillent habituellement avec 24, 12 ou 8 cadres par seconde. Ça s'appelle les deux, et les trois parce que tu peux t'appuyer sur
+
+00:14:30.560 --> 00:14:33.430
+chaque cadre de votre animation.
+
+00:14:33.440 --> 00:14:42.710
+Vous ne pouvez dessiner que sur chaque deuxième cadre ou sur chaque troisième cadre. Il n'y a ni bien ni mal, ni mieux, ni pire. Tous
+
+00:14:42.720 --> 00:14:47.189
+Ça peut être bien. Même les scènes de combat sont parfois animées à trois.
+
+00:14:47.199 --> 00:14:54.230
+Ils peuvent encore sembler impressionnants si vos dessins sont dynamiques. Il ne s'agit pas du nombre de dessins que vous faites. C'est à propos de comment
+
+00:14:54.240 --> 00:14:57.030
+bon et combien de temps ils sont bien.
+
+00:14:57.040 --> 00:15:04.550
+Dessiner une fois, ce qui signifie que chaque cadre est quelque chose de géant comme les vieux films Disney. Avec ces films, chaque
+
+00:15:04.560 --> 00:15:11.509
+Le dessin était un chef-d'œuvre. Donc, bien sûr, ça semblait incroyable. Mais pour ce tutoriel, j'anime sur deux,
+
+00:15:11.519 --> 00:15:20.310
+J'ajouterai un dessin à chaque seconde. Alors, dessinons notre premier entre les deux. Il y en a un, deux,
+
+00:15:20.320 --> 00:15:24.870
+et bam. C'est là que je vais ajouter une autre coquille. Alors, dessinons notre premier
+
+00:15:24.880 --> 00:15:26.550
+entre deux.
+
+00:15:26.560 --> 00:15:33.590
+Grâce à la peau d'oignon, vous pouvez déjà voir votre premier et votre dessin final. Maintenant, ça dépend de votre
+
+00:15:33.600 --> 00:15:40.550
+l'imagination de comprendre à quoi devrait ressembler le dessin du milieu. Prenons l'œil par exemple. L'œil gauche
+
+00:15:40.560 --> 00:15:46.949
+est le premier cadre. Le bon est le dernier cadre. Nous sommes toujours au début, alors commençons à gauche
+
+00:15:57.360 --> 00:16:01.670
+bec inférieur est le premier cadre. Le bec supérieur est le dernier. Maintenant, nous dessinons
+
+00:16:01.680 --> 00:16:05.590
+plus près du bec inférieur puisque nous sommes encore au début de notre animation.
+
+00:16:05.600 --> 00:16:12.230
+Même avec des dessins de personnages simples, cela peut devenir très confus, même pour moi. Mais ne vous inquiétez pas, vos intermédiaires
+
+00:16:12.240 --> 00:16:16.790
+Pas besoin d'être parfait. Même si l'un d'eux est un peu à l'écart, tu ne le feras pas
+
+00:16:16.800 --> 00:16:30.790
+avis dans l'animation finale.
+
+00:16:32.720 --> 00:17:03.766
+marques. Et aussi, n'oubliez pas de les garder sur des couches séparées.
+
+00:17:25.039 --> 00:17:33.830
+couleur. Chaque dossier a votre ligne noire et des marques rouges et bleues. Et maintenant nous allons ajouter un nouveau calque pour la couleur. Les
+
+00:17:33.840 --> 00:17:39.750
+J'aurais pu ajouter ces couches plus tôt, mais j'ai pensé que ça pourrait être confus. Nous les ajoutons maintenant.
+
+00:17:39.760 --> 00:17:46.950
+Maintenant, vous pouvez choisir et remplir les couleurs manuellement à chaque fois, mais il y a une façon plus professionnelle de le créer, et
+
+00:17:46.960 --> 00:17:49.590
+C'est un jeu de couleurs.
+
+00:17:49.600 --> 00:17:54.070
+Si vous ne voyez pas cette fenêtre, vous pouvez l'activer dans l'onglet fenêtre.
+
+00:17:54.080 --> 00:17:59.270
+J'ai fait un jeu de couleurs pour presque tous mes personnages.
+
+00:17:59.280 --> 00:18:09.590
+De cette façon, je peux simplement choisir les couleurs instantanément sans les chercher à chaque fois.
+
+00:18:11.679 --> 00:18:18.390
+clic droit et puis ajouter votre couleur active que vous avez choisi. Pour les grandes animations avec des centaines de cadres et
+
+00:18:18.400 --> 00:18:26.870
+couleurs, cela va sauver des jours de travail. Maintenant, pour remplir votre animation, nous utilisons le seau de peinture.
+
+00:18:26.880 --> 00:18:34.070
+Lors de l'animation, je recommande d'éteindre les paramètres comme la tolérance et toute autre option spéciale. La seule chose que vous
+
+00:18:34.080 --> 00:18:37.510
+devrait continuer est se référer à d'autres couches.
+
+00:18:37.520 --> 00:18:49.510
+Maintenant remplissez vos couleurs plates. Pas encore d'ombrage ou de mise en valeur.
+
+00:18:52.320 --> 00:19:01.190
+marques. Et puis vous pouvez remplir vos ombres et les faits saillants.
+
+00:19:04.160 --> 00:19:37.430
+Maintenant vient le reste.
+
+00:19:38.880 --> 00:19:45.750
+probablement encore ennuyé comment pixelé vos lignes semblent. Ne vous inquiétez pas, Clip Studio a un filtre lissant pour cela.
+
+00:19:45.760 --> 00:19:53.270
+Mais soyez prudent. Une fois cette application fermée, vous ne pouvez plus annuler ce filtre. Donc, faites une sauvegarde de votre animation d'abord,
+
+00:19:53.280 --> 00:20:06.070
+Comme je le fais en ce moment.
+
+00:20:08.240 --> 00:20:14.150
+dossiers individuellement par clic droit et fusionner les calques sélectionnés.
+
+00:20:14.160 --> 00:20:33.990
+Et puis vous pouvez appliquer votre filtre de lissage. Vous le trouverez sous filtres, flou, lissage.
+
+00:20:36.320 --> 00:20:43.669
+à l'intérieur de Clip Studio. Je préfère d'autres logiciels lors de la compilation plus tard, mais la compilation est trop avancée pour
+
+00:20:43.679 --> 00:20:49.029
+cette vidéo. Donc, restons avec cette option simple ici parce que de cette façon vous n'avez pas besoin de télécharger d'autres
+
+00:20:49.039 --> 00:20:56.789
+logiciels. Et c'est tout. La dernière étape pour les bases de l'animation. Vous pouvez maintenant facilement exporter votre animation en vidéo.
+
+00:20:56.799 --> 00:21:01.669
+Il suffit d'aller à l'exportation de fichiers d'animation et puis de film. Si vous voulez exporter toutes les
+
+00:21:01.679 --> 00:21:08.390
+sans fond blanc, exportez-le comme une séquence d'images. Je vous montrerai volontiers plus d'animation
+
+00:21:08.400 --> 00:21:14.310
+techniques dans une seconde partie si cette vidéo se porte bien. Pour l'instant, vous avez toutes les bases que vous devez commencer
+
+00:21:14.320 --> 00:21:18.710
+animation. Utilisez ceci pour pratiquer le timing, les cadres clés, la perspective, la dynamique.
+
+00:21:18.720 --> 00:21:27.029
+Fondamentalement, ce que nous avons fait ensemble dans mes flux vivants ces derniers mois.
+
+00:21:28.640 --> 00:21:35.909
+animation, cette étape est sur laquelle vous devez vous concentrer. Coloration et travail de ligne ne vous rendra pas mieux, mais en fait dessin
+
+00:21:35.919 --> 00:21:38.390
+Oui. Essayez de créer vos propres animations.
+
+00:21:38.400 --> 00:21:45.190
+Essayez d'expérimenter. Même si ça a l'air stupide au début. Mes premières tentatives étaient aussi horribles. Cela peut prendre des jours ou des semaines. Toi
+
+00:21:45.200 --> 00:21:50.549
+seulement l'apprendre par la pratique. Vous pouvez également essayer de redessiner des scènes de films. Tu pourrais le faire avec des cadres de clés. Tu pourrais
+
+00:21:50.559 --> 00:21:52.390
+Faites-le tout droit. Peu importe.
+
+00:21:52.400 --> 00:21:58.630
+L'important est d'obtenir le dessin et d'obtenir la pratique de l'animation [musique] parce que même quelque chose de simple comme un
+
+00:21:58.640 --> 00:22:06.390
+tour de tête vous demande de dessiner une tête de plusieurs angles puisque vous devez dessiner tous ces dans les étapes. Alors,
+
+00:22:06.400 --> 00:22:12.070
+Voici un petit exemple de comment j'animerais un virage de la tête. D'abord, je dessine
+
+00:22:12.080 --> 00:22:15.830
+commencer et les positions de fin comme je vous ai montré plus tôt avec ma clé
+
+00:22:30.159 --> 00:22:53.190
+exactement les mêmes proportions. Ce serait bizarre si les yeux sont soudainement deux fois plus grands.
+
+00:22:55.039 --> 00:22:59.990
+côté. Par exemple, j'ai remarqué que le crâne que j'ai dessiné était beaucoup trop grand, donc je suis
+
+00:23:00.000 --> 00:23:04.549
+rapidement réparé. Vos cadres clés doivent être parfaits. Alors, il vaut mieux les corriger
+
+00:23:20.080 --> 00:23:26.789
+la vue latérale du même visage semble totalement différente comme dans la vie réelle. Alors, comment dessineriez-vous les intermédiaires ici ?
+
+00:23:26.799 --> 00:23:32.390
+Dans ce cas, vous ajoutez une troisième clé. Ce serait une vision de trois artistes.
+
+00:23:32.400 --> 00:23:36.470
+Ça facilite tout.
+
+00:23:36.480 --> 00:23:42.011
+Et encore une fois, je mesure tout de l'oreille au menton, la position des yeux, tout
+
+00:23:43.280 --> 00:23:49.430
+Parce que je dois garder toutes ces proportions cohérentes. Cela rend la création entre les deux façon de dessiner
+
+00:24:35.840 --> 00:24:38.630
+quand vous pratiquez comment mesurer les choses.
+
+00:24:38.640 --> 00:24:42.390
+Quand est-ce qu'il est logique d'ajouter un autre cadre de clé et ainsi de suite. [musique] Il y a
+
+00:24:42.400 --> 00:24:46.470
+Des tonnes d'autres techniques de dessin que j'aimerais vous montrer. Alors peut-être que je le ferai
+
+00:24:46.480 --> 00:24:52.630
+faire une deuxième partie de la façon d'animer un jour. Si tu as du mal à dessiner des visages et des trucs,
+
+00:24:52.640 --> 00:24:57.520
+J'ai fait des tutoriels là-dessus, donc peut-être vérifier celui-là.
+
